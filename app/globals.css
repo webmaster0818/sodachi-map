@@ -206,6 +206,11 @@ a { color: inherit; text-decoration: none; }
 .sm-fac-photo { position: relative; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden; background: var(--bg-2); border: 1px solid var(--line); }
 .sm-fac-photo img { width: 100%; height: 100%; object-fit: cover; }
 .sm-fac-photo figcaption { position: absolute; right: 4px; bottom: 4px; font-size: 9px; line-height: 13px; padding: 1px 5px; border-radius: 4px; background: rgba(255,255,255,.88); color: var(--ink-3); }
+/* 公式サイトのトップ画面（2026-11-27）。画面は横長なので枠も16:10、注記は画像の下に置く */
+.sm-fac-shot { margin: 0; min-width: 0; }
+.sm-fac-photo.is-shot { display: block; aspect-ratio: 16 / 10; }
+.sm-fac-photo.is-shot img { object-position: top center; }
+.sm-fac-shot figcaption { margin-top: 4px; font-size: 10px; line-height: 14px; color: var(--ink-3); }
 .sm-fac-name { font-size: 15px; line-height: 22px; font-weight: 700; }
 .sm-fac-meta { font-size: 11px; line-height: 17px; color: var(--ink-3); }
 .sm-fac-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 6px; margin-top: 10px; }

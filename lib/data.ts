@@ -44,7 +44,21 @@ export type Index = {
 
 const DIR = path.join(process.cwd(), "data");
 
-export const INDEX: Index = JSON.parse(fs.readFileSync(path.join(DIR, "index.json"), "utf-8"));
+/**
+ * 公表データ（data/*.json）には残っているが、掲載しない事業所。data/ は scripts/build-data.py の出力のまま触らず、ここで外す。
+ * キー＝都道府県スラッグ・事業所番号（その番号の放課後等デイ・児童発達支援の両方を外す）。
+ */
+const EXCLUDED: { pref: string; id: string; name: string; reason: string }[] = [
+  {
+    // 施主 mi26rock「さらに進めて」2026-11-30（Discord msg 1576618959493398641）で一覧から外すことに決定。
+    // 公式サイト https://bloom.445.co.jp/ に「運営終了（2025-12-25）」の告知（2026-11-27 撮影時に確認）。
+    pref: "kanagawa",
+    id: "1453801167",
+    name: "Ｂｌｏｏｍ　Ｐｅｔｉｔ　＆　Ｇｒａｎｄ センター北教室",
+    reason: "公式サイトに運営終了（2025-12-25）の告知",
+  },
+];
+const excludedIds = (slug: string) => new Set(EXCLUDED.filter((e) => e.pref === slug).map((e) => e.id));
 
 const cache = new Map<string, Facility[]>();
 
@@ -52,10 +66,34 @@ export function loadPref(slug: string): Facility[] {
   if (cache.has(slug)) return cache.get(slug)!;
   const p = path.join(DIR, `pref-${slug}.json`);
   if (!fs.existsSync(p)) return [];
-  const items: Facility[] = JSON.parse(fs.readFileSync(p, "utf-8")).items;
+  const ex = excludedIds(slug);
+  const items: Facility[] = (JSON.parse(fs.readFileSync(p, "utf-8")).items as Facility[]).filter((f) => !ex.has(f.id));
   cache.set(slug, items);
   return items;
 }
+
+/** index.json の件数から、外した事業所の分を引く（市区町村ページの件数と全国・都道府県の件数を一致させる） */
+function loadIndex(): Index {
+  const idx: Index = JSON.parse(fs.readFileSync(path.join(DIR, "index.json"), "utf-8"));
+  for (const slug of new Set(EXCLUDED.map((e) => e.pref))) {
+    const ps = idx.prefs.find((x) => x.slug === slug);
+    if (!ps) continue;
+    const ex = excludedIds(slug);
+    const p = path.join(DIR, `pref-${slug}.json`);
+    const all: Facility[] = JSON.parse(fs.readFileSync(p, "utf-8")).items;
+    for (const f of all.filter((x) => ex.has(x.id))) {
+      ps.total--;
+      ps[f.svc]--;
+      idx.counts[f.svc]--;
+      if (f.sat) ps.sat--;
+      if (f.end !== null && f.end >= 18) ps.late18--;
+    }
+    ps.cities = new Set(loadPref(slug).map((f) => f.city)).size;
+  }
+  return idx;
+}
+
+export const INDEX: Index = loadIndex();
 
 export function prefBySlug(slug: string) {
   return INDEX.prefs.find((p) => p.slug === slug) || null;

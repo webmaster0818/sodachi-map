@@ -1,5 +1,6 @@
 import type { Facility } from "@/lib/data";
 import { SVC_LABEL } from "@/lib/data";
+import SHOTS from "@/lib/shots.json";
 
 // 事業所の一覧表示。公表データにある値だけを出し、無い項目は「—」にする。
 // 「おすすめ」「人気」のような当サイトの評価は付けない(公表データに無いため)。
@@ -7,6 +8,13 @@ import { SVC_LABEL } from "@/lib/data";
 // 2026-10-21 施主指示「業者紹介する際は必ず画像をバランス良く配置」により表からカードに変更。
 // 事業所の写真は著作権と子どもの写り込みの問題があるため使わず、サービス種別ごとに
 // 当サイトで作成したイメージ画像(人物なし)を置く。写真を掲載できる事業所が出たら photo を差し替える。
+//
+// 2026-11-27 施主了承: 公式サイトのトップ画面を撮影できた事業所は、イメージ画像の代わりにその画面を出す
+// (public/shots/<hash>.webp・対応表は lib/shots.json。キー=事業所番号|種別|事業所名)。
+// 撮影できなかった・別のページが写った・事業所名も法人名もページに無かった事業所はイメージ画像のまま。
+// 2026-11-30 施主「さらに進めて」: 注記を「公式サイトの画面」に変更。子どもの写真（顔・姿）が写っている画面は目視で外し、イメージ画像に戻した。
+const SHOT_DATE = "2026年11月27日";
+const shots = SHOTS as Record<string, string>;
 
 const PHOTO: Record<Facility["svc"], { src: string; alt: string }> = {
   houday: { src: "/img/fac-houkago", alt: "放課後等デイサービスの室内のイメージ(当サイトで作成した画像)" },
@@ -24,15 +32,25 @@ export default function FacilityList({ items, limit }: { items: Facility[]; limi
         {list.map((f) => {
           const ph = PHOTO[f.svc];
           const late = f.end !== null && f.end >= 18;
+          const shot = f.url ? shots[`${f.id}|${f.svc}|${f.name}`] : undefined;
           return (
             <li key={f.id + f.name} className="sm-fac">
-              <figure className="sm-fac-photo">
-                <picture>
-                  <source srcSet={`${ph.src}.webp`} type="image/webp" />
-                  <img src={`${ph.src}.jpg`} alt={ph.alt} loading="lazy" width={168} height={126} />
-                </picture>
-                <figcaption>イメージ</figcaption>
-              </figure>
+              {shot ? (
+                <figure className="sm-fac-shot">
+                  <a href={f.url} target="_blank" rel="nofollow noopener noreferrer" className="sm-fac-photo is-shot">
+                    <img src={`/shots/${shot}.webp`} alt={`${f.name}の公式サイトの画面`} loading="lazy" width={320} height={200} />
+                  </a>
+                  <figcaption>公式サイトの画面（{SHOT_DATE}撮影）</figcaption>
+                </figure>
+              ) : (
+                <figure className="sm-fac-photo">
+                  <picture>
+                    <source srcSet={`${ph.src}.webp`} type="image/webp" />
+                    <img src={`${ph.src}.jpg`} alt={ph.alt} loading="lazy" width={168} height={126} />
+                  </picture>
+                  <figcaption>イメージ</figcaption>
+                </figure>
+              )}
               <div className="min-w-0">
                 <p className="jm-tag jm-tag-on">{SVC_LABEL[f.svc]}</p>
                 <p className="sm-fac-name mt-1">{f.name}</p>
