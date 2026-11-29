@@ -1,6 +1,7 @@
 import type { Facility } from "@/lib/data";
 import { SVC_LABEL } from "@/lib/data";
 import SHOTS from "@/lib/shots.json";
+import SHOT_DATES from "@/lib/shot-dates.json";
 
 // 事業所の一覧表示。公表データにある値だけを出し、無い項目は「—」にする。
 // 「おすすめ」「人気」のような当サイトの評価は付けない(公表データに無いため)。
@@ -13,8 +14,13 @@ import SHOTS from "@/lib/shots.json";
 // (public/shots/<hash>.webp・対応表は lib/shots.json。キー=事業所番号|種別|事業所名)。
 // 撮影できなかった・別のページが写った・事業所名も法人名もページに無かった事業所はイメージ画像のまま。
 // 2026-11-30 施主「さらに進めて」: 注記を「公式サイトの画面」に変更。子どもの写真（顔・姿）が写っている画面は目視で外し、イメージ画像に戻した。
-const SHOT_DATE = "2026年11月27日";
+// 2026-11-30 東京23区を追加（第2弾）。撮影日は市ごとに違うので、画像ごとの撮影日（lib/shot-dates.json・ハッシュ→YYYY-MM-DD）を出す。
 const shots = SHOTS as Record<string, string>;
+const shotDates = SHOT_DATES as Record<string, string>;
+const jpDate = (d: string) => {
+  const [y, m, day] = d.split("-").map(Number);
+  return `${y}年${m}月${day}日`;
+};
 
 const PHOTO: Record<Facility["svc"], { src: string; alt: string }> = {
   houday: { src: "/img/fac-houkago", alt: "放課後等デイサービスの室内のイメージ(当サイトで作成した画像)" },
@@ -40,7 +46,7 @@ export default function FacilityList({ items, limit }: { items: Facility[]; limi
                   <a href={f.url} target="_blank" rel="nofollow noopener noreferrer" className="sm-fac-photo is-shot">
                     <img src={`/shots/${shot}.webp`} alt={`${f.name}の公式サイトの画面`} loading="lazy" width={320} height={200} />
                   </a>
-                  <figcaption>公式サイトの画面（{SHOT_DATE}撮影）</figcaption>
+                  <figcaption>公式サイトの画面（{jpDate(shotDates[shot])}撮影）</figcaption>
                 </figure>
               ) : (
                 <figure className="sm-fac-photo">
