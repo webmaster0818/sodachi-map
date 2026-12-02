@@ -156,6 +156,13 @@ const EXCLUDED: { pref: string; id: string; name: string; reason: string }[] = [
     name: "発達支援センター　コメット2",
     reason: "運営法人サイトに「2026年3月31日に閉所しました」・事業は株式会社テトラが引き継ぎ",
   },
+  {
+    // 2026-12-02 画面撮影（西宮市）で見つけた閉所。施主 mi26rock 12/2 判断一任（msg 1577478482529878168）→ 閉所は外す。https://rits-edison.com/ に「リッツエジソンスクールは 7 月末日をもちまして閉所することとなりました」（令和８年７月・12/2 確認）
+    pref: "hyogo",
+    id: "2850902020",
+    name: "リッツエジソンスクール",
+    reason: "公式サイトに「7 月末日をもちまして閉所」（令和８年７月）",
+  },
 ];
 /**
  * 公式サイト等に「休止」の告知がある事業所。掲載は続け、カードに「運営休止中」と出す（施主 mi26rock 2026-12-02 判断を一任→推奨案 C・msg 1577478482529878168）。
@@ -175,7 +182,8 @@ const SUSPENDED: { pref: string; id: string; svc?: Facility["svc"]; name: string
  * 2026-11-30 copainsakurahk.com → 海外のギャンブル系サイトへ 301（2026-12-02 再確認）。施主判断一任→推奨案 A（msg 1577478482529878168）。
  */
 // 2026-12-02 追加：tsubomi2024.com（鹿児島市 あさがお→美容の記事）・k-ikusei.jp（福山市 神辺育成会→貸別荘の案内）
-const BAD_URL_HOSTS = ["copainsakurahk.com", "tsubomi2024.com", "k-ikusei.jp"];
+// 2026-12-02 追加：amiesmile.com（西宮市 Amie Smile→ピンズの記事）
+const BAD_URL_HOSTS = ["copainsakurahk.com", "tsubomi2024.com", "k-ikusei.jp", "amiesmile.com"];
 const badUrl = (u: string) => {
   try {
     const h = new URL(u).hostname.replace(/^www\./, "");
