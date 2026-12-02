@@ -163,6 +163,13 @@ const EXCLUDED: { pref: string; id: string; name: string; reason: string }[] = [
     name: "リッツエジソンスクール",
     reason: "公式サイトに「7 月末日をもちまして閉所」（令和８年７月）",
   },
+  {
+    // 2026-12-02 画面撮影（尼崎市）で見つけた閉所。施主 mi26rock 12/2 判断一任（msg 1577478482529878168）→ 閉所は外す。https://tomonowa.sub.jp/tk-top.html に「とものわ杭瀬は平成6年３月末終了致しました。」（年は原文のまま・12/2 確認）
+    pref: "hyogo",
+    id: "2853002026",
+    name: "重症心身障がい児童発達支援とものわ杭瀬",
+    reason: "公式サイトに「とものわ杭瀬は平成6年３月末終了致しました。」",
+  },
 ];
 /**
  * 公式サイト等に「休止」の告知がある事業所。掲載は続け、カードに「運営休止中」と出す（施主 mi26rock 2026-12-02 判断を一任→推奨案 C・msg 1577478482529878168）。
@@ -175,6 +182,7 @@ const SUSPENDED: { pref: string; id: string; svc?: Facility["svc"]; name: string
   { pref: "kyoto", id: "2650500164", svc: "jihatsu", name: "モンキーポッド輪", note: "⑭ 公式サイト「リニューアルに向けて臨時閉園中です。」", checked: "2026-11-30" },
   { pref: "niigata", id: "1550101370", name: "ちくたく白山", note: "⑯ 系列のちくたく大野のサイトに「ちくたく白山（休止中）」", checked: "2026-11-30" },
   { pref: "kanagawa", id: "1452601154", name: "リリーベル（矢部）", note: "⑰ 公式サイト「令和8年3月末日をもちまして、事業を一時休止」", checked: "2026-11-30" },
+  { pref: "nagasaki", id: "4250101856", name: "けこたまな　柳谷", note: "系列の けこたまな のサイトに「けこたまな 柳谷 ※現在営業休止中」（12/2 画面撮影 長崎市で発見）", checked: "2026-12-02" },
 ];
 
 /**
@@ -184,7 +192,8 @@ const SUSPENDED: { pref: string; id: string; svc?: Facility["svc"]; name: string
 // 2026-12-02 追加：tsubomi2024.com（鹿児島市 あさがお→美容の記事）・k-ikusei.jp（福山市 神辺育成会→貸別荘の案内）
 // 2026-12-02 追加：amiesmile.com（西宮市 Amie Smile→ピンズの記事）
 // 2026-12-02 追加：期限切れ・売り出し中で事業所と関係のない画面に飛ぶもの＝hajimete-hiroba.net（松山市 みのり・期限切れ→広告へ転送）・nakayoshi.co（川口市 なかよしサークル・ドメイン売り出しページ）
-const BAD_URL_HOSTS = ["copainsakurahk.com", "tsubomi2024.com", "k-ikusei.jp", "amiesmile.com", "hajimete-hiroba.net", "nakayoshi.co"];
+// 2026-12-02 追加：syahuku-niraikanai.com（那覇市 のびっと4事業所→スロットの記事へ転送）・chiisaiouchi.net（長崎市 のいちごのいえ・期限切れ）
+const BAD_URL_HOSTS = ["copainsakurahk.com", "tsubomi2024.com", "k-ikusei.jp", "amiesmile.com", "hajimete-hiroba.net", "nakayoshi.co", "syahuku-niraikanai.com", "chiisaiouchi.net"];
 const badUrl = (u: string) => {
   try {
     const h = new URL(u).hostname.replace(/^www\./, "");
