@@ -115,7 +115,7 @@ export default async function CityPage({ params }: { params: Promise<{ pref: str
       )}
 
       <h2 className="mt-10 text-xl font-bold">{c.city}の全事業所（{c.total}件）</h2>
-      <FacilityList items={c.list} />
+      <FacilityList items={c.list} anchor />
 
       <h2 className="mt-10 text-xl font-bold">よくある質問</h2>
       <div className="mt-3 space-y-3">

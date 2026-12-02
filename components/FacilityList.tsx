@@ -1,7 +1,9 @@
+import Link from "next/link";
 import type { Facility } from "@/lib/data";
 import { SVC_LABEL } from "@/lib/data";
 import SHOTS from "@/lib/shots.json";
 import SHOT_DATES from "@/lib/shot-dates.json";
+import { hasFacilityPage, anchorId } from "@/lib/facility";
 
 // 事業所の一覧表示。公表データにある値だけを出し、無い項目は「—」にする。
 // 「おすすめ」「人気」のような当サイトの評価は付けない(公表データに無いため)。
@@ -27,7 +29,8 @@ const PHOTO: Record<Facility["svc"], { src: string; alt: string }> = {
   jihatsu: { src: "/img/fac-jihatsu", alt: "児童発達支援の室内のイメージ(当サイトで作成した画像)" },
 };
 
-export default function FacilityList({ items, limit }: { items: Facility[]; limit?: number }) {
+// anchor: 個別ページを作らない事業所へのリンク先として、カードに id（f-<番号>-<種別>）を付ける。同じページで複数回出す一覧には付けない（id 重複を避ける）
+export default function FacilityList({ items, limit, anchor }: { items: Facility[]; limit?: number; anchor?: boolean }) {
   const list = limit ? items.slice(0, limit) : items;
   if (list.length === 0) {
     return <p className="mt-3 rounded-lg border border-[var(--line-strong)] bg-white p-4 text-sm">該当する事業所は、公表データの範囲では見つかりませんでした。</p>;
@@ -40,7 +43,7 @@ export default function FacilityList({ items, limit }: { items: Facility[]; limi
           const late = f.end !== null && f.end >= 18;
           const shot = f.url ? shots[`${f.id}|${f.svc}|${f.name}`] : undefined;
           return (
-            <li key={f.id + f.name} className="sm-fac">
+            <li key={f.id + f.name} className="sm-fac" id={anchor ? anchorId(f, items) : undefined}>
               {shot ? (
                 <figure className="sm-fac-shot">
                   <a href={f.url} target="_blank" rel="nofollow noopener noreferrer" className="sm-fac-photo is-shot">
@@ -86,9 +89,14 @@ export default function FacilityList({ items, limit }: { items: Facility[]; limi
                     <dd>{f.cap != null ? `${f.cap}名` : "—"}</dd>
                   </div>
                 </dl>
-                {f.url && (
+                {(f.url || hasFacilityPage(f)) && (
                   <div className="sm-fac-actions">
-                    <a href={f.url} target="_blank" rel="nofollow noopener noreferrer" className="sm-mini-btn">公式サイトを見る</a>
+                    {hasFacilityPage(f) && (
+                      <Link href={`/facility/${f.id}/`} className="sm-mini-btn">詳しく見る</Link>
+                    )}
+                    {f.url && (
+                      <a href={f.url} target="_blank" rel="nofollow noopener noreferrer" className="sm-mini-btn">公式サイトを見る</a>
+                    )}
                   </div>
                 )}
               </div>
