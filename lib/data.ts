@@ -183,7 +183,8 @@ const SUSPENDED: { pref: string; id: string; svc?: Facility["svc"]; name: string
  */
 // 2026-12-02 追加：tsubomi2024.com（鹿児島市 あさがお→美容の記事）・k-ikusei.jp（福山市 神辺育成会→貸別荘の案内）
 // 2026-12-02 追加：amiesmile.com（西宮市 Amie Smile→ピンズの記事）
-const BAD_URL_HOSTS = ["copainsakurahk.com", "tsubomi2024.com", "k-ikusei.jp", "amiesmile.com"];
+// 2026-12-02 追加：期限切れ・売り出し中で事業所と関係のない画面に飛ぶもの＝hajimete-hiroba.net（松山市 みのり・期限切れ→広告へ転送）・nakayoshi.co（川口市 なかよしサークル・ドメイン売り出しページ）
+const BAD_URL_HOSTS = ["copainsakurahk.com", "tsubomi2024.com", "k-ikusei.jp", "amiesmile.com", "hajimete-hiroba.net", "nakayoshi.co"];
 const badUrl = (u: string) => {
   try {
     const h = new URL(u).hostname.replace(/^www\./, "");
