@@ -27,6 +27,8 @@ export type Facility = {
   /** 平日の終了時刻(時・小数)。CSVから読めた場合のみ */
   end: number | null;
   start: number | null;
+  /** 休止の告知を確認した日（SUSPENDED に載っている事業所だけ） */
+  suspended?: string;
 };
 
 export type PrefStat = {
@@ -56,8 +58,111 @@ const EXCLUDED: { pref: string; id: string; name: string; reason: string }[] = [
     id: "1453801167",
     name: "Ｂｌｏｏｍ　Ｐｅｔｉｔ　＆　Ｇｒａｎｄ センター北教室",
     reason: "公式サイトに運営終了（2025-12-25）の告知",
+  },  {
+    // // 施主 mi26rock 2026-12-02「進めてください。判断についてはAIでお願いします！」(msg 1577478482529878168)で推奨案 A（閉所は外す）。告知は 2026-11-27〜30 の撮影時に確認（報告 1576703101530931361）
+    pref: "tokyo",
+    id: "1351100407",
+    name: "放課後デイ　レインボースター",
+    reason: "① 閉所の告知",
+  },
+  {
+    // // 施主 mi26rock 2026-12-02「進めてください。判断についてはAIでお願いします！」(msg 1577478482529878168)で推奨案 A（閉所は外す）。告知は 2026-11-27〜30 の撮影時に確認（報告 1576703101530931361）
+    pref: "tokyo",
+    id: "1351800311",
+    name: "ラルゴＫＩＤＳ　荒川",
+    reason: "② 閉所の告知",
+  },
+  {
+    // // 施主 mi26rock 2026-12-02「進めてください。判断についてはAIでお願いします！」(msg 1577478482529878168)で推奨案 A（閉所は外す）。告知は 2026-11-27〜30 の撮影時に確認（報告 1576703101530931361）
+    pref: "tokyo",
+    id: "1351800147",
+    name: "療養通所それいゆ",
+    reason: "③ 閉所の告知",
+  },
+  {
+    // // 施主 mi26rock 2026-12-02「進めてください。判断についてはAIでお願いします！」(msg 1577478482529878168)で推奨案 A（閉所は外す）。告知は 2026-11-27〜30 の撮影時に確認（報告 1576703101530931361）
+    pref: "tokyo",
+    id: "1350300206",
+    name: "KOKOZO　南青山",
+    reason: "④ 閉所の告知",
+  },
+  {
+    // // 施主 mi26rock 2026-12-02「進めてください。判断についてはAIでお願いします！」(msg 1577478482529878168)で推奨案 A（閉所は外す）。告知は 2026-11-27〜30 の撮影時に確認（報告 1576703101530931361）
+    pref: "osaka",
+    id: "2755220064",
+    name: "都島児童デイサービス",
+    reason: "⑤ 閉所の告知",
+  },
+  {
+    // // 施主 mi26rock 2026-12-02「進めてください。判断についてはAIでお願いします！」(msg 1577478482529878168)で推奨案 A（閉所は外す）。告知は 2026-11-27〜30 の撮影時に確認（報告 1576703101530931361）
+    pref: "aichi",
+    id: "2357600135",
+    name: "ぬくもり小幡",
+    reason: "⑥ 閉所の告知",
+  },
+  {
+    // // 施主 mi26rock 2026-12-02「進めてください。判断についてはAIでお願いします！」(msg 1577478482529878168)で推奨案 A（閉所は外す）。告知は 2026-11-27〜30 の撮影時に確認（報告 1576703101530931361）
+    pref: "fukuoka",
+    id: "4050202870",
+    name: "しんがくどう　八田",
+    reason: "⑦ 閉所の告知",
+  },
+  {
+    // // 施主 mi26rock 2026-12-02「進めてください。判断についてはAIでお願いします！」(msg 1577478482529878168)で推奨案 A（閉所は外す）。告知は 2026-11-27〜30 の撮影時に確認（報告 1576703101530931361）
+    pref: "kyoto",
+    id: "2650900182",
+    name: "あっとわと",
+    reason: "⑪ 公式サイト「2026年3月31日をもちまして閉所いたします。」",
+  },
+  {
+    // // 施主 mi26rock 2026-12-02「進めてください。判断についてはAIでお願いします！」(msg 1577478482529878168)で推奨案 A（閉所は外す）。告知は 2026-11-27〜30 の撮影時に確認（報告 1576703101530931361）
+    pref: "kyoto",
+    id: "2650100049",
+    name: "ひばり学園",
+    reason: "⑫ 運営法人の文書「閉園につきましては、令和6年3月末を予定しております。」",
+  },
+  {
+    // // 施主 mi26rock 2026-12-02「進めてください。判断についてはAIでお願いします！」(msg 1577478482529878168)で推奨案 A（閉所は外す）。告知は 2026-11-27〜30 の撮影時に確認（報告 1576703101530931361）
+    pref: "kyoto",
+    id: "2650900307",
+    name: "JOJOLABO",
+    reason: "⑬ 運営会社の沿革「2026年6月30日 JOJOLABO 閉所」（JOJO TRANSFORM は事業所として残るため掲載継続）",
+  },
+  {
+    // // 施主 mi26rock 2026-12-02「進めてください。判断についてはAIでお願いします！」(msg 1577478482529878168)で推奨案 A（閉所は外す）。告知は 2026-11-27〜30 の撮影時に確認（報告 1576703101530931361）
+    pref: "kumamoto",
+    id: "4350100410",
+    name: "パッソン熊本サテライトスペース",
+    reason: "⑮ 運営会社のお知らせ「8月末をもってパッソン熊本サテライトスペースを廃止いたします。」（2026-08-18）",
   },
 ];
+/**
+ * 公式サイト等に「休止」の告知がある事業所。掲載は続け、カードに「運営休止中」と出す（施主 mi26rock 2026-12-02 判断を一任→推奨案 C・msg 1577478482529878168）。
+ * svc を省くと、その番号の両方の種別に付ける。checked は告知を確認した日（2026-11-27〜30 の撮影時・報告 1576703101530931361）。
+ */
+const SUSPENDED: { pref: string; id: string; svc?: Facility["svc"]; name: string; note: string; checked: string }[] = [
+  { pref: "hokkaido", id: "0150901395", name: "グラン・シード 北野ルーム", note: "⑧ 公式サイトに休止の告知", checked: "2026-11-30" },
+  { pref: "kanagawa", id: "1455500098", svc: "jihatsu", name: "パオ", note: "⑨ 公式サイト「2025.5まで営業。6月から休止となります。」", checked: "2026-11-30" },
+  { pref: "hyogo", id: "2850200748", name: "放課後等デイサービス　ホーリービンゴ", note: "⑩ 運営法人のページに「（現在休止中）」", checked: "2026-11-30" },
+  { pref: "kyoto", id: "2650500164", svc: "jihatsu", name: "モンキーポッド輪", note: "⑭ 公式サイト「リニューアルに向けて臨時閉園中です。」", checked: "2026-11-30" },
+  { pref: "niigata", id: "1550101370", name: "ちくたく白山", note: "⑯ 系列のちくたく大野のサイトに「ちくたく白山（休止中）」", checked: "2026-11-30" },
+  { pref: "kanagawa", id: "1452601154", name: "リリーベル（矢部）", note: "⑰ 公式サイト「令和8年3月末日をもちまして、事業を一時休止」", checked: "2026-11-30" },
+];
+
+/**
+ * 公表データの URL が、事業所と関係のないサイトへ転送されている（ドメインの乗っ取り）もの。リンクと画面を出さない。
+ * 2026-11-30 copainsakurahk.com → 海外のギャンブル系サイトへ 301（2026-12-02 再確認）。施主判断一任→推奨案 A（msg 1577478482529878168）。
+ */
+const BAD_URL_HOSTS = ["copainsakurahk.com"];
+const badUrl = (u: string) => {
+  try {
+    const h = new URL(u).hostname.replace(/^www\./, "");
+    return BAD_URL_HOSTS.includes(h);
+  } catch {
+    return false;
+  }
+};
+
 const excludedIds = (slug: string) => new Set(EXCLUDED.filter((e) => e.pref === slug).map((e) => e.id));
 
 const cache = new Map<string, Facility[]>();
@@ -67,7 +172,12 @@ export function loadPref(slug: string): Facility[] {
   const p = path.join(DIR, `pref-${slug}.json`);
   if (!fs.existsSync(p)) return [];
   const ex = excludedIds(slug);
-  const items: Facility[] = (JSON.parse(fs.readFileSync(p, "utf-8")).items as Facility[]).filter((f) => !ex.has(f.id));
+  const items: Facility[] = (JSON.parse(fs.readFileSync(p, "utf-8")).items as Facility[])
+    .filter((f) => !ex.has(f.id))
+    .map((f) => {
+      const s = SUSPENDED.find((x) => x.pref === slug && x.id === f.id && (!x.svc || x.svc === f.svc));
+      return { ...f, url: f.url && badUrl(f.url) ? "" : f.url, ...(s ? { suspended: s.checked } : {}) };
+    });
   cache.set(slug, items);
   return items;
 }

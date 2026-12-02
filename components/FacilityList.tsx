@@ -60,6 +60,9 @@ export default function FacilityList({ items, limit }: { items: Facility[]; limi
               <div className="min-w-0">
                 <p className="jm-tag jm-tag-on">{SVC_LABEL[f.svc]}</p>
                 <p className="sm-fac-name mt-1">{f.name}</p>
+                {f.suspended && (
+                  <p className="mt-1 text-xs font-bold text-[#b42318]">運営休止中（公式サイト等の休止の告知を{jpDate(f.suspended)}に確認）</p>
+                )}
                 <p className="sm-fac-meta">
                   {f.city}
                   {f.addr}
