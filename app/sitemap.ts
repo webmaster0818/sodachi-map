@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { INDEX, loadPref, cityList } from "@/lib/data";
+import { facilityPages } from "@/lib/facility";
 
 export const dynamic = "force-static";
 
@@ -25,8 +26,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       routes.push(`/area/${p.slug}/${encodeURIComponent(c.city)}`);
     }
   }
-  return routes.map((r) => ({
+  const out: MetadataRoute.Sitemap = routes.map((r) => ({
     url: `${BASE}${r}/`.replace(/\/\/$/, "/"),
     lastModified: LASTMOD,
   }));
+  // 事業所の個別ページ（公式サイトの画面がある事業所・施主 mi26rock 12/3 A 承認）
+  for (const id of facilityPages().keys()) {
+    out.push({ url: `${BASE}/facility/${id}/`, lastModified: "2026-12-03" });
+  }
+  return out;
 }
