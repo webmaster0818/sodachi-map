@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { INDEX, loadPref, cityList } from "@/lib/data";
-import { facilityPages } from "@/lib/facility";
+import { facilityPages, shotDate } from "@/lib/facility";
 
 export const dynamic = "force-static";
 
@@ -31,8 +31,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: LASTMOD,
   }));
   // 事業所の個別ページ（公式サイトの画面がある事業所・施主 mi26rock 12/3 A 承認）
-  for (const id of facilityPages().keys()) {
-    out.push({ url: `${BASE}/facility/${id}/`, lastModified: "2026-12-03" });
+  // lastmod は公開日（12/3）か、それより後に撮影した画面ならその撮影日
+  for (const [id, fp] of facilityPages()) {
+    const d = shotDate(fp.shot);
+    out.push({ url: `${BASE}/facility/${id}/`, lastModified: d > "2026-12-03" ? d : "2026-12-03" });
   }
   return out;
 }
