@@ -5,7 +5,7 @@ usage: enqueue.py <batch_dir> <shot_date YYYY-MM-DD>
 前提：<batch_dir>/review-done があること（目視の担当が全シートを見終えた印）。採用候補が1件でも目視シートに載っていなければ止まる。
 review-drops.txt の形式は 12/11 と同じ「<sheet> #<n> <hash6> <理由>」。理由は child_photo / blank / overlay / not_facility /
 generic_page / municipal_page / closure_check。
-除外の一覧は docs/ss-excluded-<日付>.md（次の公開と一緒に commit される）。乗っ取り・閉所の疑いは reports/ に施主確認用として出す。
+除外の一覧は docs/ss-excluded-<バッチ名 r日付-時刻>.md（12/4・12/11 の手作業分の文書は上書きしない）（次の公開と一緒に commit される）。乗っ取り・閉所の疑いは reports/ に施主確認用として出す。
 """
 import json, glob, os, sys, subprocess, collections
 from common import REPO, W, QUEUE, BACKLOG, REPORTS, PN, jload, jsave
@@ -60,7 +60,7 @@ for r in sorted(rej, key=lambda r: (LABEL.get(r['verdict'], r['verdict']), r['pr
     names = ' / '.join(dict.fromkeys(f['name'] for f in r['facs']))
     L.append('| %s | %s | %s | %s | %s |' % (LABEL.get(r['verdict'], r['verdict']), PN[r['pref']], cl(r['url']), cl(names),
              cl(r.get('err') or r.get('title') or (str(r.get('status')) if r.get('status') else ''))))
-open(os.path.join(REPO, 'docs', 'ss-excluded-%s.md' % ymd), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+open(os.path.join(REPO, 'docs', 'ss-excluded-%s.md' % os.path.basename(bdir.rstrip('/'))), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
 # 施主確認用：乗っ取り・期限切れ・閉所の疑い（リンクは自動では外さない）
 sus = [r for r in J if r['verdict'] in ('adult_gambling_or_unrelated', 'parking_or_closed', 'visual_closure_check', 'visual_not_facility')]
 R = ['# 撮影 %s：乗っ取り・期限切れ・閉所の疑い（施主確認用・未対応）' % DATE, '',

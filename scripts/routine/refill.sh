@@ -7,7 +7,7 @@ set -uo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 W="${HOUDAY_ROUTINE_DIR:-$(cd "$HERE/../../.." && pwd)/growth/mi26rock/houday-routine}"
 MAXU="${1:-300}"
-D=$(date +%F); B="$W/batches/r$(date +%Y%m%d)"
+D=$(date +%F); B="$W/batches/r$(date +%Y%m%d-%H%M)"   # 同じ日に2回動いても前のバッチを上書きしない
 mkdir -p "$B"
 cp "$HERE/shoot.mjs" "$HERE/judge.py" "$HERE/mksheets.py" "$B/"
 echo "== refill $D → $B"
