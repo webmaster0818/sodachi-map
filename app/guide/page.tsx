@@ -134,6 +134,13 @@ export default function GuidePage() {
         ))}
       </div>
 
+      <h2 className="mt-10 text-xl font-bold">制度の解説</h2>
+      <ul className="mt-3 space-y-2 text-sm leading-relaxed">
+        <li>・<Link href="/guide/soudan-shien/" className="link">障害児相談支援とは（利用計画の作成と都道府県別の事業所数）</Link></li>
+        <li>・<Link href="/guide/hoikusho-houmon/" className="link">保育所等訪問支援とは（対象・訪問の頻度・費用）</Link></li>
+        <li>・<Link href="/guide/futoko/" className="link">放課後等デイサービスと不登校（個別サポート加算（Ⅲ））</Link></li>
+      </ul>
+
       <p className="mt-8 text-sm">
         <Link href="/area/" className="link">→ エリアから事業所を探す</Link>
         {" ／ "}

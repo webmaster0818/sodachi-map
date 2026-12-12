@@ -1,0 +1,823 @@
+{
+ "surveyedAt": "2026年3月末",
+ "soudan": {
+  "total": 9856,
+  "satOpen": 1535,
+  "prefs": [
+   {
+    "pref": "北海道",
+    "slug": "hokkaido",
+    "soudan": 459,
+    "tsusho": 2683
+   },
+   {
+    "pref": "青森県",
+    "slug": "aomori",
+    "soudan": 131,
+    "tsusho": 361
+   },
+   {
+    "pref": "岩手県",
+    "slug": "iwate",
+    "soudan": 98,
+    "tsusho": 274
+   },
+   {
+    "pref": "宮城県",
+    "slug": "miyagi",
+    "soudan": 166,
+    "tsusho": 597
+   },
+   {
+    "pref": "秋田県",
+    "slug": "akita",
+    "soudan": 80,
+    "tsusho": 164
+   },
+   {
+    "pref": "山形県",
+    "slug": "yamagata",
+    "soudan": 72,
+    "tsusho": 244
+   },
+   {
+    "pref": "福島県",
+    "slug": "fukushima",
+    "soudan": 129,
+    "tsusho": 557
+   },
+   {
+    "pref": "茨城県",
+    "slug": "ibaraki",
+    "soudan": 236,
+    "tsusho": 949
+   },
+   {
+    "pref": "栃木県",
+    "slug": "tochigi",
+    "soudan": 180,
+    "tsusho": 681
+   },
+   {
+    "pref": "群馬県",
+    "slug": "gunma",
+    "soudan": 130,
+    "tsusho": 598
+   },
+   {
+    "pref": "埼玉県",
+    "slug": "saitama",
+    "soudan": 321,
+    "tsusho": 2129
+   },
+   {
+    "pref": "千葉県",
+    "slug": "chiba",
+    "soudan": 390,
+    "tsusho": 2013
+   },
+   {
+    "pref": "東京都",
+    "slug": "tokyo",
+    "soudan": 615,
+    "tsusho": 2371
+   },
+   {
+    "pref": "神奈川県",
+    "slug": "kanagawa",
+    "soudan": 380,
+    "tsusho": 2368
+   },
+   {
+    "pref": "新潟県",
+    "slug": "niigata",
+    "soudan": 138,
+    "tsusho": 423
+   },
+   {
+    "pref": "富山県",
+    "slug": "toyama",
+    "soudan": 69,
+    "tsusho": 248
+   },
+   {
+    "pref": "石川県",
+    "slug": "ishikawa",
+    "soudan": 113,
+    "tsusho": 335
+   },
+   {
+    "pref": "福井県",
+    "slug": "fukui",
+    "soudan": 90,
+    "tsusho": 194
+   },
+   {
+    "pref": "山梨県",
+    "slug": "yamanashi",
+    "soudan": 100,
+    "tsusho": 229
+   },
+   {
+    "pref": "長野県",
+    "slug": "nagano",
+    "soudan": 244,
+    "tsusho": 460
+   },
+   {
+    "pref": "岐阜県",
+    "slug": "gifu",
+    "soudan": 153,
+    "tsusho": 632
+   },
+   {
+    "pref": "静岡県",
+    "slug": "shizuoka",
+    "soudan": 219,
+    "tsusho": 1087
+   },
+   {
+    "pref": "愛知県",
+    "slug": "aichi",
+    "soudan": 567,
+    "tsusho": 2829
+   },
+   {
+    "pref": "三重県",
+    "slug": "mie",
+    "soudan": 135,
+    "tsusho": 622
+   },
+   {
+    "pref": "滋賀県",
+    "slug": "shiga",
+    "soudan": 87,
+    "tsusho": 380
+   },
+   {
+    "pref": "京都府",
+    "slug": "kyoto",
+    "soudan": 151,
+    "tsusho": 557
+   },
+   {
+    "pref": "大阪府",
+    "slug": "osaka",
+    "soudan": 1092,
+    "tsusho": 4627
+   },
+   {
+    "pref": "兵庫県",
+    "slug": "hyogo",
+    "soudan": 398,
+    "tsusho": 1977
+   },
+   {
+    "pref": "奈良県",
+    "slug": "nara",
+    "soudan": 179,
+    "tsusho": 617
+   },
+   {
+    "pref": "和歌山県",
+    "slug": "wakayama",
+    "soudan": 129,
+    "tsusho": 283
+   },
+   {
+    "pref": "鳥取県",
+    "slug": "tottori",
+    "soudan": 61,
+    "tsusho": 142
+   },
+   {
+    "pref": "島根県",
+    "slug": "shimane",
+    "soudan": 81,
+    "tsusho": 181
+   },
+   {
+    "pref": "岡山県",
+    "slug": "okayama",
+    "soudan": 167,
+    "tsusho": 628
+   },
+   {
+    "pref": "広島県",
+    "slug": "hiroshima",
+    "soudan": 208,
+    "tsusho": 1035
+   },
+   {
+    "pref": "山口県",
+    "slug": "yamaguchi",
+    "soudan": 99,
+    "tsusho": 350
+   },
+   {
+    "pref": "徳島県",
+    "slug": "tokushima",
+    "soudan": 56,
+    "tsusho": 342
+   },
+   {
+    "pref": "香川県",
+    "slug": "kagawa",
+    "soudan": 71,
+    "tsusho": 250
+   },
+   {
+    "pref": "愛媛県",
+    "slug": "ehime",
+    "soudan": 135,
+    "tsusho": 415
+   },
+   {
+    "pref": "高知県",
+    "slug": "kochi",
+    "soudan": 75,
+    "tsusho": 189
+   },
+   {
+    "pref": "福岡県",
+    "slug": "fukuoka",
+    "soudan": 489,
+    "tsusho": 2107
+   },
+   {
+    "pref": "佐賀県",
+    "slug": "saga",
+    "soudan": 89,
+    "tsusho": 418
+   },
+   {
+    "pref": "長崎県",
+    "slug": "nagasaki",
+    "soudan": 130,
+    "tsusho": 577
+   },
+   {
+    "pref": "熊本県",
+    "slug": "kumamoto",
+    "soudan": 207,
+    "tsusho": 735
+   },
+   {
+    "pref": "大分県",
+    "slug": "oita",
+    "soudan": 140,
+    "tsusho": 503
+   },
+   {
+    "pref": "宮崎県",
+    "slug": "miyazaki",
+    "soudan": 164,
+    "tsusho": 400
+   },
+   {
+    "pref": "鹿児島県",
+    "slug": "kagoshima",
+    "soudan": 240,
+    "tsusho": 1111
+   },
+   {
+    "pref": "沖縄県",
+    "slug": "okinawa",
+    "soudan": 193,
+    "tsusho": 1141
+   }
+  ]
+ },
+ "houmon": {
+  "total": 3995,
+  "sameAsTsusho": 3753,
+  "satOpen": 776,
+  "prefs": [
+   {
+    "pref": "北海道",
+    "slug": "hokkaido",
+    "houmon": 215
+   },
+   {
+    "pref": "青森県",
+    "slug": "aomori",
+    "houmon": 49
+   },
+   {
+    "pref": "岩手県",
+    "slug": "iwate",
+    "houmon": 30
+   },
+   {
+    "pref": "宮城県",
+    "slug": "miyagi",
+    "houmon": 37
+   },
+   {
+    "pref": "秋田県",
+    "slug": "akita",
+    "houmon": 14
+   },
+   {
+    "pref": "山形県",
+    "slug": "yamagata",
+    "houmon": 30
+   },
+   {
+    "pref": "福島県",
+    "slug": "fukushima",
+    "houmon": 52
+   },
+   {
+    "pref": "茨城県",
+    "slug": "ibaraki",
+    "houmon": 53
+   },
+   {
+    "pref": "栃木県",
+    "slug": "tochigi",
+    "houmon": 51
+   },
+   {
+    "pref": "群馬県",
+    "slug": "gunma",
+    "houmon": 25
+   },
+   {
+    "pref": "埼玉県",
+    "slug": "saitama",
+    "houmon": 214
+   },
+   {
+    "pref": "千葉県",
+    "slug": "chiba",
+    "houmon": 194
+   },
+   {
+    "pref": "東京都",
+    "slug": "tokyo",
+    "houmon": 173
+   },
+   {
+    "pref": "神奈川県",
+    "slug": "kanagawa",
+    "houmon": 204
+   },
+   {
+    "pref": "新潟県",
+    "slug": "niigata",
+    "houmon": 32
+   },
+   {
+    "pref": "富山県",
+    "slug": "toyama",
+    "houmon": 15
+   },
+   {
+    "pref": "石川県",
+    "slug": "ishikawa",
+    "houmon": 18
+   },
+   {
+    "pref": "福井県",
+    "slug": "fukui",
+    "houmon": 31
+   },
+   {
+    "pref": "山梨県",
+    "slug": "yamanashi",
+    "houmon": 16
+   },
+   {
+    "pref": "長野県",
+    "slug": "nagano",
+    "houmon": 51
+   },
+   {
+    "pref": "岐阜県",
+    "slug": "gifu",
+    "houmon": 37
+   },
+   {
+    "pref": "静岡県",
+    "slug": "shizuoka",
+    "houmon": 139
+   },
+   {
+    "pref": "愛知県",
+    "slug": "aichi",
+    "houmon": 176
+   },
+   {
+    "pref": "三重県",
+    "slug": "mie",
+    "houmon": 41
+   },
+   {
+    "pref": "滋賀県",
+    "slug": "shiga",
+    "houmon": 35
+   },
+   {
+    "pref": "京都府",
+    "slug": "kyoto",
+    "houmon": 46
+   },
+   {
+    "pref": "大阪府",
+    "slug": "osaka",
+    "houmon": 383
+   },
+   {
+    "pref": "兵庫県",
+    "slug": "hyogo",
+    "houmon": 207
+   },
+   {
+    "pref": "奈良県",
+    "slug": "nara",
+    "houmon": 61
+   },
+   {
+    "pref": "和歌山県",
+    "slug": "wakayama",
+    "houmon": 38
+   },
+   {
+    "pref": "鳥取県",
+    "slug": "tottori",
+    "houmon": 20
+   },
+   {
+    "pref": "島根県",
+    "slug": "shimane",
+    "houmon": 19
+   },
+   {
+    "pref": "岡山県",
+    "slug": "okayama",
+    "houmon": 67
+   },
+   {
+    "pref": "広島県",
+    "slug": "hiroshima",
+    "houmon": 79
+   },
+   {
+    "pref": "山口県",
+    "slug": "yamaguchi",
+    "houmon": 34
+   },
+   {
+    "pref": "徳島県",
+    "slug": "tokushima",
+    "houmon": 46
+   },
+   {
+    "pref": "香川県",
+    "slug": "kagawa",
+    "houmon": 29
+   },
+   {
+    "pref": "愛媛県",
+    "slug": "ehime",
+    "houmon": 38
+   },
+   {
+    "pref": "高知県",
+    "slug": "kochi",
+    "houmon": 63
+   },
+   {
+    "pref": "福岡県",
+    "slug": "fukuoka",
+    "houmon": 217
+   },
+   {
+    "pref": "佐賀県",
+    "slug": "saga",
+    "houmon": 31
+   },
+   {
+    "pref": "長崎県",
+    "slug": "nagasaki",
+    "houmon": 98
+   },
+   {
+    "pref": "熊本県",
+    "slug": "kumamoto",
+    "houmon": 136
+   },
+   {
+    "pref": "大分県",
+    "slug": "oita",
+    "houmon": 72
+   },
+   {
+    "pref": "宮崎県",
+    "slug": "miyazaki",
+    "houmon": 70
+   },
+   {
+    "pref": "鹿児島県",
+    "slug": "kagoshima",
+    "houmon": 185
+   },
+   {
+    "pref": "沖縄県",
+    "slug": "okinawa",
+    "houmon": 124
+   }
+  ]
+ },
+ "houdayStart": {
+  "published": 20641,
+  "by10": 5955,
+  "before12": 7692,
+  "from14": 7474,
+  "prefs": [
+   {
+    "pref": "北海道",
+    "slug": "hokkaido",
+    "published": 1192,
+    "before12": 775
+   },
+   {
+    "pref": "青森県",
+    "slug": "aomori",
+    "published": 192,
+    "before12": 121
+   },
+   {
+    "pref": "岩手県",
+    "slug": "iwate",
+    "published": 152,
+    "before12": 97
+   },
+   {
+    "pref": "宮城県",
+    "slug": "miyagi",
+    "published": 316,
+    "before12": 131
+   },
+   {
+    "pref": "秋田県",
+    "slug": "akita",
+    "published": 100,
+    "before12": 51
+   },
+   {
+    "pref": "山形県",
+    "slug": "yamagata",
+    "published": 143,
+    "before12": 53
+   },
+   {
+    "pref": "福島県",
+    "slug": "fukushima",
+    "published": 285,
+    "before12": 101
+   },
+   {
+    "pref": "茨城県",
+    "slug": "ibaraki",
+    "published": 383,
+    "before12": 122
+   },
+   {
+    "pref": "栃木県",
+    "slug": "tochigi",
+    "published": 356,
+    "before12": 174
+   },
+   {
+    "pref": "群馬県",
+    "slug": "gunma",
+    "published": 311,
+    "before12": 60
+   },
+   {
+    "pref": "埼玉県",
+    "slug": "saitama",
+    "published": 920,
+    "before12": 334
+   },
+   {
+    "pref": "千葉県",
+    "slug": "chiba",
+    "published": 829,
+    "before12": 267
+   },
+   {
+    "pref": "東京都",
+    "slug": "tokyo",
+    "published": 986,
+    "before12": 195
+   },
+   {
+    "pref": "神奈川県",
+    "slug": "kanagawa",
+    "published": 1214,
+    "before12": 365
+   },
+   {
+    "pref": "新潟県",
+    "slug": "niigata",
+    "published": 274,
+    "before12": 117
+   },
+   {
+    "pref": "富山県",
+    "slug": "toyama",
+    "published": 147,
+    "before12": 96
+   },
+   {
+    "pref": "石川県",
+    "slug": "ishikawa",
+    "published": 153,
+    "before12": 73
+   },
+   {
+    "pref": "福井県",
+    "slug": "fukui",
+    "published": 119,
+    "before12": 56
+   },
+   {
+    "pref": "山梨県",
+    "slug": "yamanashi",
+    "published": 131,
+    "before12": 40
+   },
+   {
+    "pref": "長野県",
+    "slug": "nagano",
+    "published": 268,
+    "before12": 48
+   },
+   {
+    "pref": "岐阜県",
+    "slug": "gifu",
+    "published": 389,
+    "before12": 104
+   },
+   {
+    "pref": "静岡県",
+    "slug": "shizuoka",
+    "published": 589,
+    "before12": 184
+   },
+   {
+    "pref": "愛知県",
+    "slug": "aichi",
+    "published": 1439,
+    "before12": 414
+   },
+   {
+    "pref": "三重県",
+    "slug": "mie",
+    "published": 352,
+    "before12": 147
+   },
+   {
+    "pref": "滋賀県",
+    "slug": "shiga",
+    "published": 188,
+    "before12": 58
+   },
+   {
+    "pref": "京都府",
+    "slug": "kyoto",
+    "published": 361,
+    "before12": 94
+   },
+   {
+    "pref": "大阪府",
+    "slug": "osaka",
+    "published": 1850,
+    "before12": 1081
+   },
+   {
+    "pref": "兵庫県",
+    "slug": "hyogo",
+    "published": 953,
+    "before12": 220
+   },
+   {
+    "pref": "奈良県",
+    "slug": "nara",
+    "published": 230,
+    "before12": 124
+   },
+   {
+    "pref": "和歌山県",
+    "slug": "wakayama",
+    "published": 134,
+    "before12": 61
+   },
+   {
+    "pref": "鳥取県",
+    "slug": "tottori",
+    "published": 88,
+    "before12": 44
+   },
+   {
+    "pref": "島根県",
+    "slug": "shimane",
+    "published": 123,
+    "before12": 30
+   },
+   {
+    "pref": "岡山県",
+    "slug": "okayama",
+    "published": 292,
+    "before12": 129
+   },
+   {
+    "pref": "広島県",
+    "slug": "hiroshima",
+    "published": 665,
+    "before12": 131
+   },
+   {
+    "pref": "山口県",
+    "slug": "yamaguchi",
+    "published": 190,
+    "before12": 62
+   },
+   {
+    "pref": "徳島県",
+    "slug": "tokushima",
+    "published": 160,
+    "before12": 72
+   },
+   {
+    "pref": "香川県",
+    "slug": "kagawa",
+    "published": 130,
+    "before12": 66
+   },
+   {
+    "pref": "愛媛県",
+    "slug": "ehime",
+    "published": 261,
+    "before12": 81
+   },
+   {
+    "pref": "高知県",
+    "slug": "kochi",
+    "published": 98,
+    "before12": 36
+   },
+   {
+    "pref": "福岡県",
+    "slug": "fukuoka",
+    "published": 1223,
+    "before12": 393
+   },
+   {
+    "pref": "佐賀県",
+    "slug": "saga",
+    "published": 235,
+    "before12": 62
+   },
+   {
+    "pref": "長崎県",
+    "slug": "nagasaki",
+    "published": 299,
+    "before12": 86
+   },
+   {
+    "pref": "熊本県",
+    "slug": "kumamoto",
+    "published": 434,
+    "before12": 121
+   },
+   {
+    "pref": "大分県",
+    "slug": "oita",
+    "published": 241,
+    "before12": 67
+   },
+   {
+    "pref": "宮崎県",
+    "slug": "miyazaki",
+    "published": 201,
+    "before12": 79
+   },
+   {
+    "pref": "鹿児島県",
+    "slug": "kagoshima",
+    "published": 562,
+    "before12": 213
+   },
+   {
+    "pref": "沖縄県",
+    "slug": "okinawa",
+    "published": 483,
+    "before12": 257
+   }
+  ]
+ }
+}

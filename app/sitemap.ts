@@ -6,6 +6,13 @@ export const dynamic = "force-static";
 
 const BASE = "https://houday-sagashi.com";
 const LASTMOD = "2026-10-01";
+// 制度解説ページ（kwexp・公開日）
+const ROUTE_LASTMOD: Record<string, string> = {
+  "/guide": "2026-12-13",
+  "/guide/soudan-shien": "2026-12-13",
+  "/guide/hoikusho-houmon": "2026-12-13",
+  "/guide/futoko": "2026-12-13",
+};
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes: string[] = [
@@ -14,6 +21,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/saturday",
     "/late",
     "/guide",
+    "/guide/soudan-shien",
+    "/guide/hoikusho-houmon",
+    "/guide/futoko",
     "/service/houkago-day",
     "/service/jidou-hattatsu",
     "/about",
@@ -28,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
   const out: MetadataRoute.Sitemap = routes.map((r) => ({
     url: `${BASE}${r}/`.replace(/\/\/$/, "/"),
-    lastModified: LASTMOD,
+    lastModified: ROUTE_LASTMOD[r] || LASTMOD,
   }));
   // 事業所の個別ページ（公式サイトの画面がある事業所・施主 mi26rock 12/3 A 承認）
   // lastmod は公開日（12/3）か、それより後に撮影した画面ならその撮影日
