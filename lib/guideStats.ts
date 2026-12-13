@@ -13,6 +13,26 @@ export type GuideStats = {
     from14: number;
     prefs: { pref: string; slug: string; published: number; before12: number }[];
   };
+  ryouiku: {
+    jihatsu: number;
+    houday: number;
+    kyotaku: number;
+    houmon: number;
+    iryo: number;
+    soudan: number;
+    prefs: { pref: string; slug: string; jihatsu: number; houday: number; kyotaku: number; houmon: number }[];
+  };
+  houdayHoliday: {
+    total: number;
+    memoKw: number;
+    withTime: number;
+    by10: number;
+    bonOff: number;
+    summerOff: number;
+    holOpen: number;
+    satOpen: number;
+    prefs: { pref: string; slug: string; total: number; memoKw: number; bonOff: number }[];
+  };
 };
 
 export const GSTATS: GuideStats = JSON.parse(
