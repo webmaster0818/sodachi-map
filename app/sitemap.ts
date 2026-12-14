@@ -15,6 +15,7 @@ const ROUTE_LASTMOD: Record<string, string> = {
   "/guide/ryouiku-shurui": "2026-12-14",
   "/guide/natsuyasumi": "2026-12-14",
   "/guide/koukousei": "2026-12-14",
+  "/guide/self-plan": "2026-12-15",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -30,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/guide/ryouiku-shurui",
     "/guide/natsuyasumi",
     "/guide/koukousei",
+    "/guide/self-plan",
     "/service/houkago-day",
     "/service/jidou-hattatsu",
     "/about",

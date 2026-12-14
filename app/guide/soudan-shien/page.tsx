@@ -157,6 +157,8 @@ export default function Page() {
         {" ／ "}
         <Link href="/guide/futoko/" className="link">→ 放課後等デイサービスと不登校</Link>
         {" ／ "}
+        <Link href="/guide/self-plan/" className="link">→ セルフプラン（保護者が作る計画案）</Link>
+        {" ／ "}
         <Link href="/area/" className="link">→ エリアから事業所を探す</Link>
       </p>
       <SourceNote />
