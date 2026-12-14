@@ -141,6 +141,7 @@ export default function GuidePage() {
         <li>・<Link href="/guide/futoko/" className="link">放課後等デイサービスと不登校（個別サポート加算（Ⅲ））</Link></li>
         <li>・<Link href="/guide/ryouiku-shurui/" className="link">療育の種類（障害児通所支援の4つのサービスと支援の5領域）</Link></li>
         <li>・<Link href="/guide/natsuyasumi/" className="link">放課後等デイサービスの夏休み（学校休業日の利用時間とお盆休み）</Link></li>
+        <li>・<Link href="/guide/koukousei/" className="link">放課後等デイサービスと高校生（対象年齢と20歳までの延長）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">

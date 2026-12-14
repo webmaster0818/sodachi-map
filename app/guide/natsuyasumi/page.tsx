@@ -146,6 +146,8 @@ export default function Page() {
         <Link href="/service/houkago-day/" className="link">→ 放課後等デイサービスとは</Link>
         {" ／ "}
         <Link href="/guide/ryouiku-shurui/" className="link">→ 療育の種類</Link>
+        {" ／ "}
+        <Link href="/guide/koukousei/" className="link">→ 高校生の利用</Link>
       </p>
       <SourceNote />
     </main>
