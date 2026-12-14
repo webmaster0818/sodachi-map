@@ -71,7 +71,7 @@ def plan(n):
 
 def main():
     cmd = sys.argv[1]
-    n = int(sys.argv[2]) if len(sys.argv) > 2 else 50
+    n = int(sys.argv[2]) if len(sys.argv) > 2 else 25   # 2026-12-14 施主 mi26rock：1日 50→25（run.sh の既定と同じ）
     if cmd in ('plan', 'apply'):
         if cmd == 'apply' and os.path.exists(PENDING):
             sys.exit('pending.json が残っています（前回の commit/rollback が済んでいない）。手で確認してください')

@@ -1,6 +1,6 @@
 #!/bin/bash
 # houday-sagashi.com の定時ルーチン（2026-12-11 施主 mi26rock 承認）。launchd com.mediax.job-houday-routine から毎朝 06:30 に `run.sh auto`。
-#   ① daily      キュー（判定済みの画面）から最大 N 事業所（既定 50）の個別ページを追加 → build → precheck → push → origin/main 着弾確認 → 本番 200 確認
+#   ① daily      キュー（判定済みの画面）から最大 N 事業所（既定 25・12/14 に 50 から変更）の個別ページを追加 → build → precheck → push → origin/main 着弾確認 → 本番 200 確認
 #                キューが少なくなったら refill.sh で撮影・判定・目視（claude -p）してキューに足す
 #   ③ linkcheck  月曜：個別ページのある事業所の公式URLを再確認し reports/linkcheck-<日付>.md に書く（何も直さない・消さない）
 #   ④ wam        毎日：WAM NET の新しいファイルが出ていないか確認。出たら（または毎月1日）取得して差分を reports/wam-diff-*.md に書く（反映は施主確認後）
@@ -17,7 +17,7 @@ REPO="$(cd "$HERE/../.." && pwd)"
 WS="$(cd "$REPO/.." && pwd)"
 W="${HOUDAY_ROUTINE_DIR:-$WS/growth/mi26rock/houday-routine}"
 export HOUDAY_ROUTINE_DIR="$W"
-N_DEFAULT="${HOUDAY_DAILY_N:-50}"
+N_DEFAULT="${HOUDAY_DAILY_N:-25}"   # 2026-12-14 施主 mi26rock「含んでます 進めて」で 50→25
 ORIGIN=https://houday-sagashi.com
 mkdir -p "$W/logs" "$W/reports"
 LOG="$W/logs/$(date +%F).log"

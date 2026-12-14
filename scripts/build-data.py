@@ -4,8 +4,8 @@
 サイトで使うJSONを生成する。
 
 出所: https://www.wam.go.jp/content/wamnet/pcpub/top/sfkopendata/
-      sfkopendata_202603_65.zip(放課後等デイサービス) / _63.zip(児童発達支援)
-      2026年3月末時点・営利非営利を問わず二次利用可と明記。
+      sfkopendata_202609_65.zip(放課後等デイサービス) / _63.zip(児童発達支援)
+      2026年9月末時点（2026-12-14 に3月末版から切り替え）・営利非営利を問わず二次利用可と明記。
 
 方針: CSVに書かれている値だけを載せる。空欄は空欄のまま出し、推測で埋めない。
 """
@@ -13,7 +13,7 @@ import csv, io, json, os, re, sys, collections
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/private/tmp/claude-501/-Users-saburo-hasegawa/ee1f8c54-9b09-4170-8e18-cb1805eee44f/scratchpad/wam"
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
-SURVEY = "2026年3月末"
+SURVEY = "2026年9月末"
 
 FILES = [("csvdownload065.csv", "houday", "放課後等デイサービス"),
          ("csvdownload063.csv", "jihatsu", "児童発達支援")]

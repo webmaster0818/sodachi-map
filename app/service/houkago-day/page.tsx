@@ -5,7 +5,7 @@ import SourceNote from "@/components/SourceNote";
 
 export const metadata: Metadata = {
   title: `放課後等デイサービスとは｜全国${INDEX.counts.houday.toLocaleString()}事業所の開所時間を実データで見る`,
-  description: `放課後等デイサービスの対象・利用の流れ・料金を整理し、全国${INDEX.counts.houday.toLocaleString()}事業所の開所時間を公表データから集計しました。18時以降まで開いているのは38%、土曜に開いているのは62%です（国の公表データ・${INDEX.surveyedAt}時点）。`,
+  description: `放課後等デイサービスの対象・利用の流れ・料金を整理し、全国${INDEX.counts.houday.toLocaleString()}事業所の開所時間を公表データから集計しました。18時以降まで開いているのは37%、土曜に開いているのは62%です（国の公表データ・${INDEX.surveyedAt}時点）。`,
   alternates: { canonical: "/service/houkago-day/" },
 };
 
@@ -28,7 +28,7 @@ export default function Page() {
       <h2 className="mt-10 text-xl font-bold">開所時間の実態（公表データ集計）</h2>
       <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">
         「何時まで開いているか」は事業所選びで最初に効く条件ですが、まとまった数字はあまり出回っていません。
-        公表データから集計すると、次のようになります（平日の利用可能な時間帯を公表していた20,641事業所が母数）。
+        公表データから集計すると、次のようになります（平日の利用可能な時間帯を公表していた21,792事業所が母数）。
       </p>
       <div className="mt-4 overflow-x-auto">
         <table className="w-full min-w-[420px] border-collapse text-sm">
@@ -40,16 +40,16 @@ export default function Page() {
             </tr>
           </thead>
           <tbody>
-            <tr className="border-b border-[var(--line)]"><th className="px-3 py-2 text-left">17時以降まで</th><td className="px-3 py-2">19,957</td><td className="px-3 py-2">97%</td></tr>
-            <tr className="border-b border-[var(--line)]"><th className="px-3 py-2 text-left">17時30分以降まで</th><td className="px-3 py-2">14,164</td><td className="px-3 py-2">69%</td></tr>
-            <tr className="border-b border-[var(--line)]"><th className="px-3 py-2 text-left font-bold">18時以降まで</th><td className="px-3 py-2 font-bold">7,835</td><td className="px-3 py-2 font-bold">38%</td></tr>
-            <tr className="border-b border-[var(--line)]"><th className="px-3 py-2 text-left">19時以降まで</th><td className="px-3 py-2">1,363</td><td className="px-3 py-2">7%</td></tr>
+            <tr className="border-b border-[var(--line)]"><th className="px-3 py-2 text-left">17時以降まで</th><td className="px-3 py-2">21,046</td><td className="px-3 py-2">97%</td></tr>
+            <tr className="border-b border-[var(--line)]"><th className="px-3 py-2 text-left">17時30分以降まで</th><td className="px-3 py-2">14,741</td><td className="px-3 py-2">68%</td></tr>
+            <tr className="border-b border-[var(--line)]"><th className="px-3 py-2 text-left font-bold">18時以降まで</th><td className="px-3 py-2 font-bold">8,074</td><td className="px-3 py-2 font-bold">37%</td></tr>
+            <tr className="border-b border-[var(--line)]"><th className="px-3 py-2 text-left">19時以降まで</th><td className="px-3 py-2">1,378</td><td className="px-3 py-2">6%</td></tr>
           </tbody>
         </table>
       </div>
       <p className="mt-3 rounded-xl bg-[var(--accent-soft)] p-4 text-sm leading-relaxed">
         <strong>17時までで困る家庭はほとんどありません。差がつくのは18時です。</strong>
-        17時以降までは97%が開いているのに対し、18時以降となると38%まで落ちます。
+        17時以降までは97%が開いているのに対し、18時以降となると37%まで落ちます。
         「近所に何件あるか」ではなく「そのうち18時以降まで開いているのは何件か」を先に見たほうが、現実的な候補が早く見つかります。
       </p>
       <p className="mt-3 text-sm leading-relaxed text-[var(--ink-soft)]">

@@ -1,9 +1,8 @@
 import Link from "next/link";
 import type { Facility } from "@/lib/data";
 import { SVC_LABEL } from "@/lib/data";
-import SHOTS from "@/lib/shots.json";
 import SHOT_DATES from "@/lib/shot-dates.json";
-import { hasFacilityPage, anchorId } from "@/lib/facility";
+import { hasFacilityPage, anchorId, shotOf } from "@/lib/facility";
 
 // 事業所の一覧表示。公表データにある値だけを出し、無い項目は「—」にする。
 // 「おすすめ」「人気」のような当サイトの評価は付けない(公表データに無いため)。
@@ -17,7 +16,6 @@ import { hasFacilityPage, anchorId } from "@/lib/facility";
 // 撮影できなかった・別のページが写った・事業所名も法人名もページに無かった事業所はイメージ画像のまま。
 // 2026-11-30 施主「さらに進めて」: 注記を「公式サイトの画面」に変更。子どもの写真（顔・姿）が写っている画面は目視で外し、イメージ画像に戻した。
 // 2026-11-30 東京23区を追加（第2弾）。撮影日は市ごとに違うので、画像ごとの撮影日（lib/shot-dates.json・ハッシュ→YYYY-MM-DD）を出す。
-const shots = SHOTS as Record<string, string>;
 const shotDates = SHOT_DATES as Record<string, string>;
 const jpDate = (d: string) => {
   const [y, m, day] = d.split("-").map(Number);
@@ -41,14 +39,20 @@ export default function FacilityList({ items, limit, anchor }: { items: Facility
         {list.map((f) => {
           const ph = PHOTO[f.svc];
           const late = f.end !== null && f.end >= 18;
-          const shot = f.url ? shots[`${f.id}|${f.svc}|${f.name}`] : undefined;
+          const shot = shotOf(f);
           return (
             <li key={f.id + f.name} className="sm-fac" id={anchor ? anchorId(f, items) : undefined}>
               {shot ? (
                 <figure className="sm-fac-shot">
-                  <a href={f.url} target="_blank" rel="nofollow noopener noreferrer" className="sm-fac-photo is-shot">
-                    <img src={`/shots/${shot}.webp`} alt={`${f.name}の公式サイトの画面`} loading="lazy" width={320} height={200} />
-                  </a>
+                  {f.url ? (
+                    <a href={f.url} target="_blank" rel="nofollow noopener noreferrer" className="sm-fac-photo is-shot">
+                      <img src={`/shots/${shot}.webp`} alt={`${f.name}の公式サイトの画面`} loading="lazy" width={320} height={200} />
+                    </a>
+                  ) : (
+                    <span className="sm-fac-photo is-shot">
+                      <img src={`/shots/${shot}.webp`} alt={`${f.name}の公式サイトの画面`} loading="lazy" width={320} height={200} />
+                    </span>
+                  )}
                   <figcaption>公式サイトの画面（{jpDate(shotDates[shot])}撮影）</figcaption>
                 </figure>
               ) : (
@@ -63,6 +67,9 @@ export default function FacilityList({ items, limit, anchor }: { items: Facility
               <div className="min-w-0">
                 <p className="jm-tag jm-tag-on">{SVC_LABEL[f.svc]}</p>
                 <p className="sm-fac-name mt-1">{f.name}</p>
+                {f.notInLatest && (
+                  <p className="mt-1 text-xs font-bold text-[#b42318]">最新の公開データ（{f.notInLatest}）には掲載されていません（掲載内容は{f.shownVersion}のものです）</p>
+                )}
                 {f.suspended && (
                   <p className="mt-1 text-xs font-bold text-[#b42318]">運営休止中（公式サイト等の休止の告知を{jpDate(f.suspended)}に確認）</p>
                 )}

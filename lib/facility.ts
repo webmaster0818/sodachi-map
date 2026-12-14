@@ -9,9 +9,12 @@ import SHOT_DATES from "@/lib/shot-dates.json";
 const shots = SHOTS as Record<string, string>;
 const shotDates = SHOT_DATES as Record<string, string>;
 
-/** 一覧と同じ条件で、その行に画面があるか（URL が乗っ取り等で消されていれば出さない） */
+/**
+ * 一覧と同じ条件で、その行に画面があるか（URL が乗っ取り等で消されていれば出さない）。
+ * keepShot＝新しい版の公式URLを確認できずリンクだけ外した行（撮影済みの画面と個別ページは残す）。
+ */
 export function shotOf(f: Facility): string | undefined {
-  return f.url ? shots[`${f.id}|${f.svc}|${f.name}`] : undefined;
+  return f.url || f.keepShot ? shots[`${f.id}|${f.svc}|${f.name}`] : undefined;
 }
 export function shotDate(hash: string) {
   return shotDates[hash] || "";

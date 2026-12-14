@@ -128,6 +128,11 @@ export default async function FacilityPageView({ params }: { params: Promise<{ i
           </div>
           <h1 className="mt-2 text-2xl font-bold leading-snug sm:text-3xl">{head.name}</h1>
           <p className="mt-1 text-sm text-[var(--ink-2)]">{pref}{city}</p>
+          {rows.filter((f) => f.notInLatest).map((f) => (
+            <p key={`nl-${f.svc}`} className="mt-2 text-sm font-bold text-[#b42318]">
+              {both ? `${SVC_LABEL[f.svc]}：` : ""}最新の公開データ（{f.notInLatest}）には掲載されていません。このページの{both ? "この種別の" : ""}内容は{f.shownVersion}の公表データです。
+            </p>
+          ))}
           {rows.filter((f) => f.suspended).map((f) => (
             <p key={f.svc} className="mt-2 text-sm font-bold text-[#b42318]">
               {both ? `${SVC_LABEL[f.svc]}：` : ""}運営休止中（公式サイト等の休止の告知を{jpDate(f.suspended!)}に確認）
@@ -164,16 +169,22 @@ export default async function FacilityPageView({ params }: { params: Promise<{ i
         </div>
 
         <figure className="sm-fp-shot">
-          <a href={url} target="_blank" rel="nofollow noopener noreferrer" className="sm-fac-photo is-shot">
-            <img src={`/shots/${fp.shot}.webp`} alt={`${head.name}の公式サイトの画面`} width={640} height={400} />
-          </a>
+          {url ? (
+            <a href={url} target="_blank" rel="nofollow noopener noreferrer" className="sm-fac-photo is-shot">
+              <img src={`/shots/${fp.shot}.webp`} alt={`${head.name}の公式サイトの画面`} width={640} height={400} />
+            </a>
+          ) : (
+            <span className="sm-fac-photo is-shot">
+              <img src={`/shots/${fp.shot}.webp`} alt={`${head.name}の公式サイトの画面`} width={640} height={400} />
+            </span>
+          )}
           <figcaption>公式サイトの画面（当サイトが{jpDate(date)}に撮影）</figcaption>
         </figure>
       </div>
 
       <h2 className="jm-h2 mt-10">利用できる時間帯・定休日・定員</h2>
       <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">
-        事業所が障害福祉サービス等情報公表制度に基づいて届け出た内容です（{INDEX.surveyedAt}時点）。
+        事業所が障害福祉サービス等情報公表制度に基づいて届け出た内容です（{rows.every((f) => f.notInLatest) ? head.shownAt : INDEX.surveyedAt}時点）。
         {both && "放課後等デイサービスと児童発達支援で届出の内容が異なる場合があるため、種別ごとに掲載しています。"}
       </p>
       <div className="mt-3 overflow-x-auto">
@@ -215,6 +226,8 @@ export default async function FacilityPageView({ params }: { params: Promise<{ i
           <dd>
             {url ? (
               <a href={url} target="_blank" rel="nofollow noopener noreferrer" className="link break-all">{url}</a>
+            ) : rows.some((f) => f.linkRemoved) ? (
+              "確認できませんでした（公表データのURLが事業所のサイトとして開けなかったため、リンクを掲載していません）"
             ) : NONE}
           </dd>
         </div>

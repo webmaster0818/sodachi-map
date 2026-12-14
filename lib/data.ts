@@ -29,6 +29,16 @@ export type Facility = {
   start: number | null;
   /** 休止の告知を確認した日（SUSPENDED に載っている事業所だけ） */
   suspended?: string;
+  /** 最新の公表データから消えた行を、前の版の内容で残しているとき（data/overrides.json の notInLatest）。値＝最新の版の名前 */
+  notInLatest?: string;
+  /** 前の版の名前（notInLatest のときだけ。掲載内容はこの版のもの） */
+  shownVersion?: string;
+  /** 前の版の時点（例 2026年3月末） */
+  shownAt?: string;
+  /** 公式URLのリンクは出さないが、撮影済みの画面と個別ページは残す（data/overrides.json の hiddenLinks） */
+  keepShot?: boolean;
+  /** 公表データに公式URLはあるが、乗っ取り・確認できなかったためリンクを外した */
+  linkRemoved?: boolean;
 };
 
 export type PrefStat = {
@@ -186,22 +196,34 @@ const SUSPENDED: { pref: string; id: string; svc?: Facility["svc"]; name: string
 ];
 
 /**
- * 公表データの URL が、事業所と関係のないサイトへ転送されている（ドメインの乗っ取り）もの。リンクと画面を出さない。
- * 2026-11-30 copainsakurahk.com → 海外のギャンブル系サイトへ 301（2026-12-02 再確認）。施主判断一任→推奨案 A（msg 1577478482529878168）。
+ * リンクと掲載の例外（data/overrides.json）。data/pref-*.json は scripts/build-data.py の出力のまま触らず、
+ * 公表データを新しい版に作り直しても、乗っ取りのリンク除外・確認できなかったURL・前の版から残す事業所が戻らないよう、ここで当てる。
+ * - badUrlHosts：公表データの URL が、事業所と関係のないサイトへ転送されている（ドメインの乗っ取り・期限切れ）ホスト。リンクと画面を出さない。
+ * - hiddenLinks：新しい版で変わった公式URLを確認できなかったもの。リンクは出さず、撮影済みの画面と個別ページは残す。
+ * - notInLatest：最新の版から消えた、個別ページのある事業所の行（前の版の内容）。残して「最新の版には掲載されていません」と出す。
  */
-// 2026-12-02 追加：tsubomi2024.com（鹿児島市 あさがお→美容の記事）・k-ikusei.jp（福山市 神辺育成会→貸別荘の案内）
-// 2026-12-02 追加：amiesmile.com（西宮市 Amie Smile→ピンズの記事）
-// 2026-12-02 追加：期限切れ・売り出し中で事業所と関係のない画面に飛ぶもの＝hajimete-hiroba.net（松山市 みのり・期限切れ→広告へ転送）・nakayoshi.co（川口市 なかよしサークル・ドメイン売り出しページ）
-// 2026-12-02 追加：syahuku-niraikanai.com（那覇市 のびっと4事業所→スロットの記事へ転送）・chiisaiouchi.net（長崎市 のいちごのいえ・期限切れ）
-const BAD_URL_HOSTS = ["copainsakurahk.com", "tsubomi2024.com", "k-ikusei.jp", "amiesmile.com", "hajimete-hiroba.net", "nakayoshi.co", "syahuku-niraikanai.com", "chiisaiouchi.net"];
-const badUrl = (u: string) => {
-  try {
-    const h = new URL(u).hostname.replace(/^www\./, "");
-    return BAD_URL_HOSTS.includes(h);
-  } catch {
-    return false;
-  }
+type Overrides = {
+  badUrlHosts: { host: string; note: string; decided: string }[];
+  hiddenLinks: { pref: string; id: string; svc: Facility["svc"]; url: string; reason: string; checked: string }[];
+  notInLatest: { latest: string; shown: string; shownAt: string; items: (Facility & { pref: string })[] };
 };
+const OVR_PATH = path.join(DIR, "overrides.json");
+const OVR: Overrides = fs.existsSync(OVR_PATH)
+  ? JSON.parse(fs.readFileSync(OVR_PATH, "utf-8"))
+  : { badUrlHosts: [], hiddenLinks: [], notInLatest: { latest: "", shown: "", shownAt: "", items: [] } };
+const BAD_URL_HOSTS = OVR.badUrlHosts.map((b) => b.host);
+/** 公式URLの欄に乗っ取りのホストが含まれるか（欄に URL が2つ以上書かれている場合も、どれか1つが該当すれば欄ごと出さない） */
+const badUrl = (u: string) =>
+  u.split(/[\s\u3000]+/).some((t) => {
+    try {
+      const h = new URL(t).hostname.toLowerCase().replace(/^www\./, "");
+      return BAD_URL_HOSTS.includes(h);
+    } catch {
+      return BAD_URL_HOSTS.some((b) => t.toLowerCase().includes(b));
+    }
+  });
+const hiddenLink = (slug: string, f: Facility) =>
+  OVR.hiddenLinks.some((h) => h.pref === slug && h.id === f.id && h.svc === f.svc && h.url === (f.url || "").trim());
 
 const excludedIds = (slug: string) => new Set(EXCLUDED.filter((e) => e.pref === slug).map((e) => e.id));
 
@@ -212,12 +234,24 @@ export function loadPref(slug: string): Facility[] {
   const p = path.join(DIR, `pref-${slug}.json`);
   if (!fs.existsSync(p)) return [];
   const ex = excludedIds(slug);
-  const items: Facility[] = (JSON.parse(fs.readFileSync(p, "utf-8")).items as Facility[])
+  const kept: Facility[] = OVR.notInLatest.items
+    .filter((k) => k.pref === slug)
+    .map(({ pref: _p, ...f }) => ({ ...f, notInLatest: OVR.notInLatest.latest, shownVersion: OVR.notInLatest.shown, shownAt: OVR.notInLatest.shownAt }));
+  const items: Facility[] = [...(JSON.parse(fs.readFileSync(p, "utf-8")).items as Facility[]), ...kept]
     .filter((f) => !ex.has(f.id))
     .map((f) => {
       const s = SUSPENDED.find((x) => x.pref === slug && x.id === f.id && (!x.svc || x.svc === f.svc));
-      return { ...f, url: f.url && badUrl(f.url) ? "" : f.url, ...(s ? { suspended: s.checked } : {}) };
-    });
+      const hide = hiddenLink(slug, f);
+      const removed = !!(f.url || "").trim() && (hide || badUrl(f.url));
+      return {
+        ...f,
+        url: removed ? "" : f.url,
+        ...(hide ? { keepShot: true } : {}),
+        ...(removed ? { linkRemoved: true } : {}),
+        ...(s ? { suspended: s.checked } : {}),
+      };
+    })
+    .sort((a, b) => (a.city === b.city ? (a.name < b.name ? -1 : a.name > b.name ? 1 : 0) : a.city < b.city ? -1 : 1));
   cache.set(slug, items);
   return items;
 }
@@ -225,6 +259,20 @@ export function loadPref(slug: string): Facility[] {
 /** index.json の件数から、外した事業所の分を引く（市区町村ページの件数と全国・都道府県の件数を一致させる） */
 function loadIndex(): Index {
   const idx: Index = JSON.parse(fs.readFileSync(path.join(DIR, "index.json"), "utf-8"));
+  // 前の版から残している行（notInLatest）の分を足す
+  for (const k of OVR.notInLatest.items) {
+    const ps = idx.prefs.find((x) => x.slug === k.pref);
+    if (!ps) continue;
+    ps.total++;
+    ps[k.svc]++;
+    idx.counts[k.svc]++;
+    if (k.sat) ps.sat++;
+    if (k.end !== null && k.end >= 18) ps.late18++;
+  }
+  for (const slug of new Set(OVR.notInLatest.items.map((k) => k.pref))) {
+    const ps = idx.prefs.find((x) => x.slug === slug);
+    if (ps) ps.cities = new Set(loadPref(slug).map((f) => f.city)).size;
+  }
   for (const slug of new Set(EXCLUDED.map((e) => e.pref))) {
     const ps = idx.prefs.find((x) => x.slug === slug);
     if (!ps) continue;

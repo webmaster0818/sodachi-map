@@ -8,7 +8,7 @@ const total = INDEX.prefs.reduce((s, p) => s + p.total, 0);
 
 export const metadata: Metadata = {
   title: `18時以降まで開いている放課後等デイサービス・児童発達支援${late.toLocaleString()}事業所｜都道府県別`,
-  description: `平日18時以降まで開いている放課後等デイサービス・児童発達支援を都道府県別に集計しました。放課後等デイサービスで平日の時間帯を公表している20,641事業所のうち、18時以降まで開いているのは38%です（国の公表データ・${INDEX.surveyedAt}時点）。`,
+  description: `平日18時以降まで開いている放課後等デイサービス・児童発達支援を都道府県別に集計しました。放課後等デイサービスで平日の時間帯を公表している21,792事業所のうち、18時以降まで開いているのは37%です（国の公表データ・${INDEX.surveyedAt}時点）。`,
   alternates: { canonical: "/late/" },
 };
 
@@ -29,8 +29,8 @@ export default function LatePage() {
       <div className="mt-6 grid gap-4 sm:grid-cols-3">
         {[
           { n: "97%", t: "17時以降まで", d: "ほとんどの事業所が該当します。ここでは差がつきません。" },
-          { n: "38%", t: "18時以降まで", d: "18時を境に、選べる事業所が一気に減ります。" },
-          { n: "7%", t: "19時以降まで", d: "19時お迎えが必要なら、選択肢はごく限られます。" },
+          { n: "37%", t: "18時以降まで", d: "18時を境に、選べる事業所が一気に減ります。" },
+          { n: "6%", t: "19時以降まで", d: "19時お迎えが必要なら、選択肢はごく限られます。" },
         ].map((x) => (
           <div key={x.t} className="rounded-xl border border-[var(--line-strong)] bg-white p-5">
             <p className="text-3xl font-bold text-[var(--accent)]">{x.n}</p>
@@ -40,7 +40,7 @@ export default function LatePage() {
         ))}
       </div>
       <p className="mt-3 text-xs text-[var(--ink-soft)]">
-        ※ 放課後等デイサービスのうち、平日の利用可能な時間帯を公表していた20,641事業所を母数とした割合です。
+        ※ 放課後等デイサービスのうち、平日の利用可能な時間帯を公表していた21,792事業所を母数とした割合です。
       </p>
 
       <h2 className="mt-10 text-xl font-bold">都道府県別</h2>
