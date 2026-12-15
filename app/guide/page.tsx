@@ -145,6 +145,9 @@ export default function GuidePage() {
         <li>・<Link href="/guide/self-plan/" className="link">セルフプランとは（保護者が作る障害児支援利用計画案と3市の様式）</Link></li>
         <li>・<Link href="/guide/gray-zone/" className="link">グレーゾーンと療育（診断名・手帳なしの申請と確認書類）</Link></li>
         <li>・<Link href="/guide/sougei/" className="link">放課後等デイサービスの送迎（費用の目安・範囲の確かめ方・安全装置）</Link></li>
+        <li>・<Link href="/guide/center/" className="link">児童発達支援センターとは（事業所との違い・4つの役割・基準）</Link></li>
+        <li>・<Link href="/guide/shien-program/" className="link">支援プログラムとは（12の記載項目と見学前の読み方）</Link></li>
+        <li>・<Link href="/guide/itsukara/" className="link">療育はいつから・何歳まで（年齢別の利用者数と相談先）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">
