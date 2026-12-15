@@ -143,6 +143,8 @@ export default function GuidePage() {
         <li>・<Link href="/guide/natsuyasumi/" className="link">放課後等デイサービスの夏休み（学校休業日の利用時間とお盆休み）</Link></li>
         <li>・<Link href="/guide/koukousei/" className="link">放課後等デイサービスと高校生（対象年齢と20歳までの延長）</Link></li>
         <li>・<Link href="/guide/self-plan/" className="link">セルフプランとは（保護者が作る障害児支援利用計画案と3市の様式）</Link></li>
+        <li>・<Link href="/guide/gray-zone/" className="link">グレーゾーンと療育（診断名・手帳なしの申請と確認書類）</Link></li>
+        <li>・<Link href="/guide/sougei/" className="link">放課後等デイサービスの送迎（費用の目安・範囲の確かめ方・安全装置）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">
