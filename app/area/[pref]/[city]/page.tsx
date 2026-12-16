@@ -3,6 +3,7 @@ import Link from "next/link";
 import { INDEX, loadPref, prefBySlug, cityList, nearestCities } from "@/lib/data";
 import FacilityList from "@/components/FacilityList";
 import SourceNote from "@/components/SourceNote";
+import { cityIndexed, NOINDEX } from "@/lib/index-policy";
 
 // 市区町村ページ。保護者が実際に動ける単位がここなので、
 // 「合計◯件」より先に「土曜」「18時以降」の内訳を出す。
@@ -35,6 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ pref: str
     title: `${c.city}の放課後等デイサービス・児童発達支援${c.total}事業所｜土曜${c.sat}・18時以降${c.late18}`,
     description: `${p.pref}${c.city}の放課後等デイサービス${c.houday}事業所・児童発達支援${c.jihatsu}事業所を一覧にしました。平日・土曜の利用可能な時間帯、定休日、定員つき。土曜に開いているのは${c.sat}事業所、18時以降まで開いているのは${c.late18}事業所です（国の公表データ・${INDEX.surveyedAt}時点）。`,
     alternates: { canonical: `/area/${p.slug}/${encodeURIComponent(c.city)}/` },
+    ...(cityIndexed(p.slug, c.city) ? {} : { robots: NOINDEX }),
   };
 }
 

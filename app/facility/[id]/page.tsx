@@ -3,6 +3,7 @@ import Link from "next/link";
 import { INDEX, loadPref, SVC_LABEL, fmtHour, type Facility } from "@/lib/data";
 import { facilityPages, hasFacilityPage, shotDate, distanceKm, pagesInCity, nearbyLoners, anchorId } from "@/lib/facility";
 import SourceNote from "@/components/SourceNote";
+import { facilityIndexed, NOINDEX } from "@/lib/index-policy";
 
 // 事業所の個別ページ（試作・2026-12-02 施主 mi26rock「各事業所のホームページを作成してください」への A 案）。
 // 公表データに書かれている値と、当サイトが撮影した公式サイトの画面（撮影日つき）だけを出す。
@@ -44,6 +45,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     title: `${f.name}（${where}）の利用時間・土曜・定員`,
     description,
     alternates: { canonical: `/facility/${id}/` },
+    ...(facilityIndexed(id) ? {} : { robots: NOINDEX }),
   };
 }
 

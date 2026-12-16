@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { INDEX, loadPref, cityList } from "@/lib/data";
 import { facilityPages, shotDate } from "@/lib/facility";
+import { facilityIndexed, cityIndexed } from "@/lib/index-policy";
 
 export const dynamic = "force-static";
 
@@ -51,6 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const p of INDEX.prefs) {
     routes.push(`/area/${p.slug}`);
     for (const c of cityList(loadPref(p.slug))) {
+      if (!cityIndexed(p.slug, c.city)) continue; // noindex（12/16 B）
       routes.push(`/area/${p.slug}/${encodeURIComponent(c.city)}`);
     }
   }
@@ -61,6 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 事業所の個別ページ（公式サイトの画面がある事業所・施主 mi26rock 12/3 A 承認）
   // lastmod は公開日（12/3）か、それより後に撮影した画面ならその撮影日
   for (const [id, fp] of facilityPages()) {
+    if (!facilityIndexed(id)) continue; // noindex（12/16 A）
     const d = shotDate(fp.shot);
     out.push({ url: `${BASE}/facility/${id}/`, lastModified: d > "2026-12-03" ? d : "2026-12-03" });
   }
