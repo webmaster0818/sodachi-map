@@ -3,6 +3,7 @@ import Link from "next/link";
 import { INDEX, loadPref, SVC_LABEL, fmtHour, type Facility } from "@/lib/data";
 import { facilityPages, hasFacilityPage, shotDate, distanceKm, pagesInCity, nearbyLoners, anchorId } from "@/lib/facility";
 import SourceNote from "@/components/SourceNote";
+import FacilityResearch from "@/components/FacilityResearch";
 import { facilityIndexed, NOINDEX } from "@/lib/index-policy";
 
 // 事業所の個別ページ（試作・2026-12-02 施主 mi26rock「各事業所のホームページを作成してください」への A 案）。
@@ -214,6 +215,8 @@ export default async function FacilityPageView({ params }: { params: Promise<{ i
           </tbody>
         </table>
       </div>
+
+      <FacilityResearch id={id} name={head.name} />
 
       <h2 className="jm-h2 mt-10">事業所の基本情報</h2>
       <dl className="sm-fp-info mt-3">
