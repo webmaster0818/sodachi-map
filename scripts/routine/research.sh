@@ -12,7 +12,28 @@ TOKEN_FILE="$WS/secrets/claude-oauth-token.txt"
 if [ -z "${CLAUDE_CODE_OAUTH_TOKEN:-}" ] && [ -r "$TOKEN_FILE" ]; then _t="$(tr -d ' \t\r\n' < "$TOKEN_FILE")"; [ -n "$_t" ] && export CLAUDE_CODE_OAUTH_TOKEN="$_t"; fi
 mkdir -p "$W/logs"; exec >> "$W/logs/research-$(date +%F).log" 2>&1
 log() { echo "[$(date '+%F %T')] $*"; }
-status() { echo "$(date '+%F %T')	research	$1" >> "$W/status.tsv"; }
+status() { echo "$(date '+%F %T')	research	$1" >> "$W/status.tsv"; notify "$1"; }
+# 結果を施主のチャンネルへ報告（12/22 に報告が無く nightwatch 指摘 → 12/23 追加）。SKIP は報告しない
+notify() {
+  case "$1" in SKIP*) return 0;; esac
+  python3 - "$1" <<'PYEOF' || true
+import sys, json, os, re, urllib.request
+st = sys.argv[1]
+env = open(os.path.expanduser("~/.claude/channels/discord/.env")).read()
+tok = re.search(r"DISCORD_BOT_TOKEN=(\S+)", env).group(1).strip('"')
+m = re.match(r"OK \+(\d+)/(\d+) left=(\d+) (\w+)", st)
+if m:
+    msg = (f"<@837853430738452480> 【事業所の公式サイト調べ・毎日13時】✅ 調べた{m.group(2)}件のうち{m.group(1)}事業所に「送迎・対象・活動内容（公式サイトで確認）」を追加しました（commit {m.group(4)}・本番反映を確認済み）。"
+           f"残り{m.group(3)}件。公式の記載を引用できなかった事業所は載せていません。")
+else:
+    msg = f"<@837853430738452480> 【事業所の公式サイト調べ・毎日13時】⚠️ 今日の回は完了していません（{st}）。原因を確認して、このチャンネルで報告します。"
+req = urllib.request.Request("https://discord.com/api/v10/channels/1552707598871171276/messages",
+    data=json.dumps({"content": msg, "allowed_mentions": {"users": ["837853430738452480"]}}).encode(), method="POST")
+req.add_header("Authorization", "Bot " + tok); req.add_header("Content-Type", "application/json")
+req.add_header("User-Agent", "DiscordBot (local, 1.0)")
+urllib.request.urlopen(req, timeout=30)
+PYEOF
+}
 # run.sh と同じロック（同時に commit しない）
 if ! mkdir "$W/.lock" 2>/dev/null; then
   if [ -n "$(find "$W/.lock" -maxdepth 0 -mmin +360 2>/dev/null)" ]; then rmdir "$W/.lock"; mkdir "$W/.lock" || exit 1; else log "run.sh 実行中のため終了"; status "SKIP locked"; exit 0; fi
