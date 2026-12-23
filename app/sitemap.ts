@@ -25,6 +25,9 @@ const ROUTE_LASTMOD: Record<string, string> = {
   "/guide/teiin": "2026-12-24",
   "/guide/kobetsu-shien-keikaku": "2026-12-24",
   "/guide/jukyushasho-koushin": "2026-12-24",
+  "/guide/teate": "2026-12-24",
+  "/guide/nissuu": "2026-12-24",
+  "/guide/jougen-kanri": "2026-12-24",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -49,6 +52,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/guide/teiin",
     "/guide/kobetsu-shien-keikaku",
     "/guide/jukyushasho-koushin",
+    "/guide/teate",
+    "/guide/nissuu",
+    "/guide/jougen-kanri",
     "/service/houkago-day",
     "/service/jidou-hattatsu",
     "/about",

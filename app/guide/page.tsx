@@ -151,6 +151,9 @@ export default function GuidePage() {
         <li>・<Link href="/guide/teiin/" className="link">放課後等デイサービスの定員（基準と全国の分布）</Link></li>
         <li>・<Link href="/guide/kobetsu-shien-keikaku/" className="link">個別支援計画とは（作成の流れと見直しの頻度）</Link></li>
         <li>・<Link href="/guide/jukyushasho-koushin/" className="link">受給者証の更新（有効期間・時期・必要な書類）</Link></li>
+        <li>・<Link href="/guide/teate/" className="link">障害児の手当（特別児童扶養手当・障害児福祉手当の金額と所得制限）</Link></li>
+        <li>・<Link href="/guide/nissuu/" className="link">受給者証の日数（原則の上限と4市町の支給基準）</Link></li>
+        <li>・<Link href="/guide/jougen-kanri/" className="link">利用者負担上限額管理とは（対象・計算例・手続き）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">
