@@ -139,7 +139,11 @@ def research_one(it, ovr):
     host = urllib.parse.urlsplit(final).netloc
     cand = []
     for href, label in links:
-        u = urllib.parse.urljoin(final, href or "").split("#")[0]
+        try:  # 全角「＃」など壊れた href で落ちないように（12/23 13:12 FAIL の原因）
+            u = urllib.parse.urljoin(final, href or "").split("#")[0]
+            if urllib.parse.urlsplit(u).netloc != host: continue
+        except ValueError:
+            continue
         if urllib.parse.urlsplit(u).netloc != host or u in [p[0] for p in pages] or u in cand: continue
         if re.search(r"\.(pdf|jpe?g|png|gif|zip|docx?|xlsx?)$", u, re.I): continue
         s = (label + " " + urllib.parse.unquote(u)).lower()
