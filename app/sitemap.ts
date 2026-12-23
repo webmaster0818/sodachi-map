@@ -9,7 +9,7 @@ const BASE = "https://houday-sagashi.com";
 const LASTMOD = "2026-10-01";
 // 制度解説ページ（kwexp・公開日）
 const ROUTE_LASTMOD: Record<string, string> = {
-  "/guide": "2026-12-16",
+  "/guide": "2026-12-24",
   "/guide/soudan-shien": "2026-12-13",
   "/guide/hoikusho-houmon": "2026-12-13",
   "/guide/futoko": "2026-12-13",
@@ -22,6 +22,9 @@ const ROUTE_LASTMOD: Record<string, string> = {
   "/guide/center": "2026-12-16",
   "/guide/shien-program": "2026-12-16",
   "/guide/itsukara": "2026-12-16",
+  "/guide/teiin": "2026-12-24",
+  "/guide/kobetsu-shien-keikaku": "2026-12-24",
+  "/guide/jukyushasho-koushin": "2026-12-24",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -43,6 +46,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/guide/center",
     "/guide/shien-program",
     "/guide/itsukara",
+    "/guide/teiin",
+    "/guide/kobetsu-shien-keikaku",
+    "/guide/jukyushasho-koushin",
     "/service/houkago-day",
     "/service/jidou-hattatsu",
     "/about",

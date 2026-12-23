@@ -148,6 +148,9 @@ export default function GuidePage() {
         <li>・<Link href="/guide/center/" className="link">児童発達支援センターとは（事業所との違い・4つの役割・基準）</Link></li>
         <li>・<Link href="/guide/shien-program/" className="link">支援プログラムとは（12の記載項目と見学前の読み方）</Link></li>
         <li>・<Link href="/guide/itsukara/" className="link">療育はいつから・何歳まで（年齢別の利用者数と相談先）</Link></li>
+        <li>・<Link href="/guide/teiin/" className="link">放課後等デイサービスの定員（基準と全国の分布）</Link></li>
+        <li>・<Link href="/guide/kobetsu-shien-keikaku/" className="link">個別支援計画とは（作成の流れと見直しの頻度）</Link></li>
+        <li>・<Link href="/guide/jukyushasho-koushin/" className="link">受給者証の更新（有効期間・時期・必要な書類）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">
