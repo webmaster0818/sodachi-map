@@ -1,0 +1,507 @@
+{
+ "nation": {
+  "tsukyu": 230405,
+  "sho": 186758,
+  "chu": 40717,
+  "kou": 2930,
+  "h29": 108946,
+  "r5": 203376,
+  "jiko": 151335,
+  "tako": 46300,
+  "junkai": 32770,
+  "shougai": {
+   "注意欠陥多動性障害（ADHD）": 50872,
+   "言語障害": 50864,
+   "自閉症": 48116,
+   "学習障害（LD）": 45593,
+   "情緒障害": 32495,
+   "難聴": 1893,
+   "弱視": 255,
+   "肢体不自由": 166,
+   "病弱・身体虚弱": 151
+  },
+  "gakkyuNin": 394785,
+  "gakkyuKumi": 81651,
+  "gakkyuKou": 24539,
+  "gakkyuJiheiJocho": 210707,
+  "gakkyuChiteki": 172519,
+  "gakkoShoChuNin": 87342,
+  "gakkoShoChuKumi": 24510,
+  "gakkoNin": 155140,
+  "gakkoKou": 1191
+ },
+ "tsukyuAt": "2025年3月31日",
+ "zaisekiAt": "2024年5月1日",
+ "prefs": [
+  {
+   "pref": "北海道",
+   "tsukyu": 10185,
+   "jiko": 7007,
+   "tako": 2674,
+   "junkai": 504,
+   "gakkyu": 20330,
+   "gakkoShoChu": 2259,
+   "gakkoKou": 3518
+  },
+  {
+   "pref": "青森県",
+   "tsukyu": 1437,
+   "jiko": 625,
+   "tako": 642,
+   "junkai": 170,
+   "gakkyu": 4138,
+   "gakkoShoChu": 1006,
+   "gakkoKou": 645
+  },
+  {
+   "pref": "岩手県",
+   "tsukyu": 1833,
+   "jiko": 1248,
+   "tako": 321,
+   "junkai": 264,
+   "gakkyu": 3526,
+   "gakkoShoChu": 782,
+   "gakkoKou": 569
+  },
+  {
+   "pref": "宮城県",
+   "tsukyu": 5781,
+   "jiko": 4586,
+   "tako": 867,
+   "junkai": 328,
+   "gakkyu": 5071,
+   "gakkoShoChu": 1365,
+   "gakkoKou": 1205
+  },
+  {
+   "pref": "秋田県",
+   "tsukyu": 995,
+   "jiko": 562,
+   "tako": 307,
+   "junkai": 126,
+   "gakkyu": 1595,
+   "gakkoShoChu": 698,
+   "gakkoKou": 565
+  },
+  {
+   "pref": "山形県",
+   "tsukyu": 1502,
+   "jiko": 872,
+   "tako": 629,
+   "junkai": 1,
+   "gakkyu": 2836,
+   "gakkoShoChu": 666,
+   "gakkoKou": 485
+  },
+  {
+   "pref": "福島県",
+   "tsukyu": 2451,
+   "jiko": 1289,
+   "tako": 747,
+   "junkai": 415,
+   "gakkyu": 6087,
+   "gakkoShoChu": 1372,
+   "gakkoKou": 994
+  },
+  {
+   "pref": "茨城県",
+   "tsukyu": 3245,
+   "jiko": 2901,
+   "tako": 223,
+   "junkai": 121,
+   "gakkyu": 13320,
+   "gakkoShoChu": 3098,
+   "gakkoKou": 1503
+  },
+  {
+   "pref": "栃木県",
+   "tsukyu": 3546,
+   "jiko": 2762,
+   "tako": 578,
+   "junkai": 206,
+   "gakkyu": 6105,
+   "gakkoShoChu": 1447,
+   "gakkoKou": 1077
+  },
+  {
+   "pref": "群馬県",
+   "tsukyu": 4640,
+   "jiko": 1825,
+   "tako": 2574,
+   "junkai": 241,
+   "gakkyu": 5722,
+   "gakkoShoChu": 1330,
+   "gakkoKou": 911
+  },
+  {
+   "pref": "埼玉県",
+   "tsukyu": 8532,
+   "jiko": 3602,
+   "tako": 4785,
+   "junkai": 145,
+   "gakkyu": 14828,
+   "gakkoShoChu": 5296,
+   "gakkoKou": 3618
+  },
+  {
+   "pref": "千葉県",
+   "tsukyu": 9021,
+   "jiko": 5967,
+   "tako": 2346,
+   "junkai": 708,
+   "gakkyu": 16019,
+   "gakkoShoChu": 4113,
+   "gakkoKou": 3205
+  },
+  {
+   "pref": "東京都",
+   "tsukyu": 37591,
+   "jiko": 19723,
+   "tako": 2865,
+   "junkai": 15003,
+   "gakkyu": 15134,
+   "gakkoShoChu": 8898,
+   "gakkoKou": 5676
+  },
+  {
+   "pref": "神奈川県",
+   "tsukyu": 9396,
+   "jiko": 2622,
+   "tako": 6237,
+   "junkai": 537,
+   "gakkyu": 27655,
+   "gakkoShoChu": 3654,
+   "gakkoKou": 4554
+  },
+  {
+   "pref": "新潟県",
+   "tsukyu": 5930,
+   "jiko": 3506,
+   "tako": 2017,
+   "junkai": 407,
+   "gakkyu": 8567,
+   "gakkoShoChu": 1401,
+   "gakkoKou": 1222
+  },
+  {
+   "pref": "富山県",
+   "tsukyu": 4007,
+   "jiko": 3736,
+   "tako": 9,
+   "junkai": 262,
+   "gakkyu": 2493,
+   "gakkoShoChu": 713,
+   "gakkoKou": 445
+  },
+  {
+   "pref": "石川県",
+   "tsukyu": 2432,
+   "jiko": 1869,
+   "tako": 563,
+   "junkai": 0,
+   "gakkyu": 2300,
+   "gakkoShoChu": 822,
+   "gakkoKou": 509
+  },
+  {
+   "pref": "福井県",
+   "tsukyu": 1675,
+   "jiko": 1329,
+   "tako": 14,
+   "junkai": 332,
+   "gakkyu": 1892,
+   "gakkoShoChu": 521,
+   "gakkoKou": 423
+  },
+  {
+   "pref": "山梨県",
+   "tsukyu": 1684,
+   "jiko": 776,
+   "tako": 629,
+   "junkai": 279,
+   "gakkyu": 2551,
+   "gakkoShoChu": 597,
+   "gakkoKou": 427
+  },
+  {
+   "pref": "長野県",
+   "tsukyu": 3576,
+   "jiko": 2237,
+   "tako": 1050,
+   "junkai": 289,
+   "gakkyu": 9486,
+   "gakkoShoChu": 1584,
+   "gakkoKou": 1116
+  },
+  {
+   "pref": "岐阜県",
+   "tsukyu": 8364,
+   "jiko": 6561,
+   "tako": 839,
+   "junkai": 964,
+   "gakkyu": 6218,
+   "gakkoShoChu": 1505,
+   "gakkoKou": 1184
+  },
+  {
+   "pref": "静岡県",
+   "tsukyu": 4644,
+   "jiko": 1778,
+   "tako": 2412,
+   "junkai": 454,
+   "gakkyu": 9775,
+   "gakkoShoChu": 2864,
+   "gakkoKou": 2039
+  },
+  {
+   "pref": "愛知県",
+   "tsukyu": 12200,
+   "jiko": 9680,
+   "tako": 344,
+   "junkai": 2176,
+   "gakkyu": 18430,
+   "gakkoShoChu": 4046,
+   "gakkoKou": 3458
+  },
+  {
+   "pref": "三重県",
+   "tsukyu": 2097,
+   "jiko": 1151,
+   "tako": 855,
+   "junkai": 91,
+   "gakkyu": 6410,
+   "gakkoShoChu": 1055,
+   "gakkoKou": 759
+  },
+  {
+   "pref": "滋賀県",
+   "tsukyu": 2730,
+   "jiko": 1837,
+   "tako": 412,
+   "junkai": 481,
+   "gakkyu": 6046,
+   "gakkoShoChu": 1298,
+   "gakkoKou": 1076
+  },
+  {
+   "pref": "京都府",
+   "tsukyu": 7690,
+   "jiko": 5871,
+   "tako": 729,
+   "junkai": 1090,
+   "gakkyu": 5276,
+   "gakkoShoChu": 1647,
+   "gakkoKou": 1383
+  },
+  {
+   "pref": "大阪府",
+   "tsukyu": 20601,
+   "jiko": 19558,
+   "tako": 525,
+   "junkai": 518,
+   "gakkyu": 42709,
+   "gakkoShoChu": 6057,
+   "gakkoKou": 4016
+  },
+  {
+   "pref": "兵庫県",
+   "tsukyu": 8754,
+   "jiko": 5503,
+   "tako": 1102,
+   "junkai": 2149,
+   "gakkyu": 14642,
+   "gakkoShoChu": 3444,
+   "gakkoKou": 2969
+  },
+  {
+   "pref": "奈良県",
+   "tsukyu": 3174,
+   "jiko": 2610,
+   "tako": 285,
+   "junkai": 279,
+   "gakkyu": 5536,
+   "gakkoShoChu": 828,
+   "gakkoKou": 701
+  },
+  {
+   "pref": "和歌山県",
+   "tsukyu": 1409,
+   "jiko": 1010,
+   "tako": 357,
+   "junkai": 42,
+   "gakkyu": 3702,
+   "gakkoShoChu": 1074,
+   "gakkoKou": 567
+  },
+  {
+   "pref": "鳥取県",
+   "tsukyu": 760,
+   "jiko": 352,
+   "tako": 200,
+   "junkai": 208,
+   "gakkyu": 2293,
+   "gakkoShoChu": 428,
+   "gakkoKou": 307
+  },
+  {
+   "pref": "島根県",
+   "tsukyu": 1724,
+   "jiko": 721,
+   "tako": 162,
+   "junkai": 841,
+   "gakkyu": 2096,
+   "gakkoShoChu": 475,
+   "gakkoKou": 575
+  },
+  {
+   "pref": "岡山県",
+   "tsukyu": 2990,
+   "jiko": 1254,
+   "tako": 1651,
+   "junkai": 85,
+   "gakkyu": 7800,
+   "gakkoShoChu": 1286,
+   "gakkoKou": 984
+  },
+  {
+   "pref": "広島県",
+   "tsukyu": 3456,
+   "jiko": 2465,
+   "tako": 688,
+   "junkai": 303,
+   "gakkyu": 10826,
+   "gakkoShoChu": 1659,
+   "gakkoKou": 1270
+  },
+  {
+   "pref": "山口県",
+   "tsukyu": 3934,
+   "jiko": 3033,
+   "tako": 684,
+   "junkai": 217,
+   "gakkyu": 3968,
+   "gakkoShoChu": 1206,
+   "gakkoKou": 806
+  },
+  {
+   "pref": "徳島県",
+   "tsukyu": 847,
+   "jiko": 755,
+   "tako": 79,
+   "junkai": 13,
+   "gakkyu": 3395,
+   "gakkoShoChu": 562,
+   "gakkoKou": 451
+  },
+  {
+   "pref": "香川県",
+   "tsukyu": 705,
+   "jiko": 448,
+   "tako": 44,
+   "junkai": 213,
+   "gakkyu": 3273,
+   "gakkoShoChu": 695,
+   "gakkoKou": 431
+  },
+  {
+   "pref": "愛媛県",
+   "tsukyu": 2251,
+   "jiko": 1728,
+   "tako": 464,
+   "junkai": 59,
+   "gakkyu": 3739,
+   "gakkoShoChu": 847,
+   "gakkoKou": 642
+  },
+  {
+   "pref": "高知県",
+   "tsukyu": 470,
+   "jiko": 331,
+   "tako": 75,
+   "junkai": 64,
+   "gakkyu": 2391,
+   "gakkoShoChu": 352,
+   "gakkoKou": 401
+  },
+  {
+   "pref": "福岡県",
+   "tsukyu": 5709,
+   "jiko": 3030,
+   "tako": 1784,
+   "junkai": 895,
+   "gakkyu": 21199,
+   "gakkoShoChu": 4445,
+   "gakkoKou": 2639
+  },
+  {
+   "pref": "佐賀県",
+   "tsukyu": 1550,
+   "jiko": 1159,
+   "tako": 260,
+   "junkai": 131,
+   "gakkyu": 5190,
+   "gakkoShoChu": 760,
+   "gakkoKou": 511
+  },
+  {
+   "pref": "長崎県",
+   "tsukyu": 3555,
+   "jiko": 2750,
+   "tako": 672,
+   "junkai": 133,
+   "gakkyu": 4425,
+   "gakkoShoChu": 1001,
+   "gakkoKou": 760
+  },
+  {
+   "pref": "熊本県",
+   "tsukyu": 2197,
+   "jiko": 1656,
+   "tako": 422,
+   "junkai": 119,
+   "gakkyu": 8391,
+   "gakkoShoChu": 1173,
+   "gakkoKou": 1148
+  },
+  {
+   "pref": "大分県",
+   "tsukyu": 615,
+   "jiko": 442,
+   "tako": 79,
+   "junkai": 94,
+   "gakkyu": 4332,
+   "gakkoShoChu": 1006,
+   "gakkoKou": 595
+  },
+  {
+   "pref": "宮崎県",
+   "tsukyu": 3201,
+   "jiko": 2470,
+   "tako": 349,
+   "junkai": 382,
+   "gakkyu": 3768,
+   "gakkoShoChu": 837,
+   "gakkoKou": 528
+  },
+  {
+   "pref": "鹿児島県",
+   "tsukyu": 1658,
+   "jiko": 965,
+   "tako": 648,
+   "junkai": 45,
+   "gakkyu": 9442,
+   "gakkoShoChu": 1823,
+   "gakkoKou": 951
+  },
+  {
+   "pref": "沖縄県",
+   "tsukyu": 3661,
+   "jiko": 3173,
+   "tako": 102,
+   "junkai": 386,
+   "gakkyu": 9391,
+   "gakkoShoChu": 1415,
+   "gakkoKou": 1139
+  }
+ ]
+}

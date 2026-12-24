@@ -154,6 +154,9 @@ export default function GuidePage() {
         <li>・<Link href="/guide/teate/" className="link">障害児の手当（特別児童扶養手当・障害児福祉手当の金額と所得制限）</Link></li>
         <li>・<Link href="/guide/nissuu/" className="link">受給者証の日数（原則の上限と4市町の支給基準）</Link></li>
         <li>・<Link href="/guide/jougen-kanri/" className="link">利用者負担上限額管理とは（対象・計算例・手続き）</Link></li>
+        <li>・<Link href="/guide/tsukyu/" className="link">通級とは（対象・時間・通い方と都道府県別の割合）</Link></li>
+        <li>・<Link href="/guide/shugaku-soudan/" className="link">就学相談とは（申込みから就学通知までの流れと4市の日程）</Link></li>
+        <li>・<Link href="/guide/shien-gakkou-gakkyu/" className="link">特別支援学校と特別支援学級の違い（対象・人数・決め方）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">
