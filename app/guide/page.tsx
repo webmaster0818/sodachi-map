@@ -157,6 +157,9 @@ export default function GuidePage() {
         <li>・<Link href="/guide/tsukyu/" className="link">通級とは（対象・時間・通い方と都道府県別の割合）</Link></li>
         <li>・<Link href="/guide/shugaku-soudan/" className="link">就学相談とは（申込みから就学通知までの流れと4市の日程）</Link></li>
         <li>・<Link href="/guide/shien-gakkou-gakkyu/" className="link">特別支援学校と特別支援学級の違い（対象・人数・決め方）</Link></li>
+        <li>・<Link href="/guide/ryoiku-techo/" className="link">療育手帳の申請（必要書類・判定の流れ・受給者証との違い）</Link></li>
+        <li>・<Link href="/guide/iryoteki-care/" className="link">医療的ケア児とは（人数・2027年4月の法改正・支援センター一覧）</Link></li>
+        <li>・<Link href="/guide/jushin/" className="link">重心型の放課後等デイサービスとは（職員の基準と都道府県別の事業所数）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">

@@ -171,6 +171,8 @@ export default function Page() {
         <Link href="/guide/nissuu/" className="link">→ 受給者証の日数</Link>
         {" ／ "}
         <Link href="/guide/gray-zone/" className="link">→ グレーゾーンと療育</Link>
+        {" ／ "}
+        <Link href="/guide/ryoiku-techo/" className="link">→ 療育手帳の申請</Link>
       </p>
       <SourceNote />
     </main>

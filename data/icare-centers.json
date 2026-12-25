@@ -1,0 +1,242 @@
+{
+ "asOf": "2026年3月",
+ "checked": "2026-12-26",
+ "source": "こども家庭庁 医療的ケア児支援センター一覧（令和8年3月時点）",
+ "centers": [
+  {
+   "pref": "北海道",
+   "name": "北海道医療的ケア児等支援センター",
+   "url": "https://mcc-hokkaido.net/"
+  },
+  {
+   "pref": "青森県",
+   "name": "青森県小児在宅支援センター",
+   "url": "https://aomori-kodomo.jp/"
+  },
+  {
+   "pref": "岩手県",
+   "name": "岩手県医療的ケア児支援センター",
+   "url": "https://www.pref.iwate.jp/kurashikankyou/fukushi/shougai/kokoro/1058038/index.html"
+  },
+  {
+   "pref": "宮城県",
+   "name": "宮城県医療的ケア児等相談支援センターちるふぁ",
+   "url": "https://miyagichilfa.org/"
+  },
+  {
+   "pref": "秋田県",
+   "name": "秋田県医療的ケア児支援センターコラソン",
+   "url": "https://www.airc.or.jp/corazon/"
+  },
+  {
+   "pref": "山形県",
+   "name": "山形県医療的ケア児等支援センターにこすく",
+   "url": "https://yamagata-kodomo.center/"
+  },
+  {
+   "pref": "福島県",
+   "name": "福島県医療的ケア児支援センター",
+   "url": "https://www.pref.fukushima.lg.jp/sec/21810a/iryoutekikeasiensenta.html"
+  },
+  {
+   "pref": "茨城県",
+   "name": "茨城県医療的ケア児支援センターみちしるべ",
+   "url": "https://www.careji-michishirube.org/"
+  },
+  {
+   "pref": "栃木県",
+   "name": "栃木県医療的ケア児等支援センターくくるん",
+   "url": "https://www.kukurun.org/"
+  },
+  {
+   "pref": "群馬県",
+   "name": "群馬県医療的ケア児等支援センターやっほ",
+   "url": "https://www.pref.gunma.jp/page/201875.html"
+  },
+  {
+   "pref": "埼玉県",
+   "name": "埼玉県医療的ケア児等支援センター",
+   "url": "https://www.pref.saitama.lg.jp/a0605/library-info/iryotekikeajitoushien.html"
+  },
+  {
+   "pref": "千葉県",
+   "name": "千葉県医療的ケア児等支援センターぽらりす",
+   "url": "https://www.chiba-reha.jp/nursing/ikeajicenter/"
+  },
+  {
+   "pref": "東京都",
+   "name": "東京都医療的ケア児支援センター（区部・多摩の2か所）",
+   "url": "https://www.fukushi.metro.tokyo.lg.jp/shougai/nichijo/s_shien/ikeajiCenter.html"
+  },
+  {
+   "pref": "神奈川県",
+   "name": "かながわ医療的ケア児支援センター",
+   "url": "https://www.pref.kanagawa.jp/docs/yv4/cnt/mccs/index.html"
+  },
+  {
+   "pref": "新潟県",
+   "name": "新潟県医療的ケア児支援センターゆい・にじいろ",
+   "url": "https://www.pref.niigata.lg.jp/sec/shougaifukushi/ikea2022330.html"
+  },
+  {
+   "pref": "富山県",
+   "name": "富山県医療的ケア児等支援センターりあん",
+   "url": ""
+  },
+  {
+   "pref": "石川県",
+   "name": "いしかわ医療的ケア児支援センターこのこの",
+   "url": "https://iou-konokono.com/"
+  },
+  {
+   "pref": "福井県",
+   "name": "福井県医療的ケア児者支援センター",
+   "url": "https://fukuiicare.wixsite.com/icarecenter"
+  },
+  {
+   "pref": "山梨県",
+   "name": "山梨県医療的ケア児支援センター",
+   "url": "https://www.icare-yamanashi.jp/"
+  },
+  {
+   "pref": "長野県",
+   "name": "長野県医療的ケア児等支援センターいきあう",
+   "url": "https://carechildnagano.com/"
+  },
+  {
+   "pref": "岐阜県",
+   "name": "医療的ケア児支援センター・重症心身障がい在宅支援センターみらい",
+   "url": "https://zaitaku-mirai.jp/"
+  },
+  {
+   "pref": "静岡県",
+   "name": "静岡県医療的ケア児等支援センター",
+   "url": "https://www.pref.shizuoka.jp/kenkofukushi/shogaifukushi/chitekishogai/1040619/1043804.html"
+  },
+  {
+   "pref": "愛知県",
+   "name": "あいち医療的ケア児支援センター（基幹支援センター）",
+   "url": "https://aichi-iryocareji.pref.aichi.jp/"
+  },
+  {
+   "pref": "三重県",
+   "name": "三重県医療的ケア児・者相談支援センター",
+   "url": "https://www.pref.mie.lg.jp/SHOHO/HP/m0331100110.htm"
+  },
+  {
+   "pref": "滋賀県",
+   "name": "滋賀県重症心身障害児者・医療的ケア児等支援センターこあゆ",
+   "url": ""
+  },
+  {
+   "pref": "京都府",
+   "name": "京都府医療的ケア児等支援センターことのわ",
+   "url": "https://www.pref.kyoto.jp/shogaishien/iryotekicarejitou/kotonowa.html"
+  },
+  {
+   "pref": "大阪府",
+   "name": "大阪府医療的ケア児支援センター",
+   "url": "https://osaka-iryocareji.com/"
+  },
+  {
+   "pref": "兵庫県",
+   "name": "兵庫県医療的ケア児支援センター",
+   "url": "https://web.pref.hyogo.lg.jp/kf10/iryoutekikeajishiennsenta.html"
+  },
+  {
+   "pref": "奈良県",
+   "name": "奈良県重症心身障害児者支援センター",
+   "url": "https://twf.or.jp/center/"
+  },
+  {
+   "pref": "和歌山県",
+   "name": "和歌山県医療的ケア児等支援センター",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/040400/d00213068.html"
+  },
+  {
+   "pref": "鳥取県",
+   "name": "鳥取県医療的ケア児等支援センター",
+   "url": "https://icare.doaikai.jp/"
+  },
+  {
+   "pref": "島根県",
+   "name": "島根県医療的ケア児支援センターどんぐり",
+   "url": "https://icare-shimane.jp/"
+  },
+  {
+   "pref": "岡山県",
+   "name": "岡山県医療的ケア児支援センター",
+   "url": "https://www.okayama-icare.com/"
+  },
+  {
+   "pref": "広島県",
+   "name": "広島県医療的ケア児支援センター",
+   "url": "https://www.hiroshima-icare.jp/"
+  },
+  {
+   "pref": "山口県",
+   "name": "山口県東部・西部医療的ケア児支援センター（2か所）",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/50/144346.html"
+  },
+  {
+   "pref": "徳島県",
+   "name": "徳島県医療的ケア児等支援センター",
+   "url": "https://www.ikea-tokushima.com/"
+  },
+  {
+   "pref": "香川県",
+   "name": "香川県医療的ケア児等支援センターソダテル",
+   "url": "https://raiseup.or.jp/"
+  },
+  {
+   "pref": "愛媛県",
+   "name": "愛媛県医療的ケア児支援センター",
+   "url": "https://www.pref.ehime.jp/page/2185.html"
+  },
+  {
+   "pref": "高知県",
+   "name": "重症心身障害児者・医療的ケア児等支援センターきぼうのわ",
+   "url": ""
+  },
+  {
+   "pref": "福岡県",
+   "name": "福岡県医療的ケア児支援センター",
+   "url": "https://kazoku.pref.fukuoka.lg.jp/ikeasc/"
+  },
+  {
+   "pref": "佐賀県",
+   "name": "佐賀県医療的ケア児支援センター",
+   "url": "https://sagaikeacenter.com/"
+  },
+  {
+   "pref": "長崎県",
+   "name": "長崎県医療的ケア児支援センターつなぐ",
+   "url": "https://tsunagu-ikeanagasaki.jp/"
+  },
+  {
+   "pref": "熊本県",
+   "name": "熊本県医療的ケア児支援センター",
+   "url": "https://kumamoto-children.net/"
+  },
+  {
+   "pref": "大分県",
+   "name": "大分県医療的ケア児支援センターみつわ",
+   "url": "https://oita-icare-shien.jp/"
+  },
+  {
+   "pref": "宮崎県",
+   "name": "宮崎県医療的ケア児支援センター",
+   "url": "https://www.pref.miyazaki.lg.jp/shogaifukushi/kurashi/shogaisha/20220626092642.html"
+  },
+  {
+   "pref": "鹿児島県",
+   "name": "鹿児島県医療的ケア児等支援センター",
+   "url": "https://k-kango.jp/care-child/"
+  },
+  {
+   "pref": "沖縄県",
+   "name": "沖縄県医療的ケア児支援センター",
+   "url": "https://okicare.net/"
+  }
+ ]
+}
