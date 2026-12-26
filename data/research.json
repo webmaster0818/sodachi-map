@@ -12310,5 +12310,2449 @@
         "source": "https://boonniconico.wixsite.com/my-site/services-1"
       }
     }
+  },
+  "1452800038": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（学校まで車でお迎え）",
+        "quote": "学校まで車でお迎えに行きます。",
+        "source": "https://www.kousaikai.or.jp/school/service/skip/wakuwaku/"
+      },
+      "sougeiArea": {
+        "value": "秦野支援学校、大根・鶴巻の小中学校、広畑・みずほ・南が丘小学校（変更あり）",
+        "quote": "秦野支援学校、大根小・中学校、鶴巻小・中学校、広畑小学校、みずほ小学校、南が丘小学校",
+        "source": "https://www.kousaikai.or.jp/school/service/skip/wakuwaku/"
+      },
+      "sougeiTime": {
+        "value": "平日は18:00に帰宅（家族のお迎え）",
+        "quote": "１８：００ 帰宅（ご家族のお迎え）",
+        "source": "https://www.kousaikai.or.jp/school/service/skip/wakuwaku/"
+      },
+      "target": {
+        "value": "特別支援学校・特別支援学級に通う小学生～中・高生",
+        "quote": "特別支援学校や特別支援学級に通っている、小学生から中・高生を対象に放課後の余暇支援を行っています。",
+        "source": "https://www.kousaikai.or.jp/school/service/skip/wakuwaku/"
+      },
+      "program": {
+        "value": "体育館でのトランポリンを使った運動、音楽、創作、散歩など",
+        "quote": "活動プログラムでは、体育館でのトランポリンを使った運動をはじめ、音楽や創作、散歩などのプログラムを行います。",
+        "source": "https://www.kousaikai.or.jp/school/service/skip/wakuwaku/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "相談・見学は電話で予約",
+        "quote": "お電話でご予約ください。",
+        "source": "https://www.kousaikai.or.jp/school/service/skip/wakuwaku/"
+      },
+      "cost": {
+        "value": "おやつ代は別途200円",
+        "quote": "おやつ代は別途２００円いただきます。",
+        "source": "https://www.kousaikai.or.jp/school/service/skip/wakuwaku/"
+      }
+    }
+  },
+  "1452800202": {
+    "checked": "2026-12-26",
+    "status": "empty",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": null,
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1452800343": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": {
+        "value": "工作・音楽・芸術・パソコンスキルなどを通じて、一人ひとりの個性を見出す",
+        "quote": "工作や音楽、芸術、パソコンスキルなど個々の個性をひとつひとつ見出します。",
+        "source": "https://kadan-h.com/service/"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1452800368": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（放課後等デイは学校、児童発達支援は自宅へお迎え）",
+        "quote": "送迎につきまして、放課後等デイサービスご利用時は学校まで、児童発達支援の方はご自宅までお迎えに伺います。",
+        "source": "https://www.hirokaroom.com"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "帰りは自宅まで送る",
+        "quote": "帰りはご自宅までお送りいたします。",
+        "source": "https://www.hirokaroom.com"
+      },
+      "target": {
+        "value": "幼児期、小学校就学時期からの子ども",
+        "quote": "ひろか教室では、幼児期、小学校就学時期から日常生活で必要なルールを着実に身につけ、同時に自身を表現するすべを学んでいってもらいたいと思っています。",
+        "source": "https://www.hirokaroom.com"
+      },
+      "program": {
+        "value": "砂場・ボール遊び・プールなどの外遊びで体験・経験を育てる",
+        "quote": "太陽の光を浴びて外遊び（砂場やボール遊びプール）から体験・経験を育てていきます。",
+        "source": "https://www.hirokaroom.com"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1452800608": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "なし（コペルプラス共通の案内で、原則行っていない）",
+        "quote": "原則は行っておりません。",
+        "source": "https://copelplus.copel.co.jp/about/faq/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "幼児（0～6歳）",
+        "quote": "幼児（0～6歳）",
+        "source": "https://copelplus.copel.co.jp/school/hadano/"
+      },
+      "program": {
+        "value": "1対1の個別療育と、少人数制のソーシャルレッスンクラス（集団療育）",
+        "quote": "指導員とお子さまが1対1で行う「個別療育」と、少人数制で集団生活に必要なスキルを学ぶ「ソーシャルレッスンクラス（集団療育）」があります。",
+        "source": "https://copelplus.copel.co.jp/about/faq/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学・無料体験レッスンができる",
+        "quote": "ぜひともお気軽に、見学・無料体験レッスンにお越しください。",
+        "source": "https://copelplus.copel.co.jp/school/hadano/"
+      },
+      "cost": {
+        "value": "通常の療育は原則、別途費用なし。イベント等で実費がかかる場合あり",
+        "quote": "通常の療育では、原則として別途かかる費用はありませんが、イベント等の際に実費をいただく場合があります。",
+        "source": "https://copelplus.copel.co.jp/about/faq/"
+      }
+    }
+  },
+  "1452900077": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "学習障がい、発達障がい（ADHD）等と診断されたお子さま",
+        "quote": "学習障がい、発達障がい（ADHD）等と診断されたお子さまの教育にお悩みやご要望がございましたら、お気軽にご連絡ください。",
+        "source": "https://www.kaderushounan.com/about.html"
+      },
+      "program": {
+        "value": "専門スタッフによるマンツーマンの療育（1回60分）",
+        "quote": "専門スタッフによるマンツーマンの療育(一回 60分）を受けることができます。",
+        "source": "https://www.kaderushounan.com/guide.html"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "面談・見学あり（保護者と子どもが来所し、療育内容などを話し合う）",
+        "quote": "保護者、お子さまと来所していただき、お子さまの様子、お子様や保護者の願い、療育の内容について話し合いを行います。",
+        "source": "https://www.kaderushounan.com/guide.html"
+      },
+      "cost": {
+        "value": "入会金、教材費等は不要",
+        "quote": "なお、入会金、教材費等は不要です。",
+        "source": "https://www.kaderushounan.com/guide.html"
+      }
+    }
+  },
+  "1453000026": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "大和市北部エリアの児童が中心",
+        "quote": "神奈川県大和市北部エリアの児童を中心に放課後等デイサービスを提供しています",
+        "source": "https://www.onepiece-yamato.org/"
+      },
+      "program": {
+        "value": "七夕の製作、風鈴製作（2026年7月のブログ記事）",
+        "quote": "26/7/10【北】七夕の製作・風鈴製作",
+        "source": "https://www.onepiece-yamato.org/"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1453000042": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "発達に課題を持つ子ども（放課後に利用）",
+        "quote": "発達に課題を持つ子どもたちが学校が終わってから来所する",
+        "source": "https://www.onepiece-yamato.org/"
+      },
+      "program": {
+        "value": "友達を意識しながら、楽しく安全に過ごせるように支援",
+        "quote": "友達を意識しながら楽しく安全に過ごせるように支援します。",
+        "source": "https://www.onepiece-yamato.org/"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1453000562": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（園・学校・自宅まで送迎）",
+        "quote": "園や学校、ご自宅まで送迎いたします。",
+        "source": "https://www.with-ac.com/shisetu/kozashibuya/"
+      },
+      "sougeiArea": {
+        "value": "大和市",
+        "quote": "送迎範囲 大和市",
+        "source": "https://www.with-ac.com/shisetu/kozashibuya/"
+      },
+      "sougeiTime": {
+        "value": "一日の流れでは、平日は17:00にご自宅へ送迎",
+        "quote": "17:00 ご自宅へ送迎",
+        "source": "https://www.with-ac.com/shisetu/kozashibuya/"
+      },
+      "target": null,
+      "program": {
+        "value": "LEGOやtoioを使ったプログラミング学習を導入",
+        "quote": "LEGOやtoioを使ったプログラミング学習を導入しています",
+        "source": "https://www.with-ac.com/shisetu/kozashibuya/"
+      },
+      "vacancy": {
+        "value": "空き情報は月〜土のすべてが〇",
+        "quote": "空き情報 月 火 水 木 金 土 〇 〇 〇 〇 〇 〇",
+        "source": "https://www.with-ac.com/shisetu/kozashibuya/"
+      },
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1453000596": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（学校へお迎えし、ご自宅まで送る）",
+        "quote": "あり（学校へお迎え → ご自宅までお送りします）",
+        "source": "https://toiro-houkago.com/sakuragaoka/"
+      },
+      "sougeiArea": {
+        "value": "大和市のほか、横浜市・綾瀬市・藤沢市・海老名市などへも送迎可能",
+        "quote": "大和市以外では横浜市・綾瀬市・藤沢市・海老名市などへも送迎が可能です。",
+        "source": "https://toiro-houkago.com/sakuragaoka/"
+      },
+      "sougeiTime": {
+        "value": "送迎対象校の一覧にない学校も、相談すれば対応を検討",
+        "quote": "記載のない学校でも、ご相談いただければ対応を検討いたしますのでお問い合わせください。",
+        "source": "https://toiro-houkago.com/sakuragaoka/"
+      },
+      "target": {
+        "value": "小学1年生〜高校3年生（受給者資格証を持つ方）",
+        "quote": "小学1年生〜高校3年生（受給者資格証をお持ちの方）",
+        "source": "https://toiro-houkago.com/sakuragaoka/"
+      },
+      "program": {
+        "value": "放課後は宿題・課題、自由遊び、集団療育（イベント）、おやつ、帰りの会の流れ",
+        "quote": "放課後はtoiroに着いたら【宿題・課題】→【自由遊び】→【集団療育（イベント）】→【おやつ】→【帰りの会】です。",
+        "source": "https://toiro-houkago.com/flow/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学・体験は無料で受付",
+        "quote": "見学・体験は無料で受け付けています。",
+        "source": "https://toiro-houkago.com/sakuragaoka/"
+      },
+      "cost": {
+        "value": "おやつ代は実費で利用1日あたり100円",
+        "quote": "おやつ代として、ご利用1日あたり100円を実費でいただいています。",
+        "source": "https://toiro-houkago.com/flow/"
+      }
+    }
+  },
+  "1453000687": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "1453100040": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "就学前の、心身の発達に遅れや障害のあるお子さん（児童発達支援センター）",
+        "quote": "就学前の心身の発達に遅れや障害のあるお子さん",
+        "source": "http://www.yokohama-rf.jp/center/chiteki.html"
+      },
+      "program": {
+        "value": "集団療育と個別療育のプログラムを柱にした療育",
+        "quote": "集団療育プログラムと個別療育プログラムを柱に療育を進めていきます。",
+        "source": "http://www.yokohama-rf.jp/center/chiteki.html"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1453100065": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "1453100073": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（法人の事業所概要に「有」と記載）",
+        "quote": "送迎の有無 有",
+        "source": "https://shiroichizu.com/about.html"
+      },
+      "sougeiArea": {
+        "value": "横浜市内（応相談）",
+        "quote": "送迎エリア 横浜市内 ※応相談",
+        "source": "https://shiroichizu.com/about.html"
+      },
+      "sougeiTime": {
+        "value": "送迎ルート等によっては受けられない場合あり",
+        "quote": "※送迎のルート等によっては、お受けできない場合もございます。",
+        "source": "https://shiroichizu.com/iam.html"
+      },
+      "target": {
+        "value": "障がいのある小学1年生〜高校3年生",
+        "quote": "障がいをお持ちの小学1年生から高校3年生までのお子様のための放課後や長期休業日等の活動の場です。",
+        "source": "https://shiroichizu.com/"
+      },
+      "program": {
+        "value": "家庭で活躍できるよう、本人の才能に合わせた家事の練習を行う",
+        "quote": "そこで、活躍の機会が多いご家庭で、より多く活躍してもらうためにも、ご本人の才能に合わせた家事の練習を行います。",
+        "source": "https://shiroichizu.com/iam.html"
+      },
+      "vacancy": {
+        "value": "2026年4月時点の表では月〜日のすべてが「×」",
+        "quote": "(2026.4) 月 火 水 木 金 土 日 アイアム × × × × × × ×",
+        "source": "https://shiroichizu.com/iam.html"
+      },
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1453100149": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "1453100271": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "1453200048": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "地域で生活している発達障害のある子ども（主に4～5歳児）",
+        "quote": "地域生活を主体としている発達障害のお子さん（主に4～5歳児）",
+        "source": "http://www.yokohama-rf.jp/center/peace.html"
+      },
+      "program": {
+        "value": "子どもの集団療育と保護者支援プログラム",
+        "quote": "サービス内容 ：児童の集団療育と保護者支援プログラム",
+        "source": "http://www.yokohama-rf.jp/center/peace.html"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1453200113": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "小学生～高校生の知的・精神の障がい児",
+        "quote": "小学生～高校生 知的・精神の障がい児の方",
+        "source": "http://www.greennet-group.jp/syougai/dayservice/makigahara/"
+      },
+      "program": {
+        "value": "モルックやボッチャ、ボードゲーム等の集団遊び、感覚遊び、音楽（ダンス・リトミック療育）",
+        "quote": "・モルックやボッチャ、ボードゲームなどの集団遊び ・ねんどや絵の具を使った感覚遊び ・音楽（ダンス、リトミック療育）",
+        "source": "http://www.greennet-group.jp/syougai/dayservice/makigahara/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "相談・見学は随時受付（電話 045-391-1964）",
+        "quote": "TEL: 045-391-1964 ご相談・ご見学は随時受け付けしております",
+        "source": "http://www.greennet-group.jp/access/"
+      },
+      "cost": null
+    }
+  },
+  "1453200147": {
+    "checked": "2026-12-26",
+    "status": "url_ng",
+    "fields": {},
+    "note": "取得失敗 UnicodeEncodeError"
+  },
+  "1453300012": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "受給者証を使って指導に参加できるのは幼児のみ",
+        "quote": "受給者証を使って、指導に参加いただけるのは幼児のお子さんのみになります。",
+        "source": "https://futuro.or.jp/shogakusei-03/"
+      },
+      "program": {
+        "value": "個別指導とグループ指導（グループは年中から）",
+        "quote": "大きく分けて個別指導とグループ指導（年中から）があります。",
+        "source": "https://futuro.or.jp/yoji-03/"
+      },
+      "vacancy": {
+        "value": "曜日・時間の希望が限られる場合は空き状況を案内。まず電話で問い合わせ",
+        "quote": "ご希望の曜日や時間などが限定されている方は空き状況をお知らせしますので、まず電話でお問い合わせください。",
+        "source": "https://futuro.or.jp/yoji-03/"
+      },
+      "visit": {
+        "value": "建物や場所の見学は随時受付",
+        "quote": "建物や場所の見学は随時受け付けております。",
+        "source": "https://futuro.or.jp/yoji-03/"
+      },
+      "cost": {
+        "value": "教材費として年2回、1,000円程度",
+        "quote": "ただし年に２回、1,000円程度の教材費を徴収させていただきます。",
+        "source": "https://futuro.or.jp/yoji-03/"
+      }
+    }
+  },
+  "1453400044": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": {
+        "value": "創作的活動、作業、学習支援",
+        "quote": "創作的活動、作業、学習支援",
+        "source": "https://arm-s.jp/service"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1453600064": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（希望する児童のみ）",
+        "quote": "ご家族によるお迎えの他、送迎サービスをご利用いただけます（ご希望児童のみ）",
+        "source": "https://www.aozora-k.jp/day-service-orange/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "希望する児童のみ。祝日・学校休日は来所時も事業所の送迎を利用可",
+        "quote": "ご家族による送迎、または事業所の送迎サービスをご利用いただけます（ご希望児童のみ）",
+        "source": "https://www.aozora-k.jp/day-service-orange/"
+      },
+      "target": null,
+      "program": {
+        "value": "公園や買い物への外出、プラ板制作などの創作、運動場での運動や動物とのふれあい等",
+        "quote": "外出（公園、買い物）創作（プラ板制作等）運動（運動場で体を動かす、動物とのふれあい）等を行います",
+        "source": "https://www.aozora-k.jp/day-service-orange/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "事前予約のうえ見学・相談が可能",
+        "quote": "はい、事前予約のうえ見学・相談が可能です。",
+        "source": "https://www.aozora-k.jp/day-service-orange/"
+      },
+      "cost": null
+    }
+  },
+  "1453600122": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（希望する児童のみ。家族によるお迎えも可）",
+        "quote": "ご家族によるお迎えの他、送迎サービスをご利用いただけます（ご希望児童のみ）",
+        "source": "https://www.aozora-k.jp/day-service-orange-nakatakita/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "送迎サービスは希望する児童のみ。祝日・学校休日は来所時も利用可",
+        "quote": "ご家族による送迎、または事業所の送迎サービスをご利用いただけます（ご希望児童のみ）",
+        "source": "https://www.aozora-k.jp/day-service-orange-nakatakita/"
+      },
+      "target": null,
+      "program": {
+        "value": "公園や買い物への外出、プラ板などの創作、運動場での運動や動物とのふれあい等",
+        "quote": "外出（公園、買い物）創作（プラ板制作等）運動（運動場で体を動かす、動物とのふれあい）等を行います",
+        "source": "https://www.aozora-k.jp/day-service-orange-nakatakita/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "事前予約のうえ見学・相談が可能",
+        "quote": "はい、事前予約のうえ見学・相談が可能です。",
+        "source": "https://www.aozora-k.jp/day-service-orange-nakatakita/"
+      },
+      "cost": null
+    }
+  },
+  "1453700096": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（通常は学校→事業所→自宅）",
+        "quote": "通常は学校→おもちゃ箱→ご自宅。",
+        "source": "https://omochabako.net/office-list/aoba/"
+      },
+      "sougeiArea": {
+        "value": "青葉区・緑区が中心",
+        "quote": "現在は、青葉区・緑区を中心に送迎を実施しています。",
+        "source": "https://omochabako.net/office-list/aoba/"
+      },
+      "sougeiTime": {
+        "value": "休暇日は自宅→事業所→自宅の流れで送迎",
+        "quote": "休暇日はご自宅→おもちゃ箱→ご自宅 の流れの送迎です。",
+        "source": "https://omochabako.net/office-list/aoba/"
+      },
+      "target": {
+        "value": "発達に関する障害のある子ども、またはその心配のある子ども",
+        "quote": "発達に関する障害のある子ども、 若しくはその心配のある子どもたちを放課後や夏休み、冬休みなどの長期休業期間にお預かりして支援を行う療育施設 です。",
+        "source": "https://omochabako.net/office-list/aoba/"
+      },
+      "program": {
+        "value": "長期休暇には外出体験・外食体験・買い物の実践活動",
+        "quote": "長期休暇では、外出体験・外食体験・買い物実践活動",
+        "source": "https://omochabako.net/office-list/aoba/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "体験授業・教室見学は希望の事業所に連絡し、日程を調整",
+        "quote": "ご希望の事業所にご連絡いただき、ご希望をお聞きした上で日程を調整します。",
+        "source": "https://omochabako.net/qa/"
+      },
+      "cost": {
+        "value": "おやつ提供100円（費用の一例）",
+        "quote": "おやつ提供 100円",
+        "source": "https://omochabako.net/usage-fee/"
+      }
+    }
+  },
+  "1453700393": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "なし（送迎サービスは行っていない）",
+        "quote": "※送迎サービスは行っておりません。",
+        "source": "https://kololo.jp/school/yokohama/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": {
+        "value": "座る・歩く練習などで行動のリズムを整え、集中力・持続力をのばす",
+        "quote": "落ち着いて座り続ける、歩き続けるなどの練習を通して行動のリズムを整え、集中力・持続力をのばします。",
+        "source": "https://kololo.jp/school/yokohama/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学は問い合わせフォームから予約",
+        "quote": "見学をご希望の方は以下のお問い合わせフォームにて予約をお取りください。",
+        "source": "https://kololo.jp/school/yokohama/"
+      },
+      "cost": null
+    }
+  },
+  "1453800029": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "地域で生活する発達障害のある子ども（主に4～5歳児）",
+        "quote": "地域生活を主体としている発達障害のお子さん（主に4～5歳児）",
+        "source": "http://www.yokohama-rf.jp/center/peace.html"
+      },
+      "program": {
+        "value": "子どもの集団療育と、保護者支援プログラム",
+        "quote": "サービス内容 ：児童の集団療育と保護者支援プログラム",
+        "source": "http://www.yokohama-rf.jp/center/peace.html"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1453800037": {
+    "checked": "2026-12-26",
+    "status": "empty",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": null,
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1453800102": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（車による送迎を随時実施）",
+        "quote": "車による送迎を随時行っております。",
+        "source": "http://day-nijinohashi.com/flow/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "学校・自宅へ迎えに行き、利用後は自宅へ送る（送迎費用は別途）",
+        "quote": "学校およびご自宅へお迎えに伺い、利用後はご自宅へお送りいたします。（別途送迎費用が加算されます）",
+        "source": "http://day-nijinohashi.com/q-a/"
+      },
+      "target": {
+        "value": "小学生で、放課後等デイサービスの支給決定を受けている方・受ける予定の方",
+        "quote": "就学児童(小学生)で放課後等デイサービス(児童福祉法)の支給決定を受けている方。 または、受ける予定の方。",
+        "source": "http://day-nijinohashi.com/flow/"
+      },
+      "program": {
+        "value": "四季を感じる活動の中で五感と体力を育み、体験を少しずつ積み重ねる",
+        "quote": "四季を感じて過ごす活動の中で自らの五感と体力を育くみ少しづつ体験を積み重ねる",
+        "source": "http://day-nijinohashi.com/about/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "施設見学・説明会を随時実施（問い合わせて申し込み）",
+        "quote": "随時説明会や施設見学を行っておりますので、お気軽にお問い合せください。",
+        "source": "http://day-nijinohashi.com/q-a/"
+      },
+      "cost": {
+        "value": "おやつ代1回100円、お弁当代1回300〜500円",
+        "quote": "おやつ代： 1回あたり、100円 ● お弁当代： 1回あたり、300円～500円",
+        "source": "http://day-nijinohashi.com/flow/"
+      }
+    }
+  },
+  "1453800151": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（送迎を行う）",
+        "quote": "送迎を行います",
+        "source": "https://omochabako.net/office-list/tsuduki/"
+      },
+      "sougeiArea": {
+        "value": "あり（基本は都筑区内の学校、都筑区内在住の方が対象）",
+        "quote": "基本的には都筑区内の学校、お住まいの方を対象としています。",
+        "source": "https://omochabako.net/office-list/tsuduki/"
+      },
+      "sougeiTime": {
+        "value": "あり（夏休みなど長期休みは9時から送迎開始、10時から活動）",
+        "quote": "夏休みなど長期休みは10時から活動を開始します（9時から送迎開始）",
+        "source": "https://omochabako.net/office-list/tsuduki/"
+      },
+      "target": {
+        "value": "小学生・中学生・高校生",
+        "quote": "小学生・中学生・高校生が利用可能できます。",
+        "source": "https://omochabako.net/office-list/tsuduki/"
+      },
+      "program": {
+        "value": "一人ひとりの課題に合わせた個別療育が中心。集団支援・小集団支援も実施",
+        "quote": "お子様一人ひとりの課題やニーズに合わせた個別療育を中心に、集団支援、小集団支援を行っています。",
+        "source": "https://omochabako.net/office-list/tsuduki/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "体験授業・教室見学は、希望の事業所に連絡して日程を調整",
+        "quote": "ご希望の事業所にご連絡いただき、ご希望をお聞きした上で日程を調整します。",
+        "source": "https://omochabako.net/qa/"
+      },
+      "cost": {
+        "value": "おやつ代やイベント費などの実費は別途負担",
+        "quote": "なお、おやつ代やイベント費などの実費費用は別途ご負担ください。",
+        "source": "https://omochabako.net/usage-fee/"
+      }
+    }
+  },
+  "1453800185": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（学校へお迎え、希望に応じて自宅まで送り）",
+        "quote": "授業終了後、お子様を学校までお迎えに伺います。",
+        "source": "https://rainbowsmile.net/service/"
+      },
+      "sougeiArea": {
+        "value": "施設から車で15分以内",
+        "quote": "レインボースマイルの施設より車で15分以内が送迎可能エリアとなります。",
+        "source": "https://rainbowsmile.net/faq/"
+      },
+      "sougeiTime": {
+        "value": "高校生の送迎は行っていない（自立支援のため）",
+        "quote": "ただし、自立支援のため高校生の送迎はおこなっておりません。",
+        "source": "https://rainbowsmile.net/faq/"
+      },
+      "target": {
+        "value": "6歳～18歳（小学生～高校生）",
+        "quote": "6歳～18歳（小学生～高校生まで）",
+        "source": "https://rainbowsmile.net/service/"
+      },
+      "program": {
+        "value": "運動プログラム（レクリエーション・音楽療法などを取り入れた内容）",
+        "quote": "運動プログラム（レクリエーション・音楽療法などを取り入れた多彩な内容）",
+        "source": "https://rainbowsmile.net/service/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学・体験は随時受付（連絡後に日時を調整）",
+        "quote": "見学、体験は随時受け付けています。",
+        "source": "https://rainbowsmile.net/faq/"
+      },
+      "cost": {
+        "value": "外出時・行事時の実費は利用料とは別にかかる",
+        "quote": "※ 外出時・行事時の実費は、利用金額の他に別途掛かります。",
+        "source": "https://rainbowsmile.net/flow/"
+      }
+    }
+  },
+  "1453800359": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "同じ事業所と本文から言えない（抽出時の判定）"
+  },
+  "1453800920": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "就労と社会的自立を目指す中高生",
+        "quote": "就労と社会的自立を目指す中高生向けの放課後等デイサービス",
+        "source": "https://omochabako.net/office-list/tp_centerminami/"
+      },
+      "program": {
+        "value": "お金の計算やパソコン操作学習などの個別プログラム",
+        "quote": "お金の計算やパソコン操作学習などの個別プログラムの実施",
+        "source": "https://omochabako.net/office-list/tp_centerminami/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学・体験授業は希望の事業所に連絡し、日程を調整",
+        "quote": "ご希望の事業所にご連絡いただき、ご希望をお聞きした上で日程を調整します。",
+        "source": "https://omochabako.net/qa/"
+      },
+      "cost": {
+        "value": "おやつ代やイベント費などの実費は別途負担",
+        "quote": "なお、おやつ代やイベント費などの実費費用は別途ご負担ください。",
+        "source": "https://omochabako.net/usage-fee/"
+      }
+    }
+  },
+  "1453801076": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "主に重症心身障害児・医療的ケア児",
+        "quote": "重症心身障害児・医療的ケア児のための",
+        "source": "https://www.tone-afterschooldays.com/"
+      },
+      "program": {
+        "value": "音楽療育を中心に、読み聞かせや創作活動などの遊びを取り入れた療育・機能訓練",
+        "quote": "音楽療育を中心に、読み聞かせ、創作活動などお子様の感性を育む遊びを取り入れた療育や機能訓練を行っています。",
+        "source": "https://www.tone-afterschooldays.com/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学・利用に関する相談を受付中",
+        "quote": "見学＆利用に関する相談受付中",
+        "source": "https://www.tone-afterschooldays.com/"
+      },
+      "cost": null
+    }
+  },
+  "1453801092": {
+    "checked": "2026-12-26",
+    "status": "empty",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": null,
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1454200385": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "午前は2〜4歳頃の未就園児中心、午後は年齢が上がったお子さん中心",
+        "quote": "（2〜4歳頃・未就園児中心）",
+        "source": "https://manaberyouiku.com/"
+      },
+      "program": {
+        "value": "午前は集団活動を軸にした少人数療育、午後は活動や課題に集中し社会性などを支援",
+        "quote": "集団活動を軸にした少人数の療育",
+        "source": "https://manaberyouiku.com/"
+      },
+      "vacancy": {
+        "value": "利用枠は定員に達している（新規は待つ場合あり・2026年7月30日のお知らせ）",
+        "quote": "現在、コンパスさがみ野教室のご利用枠は定員に達しております。",
+        "source": "https://manaberyouiku.com/2026/07/%e3%81%94%e5%88%a9%e7%94%a8%e6%9e%a0%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
+      },
+      "visit": {
+        "value": "見学・相談は受付中（電話046-244-3045か問い合わせフォーム）",
+        "quote": "施設の見学やご相談は引き続き受け付けております。",
+        "source": "https://manaberyouiku.com/use/"
+      },
+      "cost": {
+        "value": "検査の意見書代などの発行を希望する場合は実費負担",
+        "quote": "※ 知能検査, 発達検査, 言語検査における意見書代等発行希望の場合は実費のご負担をいただきます。",
+        "source": "https://manaberyouiku.com/use/"
+      }
+    }
+  },
+  "1454300078": {
+    "checked": "2026-12-26",
+    "status": "url_ng",
+    "fields": {},
+    "note": "取得失敗 UnicodeEncodeError"
+  },
+  "1454400209": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": null,
+      "vacancy": null,
+      "visit": {
+        "value": "見学可。希望者は電話（0467-33-6390）で事前に連絡",
+        "quote": "見学希望の方はお電話（0467-33-6390）にて事前にお知らせください。",
+        "source": "https://rabbitkids.jp/"
+      },
+      "cost": null
+    }
+  },
+  "1455000438": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（送迎できる範囲に限りがあるため要相談）",
+        "quote": "送迎可能な範囲に限りがございます。",
+        "source": "https://ads-aidac.com/howto.html"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "小学校・中学校・高校などに就学している、支援を必要とする子ども",
+        "quote": "サービスを利用できるのは、小学校・中学校・高校などに就学している、支援を必要とするお子さまです。",
+        "source": "https://ads-aidac.com/howto.html"
+      },
+      "program": {
+        "value": "「描く」「作る」を楽しみながら、思考・工夫する力を伸ばす",
+        "quote": "「描く」「作る」を楽しみながら、思考・工夫する力を伸ばします。",
+        "source": "https://ads-aidac.com/room.html"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学・体験可（電話か問い合わせフォームで連絡し、日程を調整）",
+        "quote": "見学・体験日の調整をいたします。",
+        "source": "https://ads-aidac.com/howto.html"
+      },
+      "cost": {
+        "value": "おやつ代は1回100円。活動によっては実費がかかる場合あり",
+        "quote": "また、おやつ代として1回100円、活動によっては実費がかかることがあります。",
+        "source": "https://ads-aidac.com/howto.html"
+      }
+    }
+  },
+  "1455000610": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": {
+        "value": "将来を見据え、自立や就労も視野に入れた活動プログラム",
+        "quote": "Little Laboでは、お子様の将来を見据えて、自立や就労も視野に入れた活動プログラムを行なっています。",
+        "source": "https://sunny-base.org"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1455000693": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（園や学校、自宅まで送迎）",
+        "quote": "園や学校、ご自宅まで送迎いたします。",
+        "source": "https://www.with-ac.com/shisetu/kaizuka/"
+      },
+      "sougeiArea": {
+        "value": "川崎市川崎区、幸区、横浜市鶴見区",
+        "quote": "川崎市川崎区、幸区、横浜市鶴見区",
+        "source": "https://www.with-ac.com/shisetu/kaizuka/"
+      },
+      "sougeiTime": {
+        "value": "一日の流れ（平日）では17:00に自宅へ送迎",
+        "quote": "17:00 ご自宅へ送迎",
+        "source": "https://www.with-ac.com/shisetu/kaizuka/"
+      },
+      "target": null,
+      "program": {
+        "value": "LEGOやtoioを使ったプログラミング学習を導入",
+        "quote": "LEGOやtoioを使ったプログラミング学習を導入しています",
+        "source": "https://www.with-ac.com/shisetu/kaizuka/"
+      },
+      "vacancy": {
+        "value": "空き情報の表示は月～土のすべてが△",
+        "quote": "空き情報 月 火 水 木 金 土 △ △ △ △ △ △",
+        "source": "https://www.with-ac.com/shisetu/kaizuka/"
+      },
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1455100154": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "1455100402": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "1455200079": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（通園バス等で登園・降園）",
+        "quote": "通園バス等で順次登園します。",
+        "source": "http://www.douaikai.com/ccrc/company_about.html"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "１日通園クラスは10:00登園（通園バス等で順次登園）",
+        "quote": "10:00 登園 通園バス等で順次登園します。",
+        "source": "http://www.douaikai.com/ccrc/company_about.html"
+      },
+      "target": {
+        "value": "通園などは中原区・高津区に住むお子さんが対象",
+        "quote": "入所は川崎市全域、その他部門は中原区、高津区にお住いのお子さんを対象にしています。",
+        "source": "http://www.douaikai.com/ccrc/"
+      },
+      "program": {
+        "value": "一人ひとりに合った活動（運動あそび・感触あそび・制作・外出や交流等）",
+        "quote": "クラスのお子さん一人ひとりに合った成長を促し、経験を広げていけるような様々な活動を行います。（運動あそび、感触あそび、制作、外出や交流等）",
+        "source": "http://www.douaikai.com/ccrc/company_about.html"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1455200376": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "1455200434": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "なし（原則行っていない）",
+        "quote": "原則は行っておりません。",
+        "source": "https://copelplus.copel.co.jp/about/faq/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "就学前のお子さま（0～6歳）",
+        "quote": "コペルプラスは就学前のお子さま（0～6歳）、コペルプラスジュニアは小学生以上18歳未満のお子さまを対象としています。",
+        "source": "https://copelplus.copel.co.jp/about/faq/"
+      },
+      "program": {
+        "value": "1対1の個別療育と、少人数制のソーシャルレッスンクラス（集団療育）",
+        "quote": "指導員とお子さまが1対1で行う「個別療育」と、少人数制で集団生活に必要なスキルを学ぶ「ソーシャルレッスンクラス（集団療育）」があります。",
+        "source": "https://copelplus.copel.co.jp/about/faq/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "教室の見学と、療育レッスンの体験会を受け付けている",
+        "quote": "教室の見学はもちろん、お子さまに療育レッスンを体験いただき、利用のご検討をいただく体験会を受け付けております。",
+        "source": "https://copelplus.copel.co.jp/about/faq/"
+      },
+      "cost": {
+        "value": "通常の療育は原則別途費用なし。イベント等で実費の場合あり",
+        "quote": "通常の療育では、原則として別途かかる費用はありませんが、イベント等の際に実費をいただく場合があります。",
+        "source": "https://copelplus.copel.co.jp/about/faq/"
+      }
+    }
+  },
+  "1455200483": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "1455200780": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（園や学校、自宅まで送迎）",
+        "quote": "園や学校、ご自宅まで送迎いたします。",
+        "source": "https://www.with-ac.com/shisetu/misanga/"
+      },
+      "sougeiArea": {
+        "value": "川崎市中原区",
+        "quote": "送迎範囲 川崎市中原区",
+        "source": "https://www.with-ac.com/shisetu/misanga/"
+      },
+      "sougeiTime": {
+        "value": "平日の就学児は13時に学校等へお迎え、17時に自宅へ送迎",
+        "quote": "13:00 就学児学校等へお迎え 14:00 順次来所 個別学習 15:00 おやつ 自由時間 15:30 個別・集団療育 17:00 ご自宅へ送迎",
+        "source": "https://www.with-ac.com/shisetu/misanga/"
+      },
+      "target": {
+        "value": "児童発達支援・放課後等デイサービス（療育支援）",
+        "quote": "ウィズ・ユー武蔵小杉 ミサンガは神奈川県川崎市中原区にある療育支援を行う放課後等デイサービス・児童発達支援事業所です。",
+        "source": "https://www.with-ac.com/shisetu/misanga/"
+      },
+      "program": {
+        "value": "個別・集団活動、創作・作業活動、自由遊びなど",
+        "quote": "個別・集団活動 創作・作業活動 自由遊び等",
+        "source": "https://www.with-ac.com/shisetu/misanga/"
+      },
+      "vacancy": {
+        "value": "空き情報は月〜土のすべてが「〇」",
+        "quote": "空き情報 月 火 水 木 金 土 〇 〇 〇 〇 〇 〇",
+        "source": "https://www.with-ac.com/shisetu/misanga/"
+      },
+      "visit": {
+        "value": "見学・体験を受け付け（ウィズ・ユー教室の共通案内）",
+        "quote": "お近くのウィズ・ユー教室では、見学・体験を受け付けています。",
+        "source": "https://www.with-ac.com/guide-fee/"
+      },
+      "cost": {
+        "value": "利用料のほか、おやつ代、希望時の昼食購入代、外出イベント等の費用あり",
+        "quote": "それとは別途に、おやつ代や昼食の購入を希望される際、外出イベント等で費用がかかります。",
+        "source": "https://www.with-ac.com/faq/"
+      }
+    }
+  },
+  "1455200806": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "1455300531": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "〜6歳の未就学児（小学生はコラゾンを利用）",
+        "quote": "〜6歳の未就学児（小学生はコラゾンをご利用ください）",
+        "source": "https://l-zon.com/studio/mizonokuchi/"
+      },
+      "program": {
+        "value": "心と体の成長に課題がある子ども向けの運動療育×児童発達支援",
+        "quote": "リエゾンはココロとカラダの成長に課題がみられるお子様向けの『運動療育 × 児童発達支援』です。",
+        "source": "https://l-zon.com/about/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学・体験は専用フォームまたは電話で問い合わせ",
+        "quote": "お問い合わせは見学・体験のフォームまたはお電話にてお受けしております。",
+        "source": "https://l-zon.com/method/"
+      },
+      "cost": null
+    }
+  },
+  "1455300655": {
+    "checked": "2026-12-26",
+    "status": "empty",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": null,
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1455300671": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "1455400638": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "受給者証を持つ方。児童発達支援は未就学児、放課後等デイサービスは小学1〜3年生",
+        "quote": "受給者証をお持ちのかた ・児童発達支援（未就学児） ・放課後等デイサービス（小学校1年生から3年生まで）",
+        "source": "https://seido-kai.com/base/%e7%99%bb%e6%88%b8%e3%83%99%e3%83%bc%e3%82%b9/"
+      },
+      "program": null,
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1455400794": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（毎日車で送迎。自宅のほか保育園や祖父母の家などからも対応）",
+        "quote": "毎日車で送迎を行っております、家〜施設間だけではなく、保育園や祖父母の家などからの送迎も行っており",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      },
+      "sougeiArea": {
+        "value": "送迎対象の地域内で対応（要相談）",
+        "quote": "送迎対象の地域内であれば対応できます。",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      },
+      "sougeiTime": {
+        "value": "毎日実施。お子様のスタイルにあわせて柔軟に対応",
+        "quote": "保育園や祖父母の家などからの送迎も行っており、お子様のスタ イルにあわせて柔軟に送迎が可能です。",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      },
+      "target": {
+        "value": "2歳から6歳の子ども",
+        "quote": "児童発達支援事業「 TODAY is New Life」 は、2歳から6歳の子どもに療育を提供する施設です。",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      },
+      "program": {
+        "value": "学習・運動・コミュニケーションを主とした療育",
+        "quote": "わたしたちは、学習・運動・コミュニケーションを主とした療育によって",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "無料相談会・体験会を受付。事前に希望の施設へ連絡",
+        "quote": "無料相談会、体験会を受付しておりますので、事前にご希望の施設までご連絡下さい。",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      },
+      "cost": {
+        "value": "任意の特別活動に参加した場合の料金や交通費は別途必要",
+        "quote": "ただし、任意の特別活動に参加された場合の料金や交通費は別途必要となります。",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      }
+    }
+  },
+  "1455500171": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "障がい児受給者証を持つ児童",
+        "quote": "障がい児受給者証をお持ちの児童",
+        "source": "https://omochabako.net/usage-flow/"
+      },
+      "program": {
+        "value": "遊びを通じて生活能力の向上や本来の力を引き出す支援を行う",
+        "quote": "おもちゃ箱さぎぬまでは、遊びを通じて、生活能力の向上や、子どもが本来持っている能力を引き出せるよう、子どもたち一人一人と向き合いながら支援を行います。",
+        "source": "https://omochabako.net/office-list/saginuma/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "体験授業・見学は希望の事業所に連絡し、日程を調整",
+        "quote": "ご希望の事業所にご連絡いただき、ご希望をお聞きした上で日程を調整します。",
+        "source": "https://omochabako.net/qa/"
+      },
+      "cost": {
+        "value": "おやつ提供100円（各種費用の一例）",
+        "quote": "おやつ提供 100円",
+        "source": "https://omochabako.net/usage-fee/"
+      }
+    }
+  },
+  "1455500296": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "なし（現在、新規の送迎は受け付けていない）",
+        "quote": "現在、新規での送迎は承っておりません。",
+        "source": "https://shainsaginuma001.wixsite.com/mysite"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "小学生・中学生・高校生",
+        "quote": "小学生・中学生・高校生",
+        "source": "https://shainsaginuma001.wixsite.com/mysite"
+      },
+      "program": {
+        "value": "個別プログラムで学習やSSTにじっくり取り組む",
+        "quote": "『個別』のプログラムで、じっくり学習やＳＳＴに取り組んだり、",
+        "source": "https://shainsaginuma001.wixsite.com/mysite"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": {
+        "value": "活動実費として創作の材料費、施設見学等の交通費・入場料等を徴収",
+        "quote": "創作活動に関わる材料費・施設見学等で発生する交通費・入場料等を",
+        "source": "https://shainsaginuma001.wixsite.com/mysite/blank"
+      }
+    }
+  },
+  "1455500502": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": {
+        "value": "経済的・身体的・精神的・生活的な4つの自立を軸にした療育",
+        "quote": "経済的な自立、身体的な自立、精神的な自立、生活的な自立の４つの自立を軸に療育を行ってまいります。",
+        "source": "https://www.donguri.group/"
+      },
+      "vacancy": {
+        "value": "新規利用者を受付中",
+        "quote": "◆新規ご利用者様受付中◆",
+        "source": "https://www.donguri.group/"
+      },
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1455500635": {
+    "checked": "2026-12-26",
+    "status": "url_ng",
+    "fields": {},
+    "note": "公式URLなし／除外ホスト"
+  },
+  "1455600229": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（毎日車で送迎。自宅のほか保育園や祖父母の家などからも対応）",
+        "quote": "毎日車で送迎を行っております、家〜施設間だけではなく、保育園や祖父母の家などからの送迎も行っており、お子様のスタ イルにあわせて柔軟に送迎が可能です。",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "祖父母の家への送迎は、送迎対象の地域内なら対応（要相談）",
+        "quote": "送迎対象の地域内であれば対応できます。",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      },
+      "target": {
+        "value": "2歳から6歳の子ども",
+        "quote": "児童発達支援事業「 TODAY is New Life」 は、2歳から6歳の子どもに療育を提供する施設です。",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      },
+      "program": {
+        "value": "学習・運動・コミュニケーションを主とした療育",
+        "quote": "わたしたちは、学習・運動・コミュニケーションを主とした療育によって",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "無料相談会・体験会を受付（事前に希望の施設へ連絡）",
+        "quote": "無料相談会、体験会を受付しておりますので、事前にご希望の施設までご連絡下さい。",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      },
+      "cost": {
+        "value": "任意の特別活動に参加する場合の料金や交通費は別途必要",
+        "quote": "ただし、任意の特別活動に参加された場合の料金や交通費は別途必要となります。",
+        "source": "https://onandon-happiness.com/service/todayisnewlife"
+      }
+    }
+  },
+  "1550100513": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": {
+        "value": "塾部門のノウハウを生かした学習支援と、専門スタッフによるSST",
+        "quote": "50年の実績を持つクラ・ゼミグループ塾部門のノウハウで学習支援をサポート、さらに専門スキルのあるスタッフによるSSTを行っております。",
+        "source": "https://kirari-kodomo.com/about/"
+      },
+      "vacancy": {
+        "value": "児童発達支援の利用児童を募集中（新潟市のお知らせ）",
+        "quote": "おしらせ【新潟市】児童発達支援 利用児童さん募集中！",
+        "source": "https://kirari-kodomo.com/around/around-272/"
+      },
+      "visit": {
+        "value": "体験授業あり（状況のヒアリングと合わせて受ける流れ）",
+        "quote": "お子様の状況や状態をヒアリングさせていただき、体験授業を受けていただきます。",
+        "source": "https://kirari-kodomo.com/about/ryouiku/"
+      },
+      "cost": null
+    }
+  },
+  "1550100737": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（迎えのみ）",
+        "quote": "迎えのみ実施いたします。",
+        "source": "https://www.atago.or.jp/lalala/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "迎えのみ。ルートや送迎の装備の関係で受けられない場合あり",
+        "quote": "ただし、ルートの関係上、また、送迎の装備の関係上、 お受けできないこともあります。",
+        "source": "https://www.atago.or.jp/lalala/"
+      },
+      "target": {
+        "value": "学校教育法に規定する学校（幼稚園、大学を除く）に就学している障がい児",
+        "quote": "学校教育法に規定する学校（幼稚園、大学を除く）に 就学している障がい児",
+        "source": "https://www.atago.or.jp/lalala/"
+      },
+      "program": {
+        "value": "平日は始めの会、音楽、個別学習・集団活動、おやつ、清掃、自由時間など",
+        "quote": "始めの会→音楽→個別学習・集団活動→おやつ→清掃→自由時間→お帰り",
+        "source": "https://www.atago.or.jp/lalala/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "施設見学は随時受付",
+        "quote": "施設見学についても随時受け付けております。",
+        "source": "https://www.atago.or.jp/lalala/"
+      },
+      "cost": null
+    }
+  },
+  "1550101057": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（各学校～事業所）",
+        "quote": "（各学校～事業所）※児童発達支援の送迎はご相談ください",
+        "source": "https://teruintoko.wixsite.com/teruintoko/blank"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "平日は14:30から、各学校の下校に合わせてお迎え",
+        "quote": "１４：３０～ 各学校の下校に合わせてお迎え・順次登所",
+        "source": "https://teruintoko.wixsite.com/teruintoko/blank"
+      },
+      "target": {
+        "value": "発達障がい・知的障がいなどのある就学児（放デイ）",
+        "quote": "※発達障がい・知的障がいなどのある、就学児（放デイ）・就学前のお子さま（児発）",
+        "source": "https://teruintoko.wixsite.com/teruintoko/blank-2"
+      },
+      "program": {
+        "value": "余暇活動（創作活動・個別活動・集団支援）や外出",
+        "quote": "余暇活動（創作活動・個別活動・集団支援）・外出",
+        "source": "https://teruintoko.wixsite.com/teruintoko/blank"
+      },
+      "vacancy": {
+        "value": "来年4月からの空き状況は要問い合わせ",
+        "quote": "放課後等デイサービス：来年4月からの空き状況はお問い合わせください",
+        "source": "https://teruintoko.wixsite.com/teruintoko"
+      },
+      "visit": null,
+      "cost": {
+        "value": "おやつ代100円",
+        "quote": "②おやつ代100円",
+        "source": "https://teruintoko.wixsite.com/teruintoko/blank-2"
+      }
+    }
+  },
+  "1550101321": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（学校～エール間）",
+        "quote": "学校～エール間の送迎あり",
+        "source": "https://nifis-yell.jp/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "その他の送迎は相談",
+        "quote": "※その他の送迎についてはお気軽にご相談ください。",
+        "source": "https://nifis-yell.jp/"
+      },
+      "target": null,
+      "program": {
+        "value": "ソーシャルスキルトレーニングや応用行動分析などを応用した個別プログラム",
+        "quote": "ソーシャルスキルトレーニングや応用行動分析などを応用して、1人ひとりに合わせたプログラムを作成します。",
+        "source": "https://nifis-yell.jp/"
+      },
+      "vacancy": {
+        "value": "利用の空き状況は要問い合わせ",
+        "quote": "※利用空き状況についてはお問い合わせください。",
+        "source": "https://nifis-yell.jp/"
+      },
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1550101347": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": {
+        "value": "プログラミング、3Dデザイン、デジタルイラストなど、興味や得意に合わせたIT活動",
+        "quote": "プログラミング、3Dデザイン、デジタルイラストなど、子ども一人ひとりの興味や得意に合わせたIT活動に取り組みます。",
+        "source": "https://miraprofit.hp.peraichi.com/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "体験・見学の申込を受付",
+        "quote": "体験見学お申込",
+        "source": "https://miraprofit.hp.peraichi.com/"
+      },
+      "cost": null
+    }
+  },
+  "1550101586": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（時間・ルートが可能な場合）",
+        "quote": "お時間、ルートが可能であれば送迎いたします。",
+        "source": "https://tantan.mohuu.jp/flow/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "療育型の支援は保育園〜中学校までの子どもが対象",
+        "quote": "保育園〜中学校までのお子さまを対象に行っています。",
+        "source": "https://tantan.mohuu.jp/"
+      },
+      "program": {
+        "value": "言語・運動感覚・認知・人間関係・社会性など、生活全般への療育型支援",
+        "quote": "言語、運動感覚、認知、人間関係、社会性など子どもたちの生活全般への療育型の支援を行います。",
+        "source": "https://tantan.mohuu.jp/"
+      },
+      "vacancy": {
+        "value": "児童発達支援に若干の空きあり（2026-04-09のお知らせ）",
+        "quote": "児童発達支援に若干の空きがあります",
+        "source": "https://tantan.mohuu.jp/%e5%85%90%e7%ab%a5%e7%99%ba%e9%81%94%e6%94%af%e6%8f%b4%e3%81%ab%e8%8b%a5%e5%b9%b2%e3%81%ae%e7%a9%ba%e3%81%8d%e3%81%8c%e3%81%82%e3%82%8a%e3%81%be%e3%81%99/"
+      },
+      "visit": {
+        "value": "見学・体験ともに可能",
+        "quote": "体験・見学も可能です。",
+        "source": "https://tantan.mohuu.jp/"
+      },
+      "cost": {
+        "value": "おやつ・教材費などで1日100円（利用料とは別）",
+        "quote": "別におやつ・教材費などで１日100円",
+        "source": "https://tantan.mohuu.jp/flow/"
+      }
+    }
+  },
+  "1550101636": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "未就学児（小学校未満）",
+        "quote": "未就学児（小学校未満）の発達段階を見極め、親子の信頼関係（社会性の始まり）を築き、発達の支援を行います。",
+        "source": "http://yumenomizuumi-niigata.com/shisetsu.html"
+      },
+      "program": {
+        "value": "遊びの中で、付き合い方やコミュニケーションの取り方を学び体験する",
+        "quote": "付き合い方、コミュニケーションの取り方を遊びの中で教え、学ぶことで「こうすればいい」を体験。",
+        "source": "http://yumenomizuumi-niigata.com/shisetsu.html"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "1750601971": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（放課後等デイサービスは放課後に学校へ迎え、帰りは自宅へ送る）",
+        "quote": "放課後等デイサービス事業は、就学児の方を対象とし、放課後に学校へお迎えに行き、帰りはご自宅までお送りいたします。",
+        "source": "https://service.nanyo.or.jp/rakuchin-feature/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "就学児（放課後等デイサービス）",
+        "quote": "放課後等デイサービス事業は、就学児の方を対象とし",
+        "source": "https://service.nanyo.or.jp/rakuchin-feature/"
+      },
+      "program": {
+        "value": "学校の宿題、運動、入浴など",
+        "quote": "学校の宿題をしたり、運動したり、お風呂に入ったり。",
+        "source": "https://service.nanyo.or.jp/rakuchin-feature/"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "2050200050": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "松本支援学校・寿台支援学校の中学部・高等部の子ども",
+        "quote": "松本支援学校・寿台支援学校の中学部・高等部の子どもたちの放課後と長期休暇中の余暇活動をサポートしています。",
+        "source": "https://yuinomati.org/facility/"
+      },
+      "program": {
+        "value": "放課後は15時～17時、学校敷地内の同窓会館に集まって過ごす",
+        "quote": "放課後は午後3時から5時までの時間、学校敷地内の同窓会館に集まり過ごします。",
+        "source": "https://yuinomati.org/facility/"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "2254200617": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（ご自宅または園へお迎え・お送り）",
+        "quote": "送迎車でご自宅または園へお迎えに行きます。",
+        "source": "https://skip-5.com/skip-jihatsu-2/"
+      },
+      "sougeiArea": {
+        "value": "送迎車の台数に限りがあり、地域によっては送迎が難しい場合あり",
+        "quote": "ただし送迎車の台数が限られているため、お住いの地域によっては送迎が難しい場合もあります。",
+        "source": "https://skip-5.com/"
+      },
+      "sougeiTime": {
+        "value": "帰りの送迎は15:30頃に開始",
+        "quote": "15:30頃 送迎開始",
+        "source": "https://skip-5.com/skip-jihatsu-2/"
+      },
+      "target": {
+        "value": "発達に特性のあるお子さま",
+        "quote": "発達に特性のあるお子さまの支援をしています。",
+        "source": "https://skip-5.com/about/"
+      },
+      "program": {
+        "value": "製作遊びや音楽遊びを通して、自分の思いを表現できるよう支援",
+        "quote": "製作遊びや音楽遊びをとおして、自分の思いを表現することができるように支援していく",
+        "source": "https://skip-5.com/skip-jihatsu-2/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "可（療育の様子の見学や、活動への参加ができる）",
+        "quote": "療育の様子を見ていただいたり、スキップの活動に実際に参加していただいたりすることができます。",
+        "source": "https://skip-5.com/"
+      },
+      "cost": {
+        "value": "おやつ代は1回の利用につき50円（別途集金）",
+        "quote": "※別途、おやつ代（１回のご利用につき５０円）を集金いたします。",
+        "source": "https://skip-5.com/price/"
+      }
+    }
+  },
+  "2254200633": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（平日は学校までお迎え）",
+        "quote": "学校までお迎えに行きます。",
+        "source": "https://hinatano-akari.com/service.html"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "長期休みは自宅まで迎えに行く",
+        "quote": "ご自宅までお迎えに行き、その日の流れを確認します。",
+        "source": "https://hinatano-akari.com/service.html"
+      },
+      "target": null,
+      "program": {
+        "value": "集団活動でソーシャルスキルトレーニングを実施",
+        "quote": "みんなで取り組めるプログラムでソーシャルスキルトレーニングを行います。",
+        "source": "https://hinatano-akari.com/service.html"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学・体験の申込は問い合わせで受付",
+        "quote": "見学・体験申込のお問い合わせ",
+        "source": "https://hinatano-akari.com/introduction.html"
+      },
+      "cost": {
+        "value": "おやつ代は1回150円",
+        "quote": "おやつ代は1回150円頂戴いたします。",
+        "source": "https://hinatano-akari.com/introduction.html"
+      }
+    }
+  },
+  "2254200823": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（幼稚園・保育園・学校へのお迎え、ロペキッズから自宅への送り）",
+        "quote": "幼稚園、保育園、学校へのお迎え、ロペ・ロペキッズから自宅へ送迎も行っています。",
+        "source": "https://juyoukai.net/price/"
+      },
+      "sougeiArea": {
+        "value": "車で15分位まで（葵区のみ）",
+        "quote": "※車で15分位まで（葵区のみ）。",
+        "source": "https://juyoukai.net/price/"
+      },
+      "sougeiTime": null,
+      "target": {
+        "value": "放課後等デイサービスは小学生が対象",
+        "quote": "小学生のお子様が対象です。",
+        "source": "https://juyoukai.net/price/"
+      },
+      "program": {
+        "value": "音楽発語リズム療育、英語発語療育、ネット塾、生活習慣の練習、学習支援など",
+        "quote": "県内唯一音楽発語リズム療育 英語発語療育 ネット塾 基本的な生活習慣の練習 学習支援 などの支援を行います。",
+        "source": "https://juyoukai.net/price/"
+      },
+      "vacancy": {
+        "value": "ロペグループの来年度の募集は終了（2026年11月16日のお知らせ）",
+        "quote": "ロペグループの来年度の募集は、終了しました。",
+        "source": "https://juyoukai.net/"
+      },
+      "visit": {
+        "value": "体験・相談予約は専用フォームから申し込み（折り返し連絡あり）",
+        "quote": "下記のフォームに必須事項をご入力の上、送信してください。",
+        "source": "https://juyoukai.net/yoyaku/"
+      },
+      "cost": null
+    }
+  },
+  "2254200856": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": {
+        "value": "自然を感じる環境の中でたくさん遊び、発達の原動力が生まれる",
+        "quote": "季節の実のなる木など自然を感じる環境の中で、たくさん遊び、自ら発達の原動力が生まれます。",
+        "source": "https://tocotoco.nanohanakodomo.jp/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学は随時受付",
+        "quote": "随時、見学を受付ております。",
+        "source": "https://tocotoco.nanohanakodomo.jp/"
+      },
+      "cost": null
+    }
+  },
+  "2254200872": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": {
+        "value": "子どもの好奇心を大切に、遊びを中心とした支援を行う",
+        "quote": "児童発達支援ピースでは、子どもの好奇心を大切に遊びを中心とした支援を行っています。",
+        "source": "https://kind-0415.com/room-guide/"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "2254201003": {
+    "checked": "2026-12-26",
+    "status": "url_ng",
+    "fields": {},
+    "note": "公式URLなし／除外ホスト"
+  },
+  "2254201011": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "就学後の医療的ケアを要する子ども（放課後等デイサービス）",
+        "quote": "就学後の医療的ケアを要するお子様の療育・発達支援を行います。",
+        "source": "https://as-natural.com/hokago-day-service/"
+      },
+      "program": {
+        "value": "小児専門の理学療法士によるリハビリを日々の療育に織り交ぜて提供",
+        "quote": "小児専門の理学療法士のリハビリテーションを日々の療育の中に織り交ぜて提供いたします。",
+        "source": "https://as-natural.com/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学あり（子どもと一緒に来所）。電話かメールで申込み",
+        "quote": "お子様と一緒に来所して頂き、看護師・理学療法士のケアや日々の療育生活の様子などを見学していただきます。",
+        "source": "https://as-natural.com/hokago-day-service/"
+      },
+      "cost": null
+    }
+  },
+  "2254201037": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "同じ事業所と本文から言えない（抽出時の判定）"
+  },
+  "2254201136": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（学校の下校時間に合わせて送迎）",
+        "quote": "※学校の下校時間に合わせて送迎します",
+        "source": "https://kurumitsumiki2025.wixsite.com/my-site-4/about-us"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "支援を必要とする小学1年生〜高校3年生",
+        "quote": "支援を必要とする小学校１年生～高校３年生までのお子様をお預かりしています。",
+        "source": "https://kurumitsumiki2025.wixsite.com/my-site-4/about-us"
+      },
+      "program": null,
+      "vacancy": null,
+      "visit": null,
+      "cost": {
+        "value": "おやつ代 1日50円",
+        "quote": "「おやつ代」として１日につき５０円をいただいております。",
+        "source": "https://kurumitsumiki2025.wixsite.com/my-site-4/about-us"
+      }
+    }
+  },
+  "2254201151": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "発達が気になるお子さま（児童発達支援・放課後等デイサービス）",
+        "quote": "ハッピーテラスときわ教室は、発達が気になるお子さまを対象にした児童発達支援・放課後等デイサービスです。",
+        "source": "https://happy-terrace.com/school/tokiwa/"
+      },
+      "program": {
+        "value": "「できた！」「楽しい！」を重ねて自己肯定感を育み、自立への一歩を目指す療育",
+        "quote": "お子さまの 「できた！」「楽しい！」を積み重ね、自己肯定感を育み、自立への第一歩を踏み出すための療育を提供しています。",
+        "source": "https://happy-terrace.com/school/tokiwa/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "プログラムの無料体験会を開催中",
+        "quote": "「できる！」を増やすプログラムの無料体験会を開催中。",
+        "source": "https://happy-terrace.com/school/tokiwa/"
+      },
+      "cost": null
+    }
+  },
+  "2254201177": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "発達が気になる子ども（児童発達支援・放課後等デイサービス）",
+        "quote": "ハッピーテラス静岡西草深教室は、発達が気になるお子さまを対象にした児童発達支援・放課後等デイサービスです。",
+        "source": "https://happy-terrace.com/school/nishikusabuka/"
+      },
+      "program": {
+        "value": "「自信」と「自立」を目指す療育",
+        "quote": "「自信」を持たせ「自立」を目指す療育を目指します。",
+        "source": "https://happy-terrace.com/school/nishikusabuka/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "プログラムの無料体験会を開催中",
+        "quote": "「できる！」を増やすプログラムの無料体験会を開催中。",
+        "source": "https://happy-terrace.com/school/nishikusabuka/"
+      },
+      "cost": null
+    }
+  },
+  "2254230127": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（自宅までの送迎。要相談）",
+        "quote": "※自宅までの送迎も行っています。ご相談ください。",
+        "source": "https://lib0201.wixsite.com/2019"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "送迎時間は要相談",
+        "quote": "（送迎時間はご相談ください。）",
+        "source": "https://lib0201.wixsite.com/2019"
+      },
+      "target": {
+        "value": "1～6歳の未就学児",
+        "quote": "１～６歳の未就学児を対象に",
+        "source": "https://lib0201.wixsite.com/2019"
+      },
+      "program": {
+        "value": "個別課題や小集団活動で、それぞれの育ちに合わせて支援",
+        "quote": "主活動→個別課題や小集団活動で、それぞれの育ちに合わせた支援を行います。",
+        "source": "https://lib0201.wixsite.com/2019"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学・体験は随時実施",
+        "quote": "見学・体験は随時行っております。",
+        "source": "https://lib0201.wixsite.com/2019/about-1"
+      },
+      "cost": null
+    }
+  },
+  "2254230317": {
+    "checked": "2026-12-26",
+    "status": "empty",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": null,
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "2254230556": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（地域や定員数により利用できない場合あり）",
+        "quote": "送迎地域や定員数により可否がございますので詳細は直接ご相談ください。",
+        "source": "https://sites.google.com/conoko.jp/citacita"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "併行通所する園などとの兼ね合いにより、送迎時間は都度相談",
+        "quote": "平行通所する園等の兼ね合いにより送迎時間は都度ご相談させていただきます。",
+        "source": "https://sites.google.com/conoko.jp/citacita"
+      },
+      "target": null,
+      "program": {
+        "value": "「やってみたい！できた！」を生活に結び付けるサポート",
+        "quote": "やってみたい！できた！を生活に結び付けるサポートをします。",
+        "source": "https://sites.google.com/conoko.jp/citacita"
+      },
+      "vacancy": {
+        "value": "令和8年度の利用を受付中",
+        "quote": "【令和8年度利用受付中です！】",
+        "source": "https://sites.google.com/conoko.jp/citacita"
+      },
+      "visit": {
+        "value": "見学可（要予約・日時は調整）。電話かメールで申し込み",
+        "quote": "ご見学希望の方は下記施設の電話番号または、e-mailよりお気軽にお声かけください。",
+        "source": "https://sites.google.com/conoko.jp/citacita"
+      },
+      "cost": {
+        "value": "昼食を施設で用意する場合は別途食費（持参する場合は不要）",
+        "quote": "※昼食を施設で準備する場合は別途食費がかかります。",
+        "source": "https://sites.google.com/conoko.jp/citacita"
+      }
+    }
+  },
+  "2254230697": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "2254260199": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（学校へのお迎えに送迎車を使用）",
+        "quote": "送迎車は、学校へのお迎えはもちろん、学校休業日等いつもと違うちょっと遠い公園への移動や遠足にも活躍しています。",
+        "source": "https://jihatsu.net/w/npopriceless/yellafterschool"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "知的障害児（放課後等の支援）",
+        "quote": "≪知的障害児の放課後等支援≫",
+        "source": "https://jihatsu.net/w/npopriceless/yellafterschool"
+      },
+      "program": {
+        "value": "創作活動、生活訓練、社会適応訓練の支援",
+        "quote": "・創作活動、生活訓練、社会適応訓練支援",
+        "source": "https://jihatsu.net/w/npopriceless/yellafterschool"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "2254260355": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（学校から事業所、事業所から自宅まで送迎）",
+        "quote": "学校→放課後等デイサービス→自宅まで送迎いたします。",
+        "source": "https://kurura.com/"
+      },
+      "sougeiArea": {
+        "value": "支援エリアは静岡市（葵区・駿河区）",
+        "quote": "静岡市（葵区・駿河区）",
+        "source": "https://kurura.com/"
+      },
+      "sougeiTime": null,
+      "target": {
+        "value": "小学1年～高校3年の障がいのある就学児",
+        "quote": "小学校1年～高校3年までの障がいのある就学児",
+        "source": "https://kurura.com/"
+      },
+      "program": {
+        "value": "心を育み、就労に向けた活動を通して共に学ぶ",
+        "quote": "心を育み、就労にむけた活動を通し、共に学ぼう♪",
+        "source": "https://kurura.com/facility/"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "2254260801": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": {
+        "value": "集団療育。午前の活動は散歩・トランポリン・自由遊びなど",
+        "quote": "１０：３０～ 午前の活動（散歩・トランポリン・自由遊びなど）",
+        "source": "https://www.haghag.net/about-5"
+      },
+      "vacancy": null,
+      "visit": null,
+      "cost": {
+        "value": "おやつは持参（補食の時間に食べる）",
+        "quote": "１４：３０～ 補食（持参したおやつを食べる）",
+        "source": "https://www.haghag.net/about-5"
+      }
+    }
+  },
+  "2254261080": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "発達が気になる小学生～高校生",
+        "quote": "ハッピーテラス清水教室は、小学生～高校生の発達が気になるお子さまを対象にした放課後等デイサービスです。",
+        "source": "https://happy-terrace.com/school/shimizu/"
+      },
+      "program": {
+        "value": "身体・学習・生活・社会性のスキルトレーニングと一人ひとりに合わせた療育",
+        "quote": "身体・学習・生活・社会性のスキルトレーニングと子ども一人ひとりに合わせたアプローチで、「自信」を持たせ「自立」を目指す療育を提供しています。",
+        "source": "https://happy-terrace.com/school/shimizu/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "無料体験会を随時開催",
+        "quote": "無料体験会も随時開催中です。",
+        "source": "https://happy-terrace.com/school/shimizu/"
+      },
+      "cost": null
+    }
+  },
+  "2257270393": {
+    "checked": "2026-12-26",
+    "status": "url_ng",
+    "fields": {},
+    "note": "robots.txt で拒否"
+  },
+  "2257271219": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（学校から自宅まで送迎）",
+        "quote": "学校からご自宅まで送迎完備！",
+        "source": "https://spero-alo.com"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "自宅への送迎は要予約",
+        "quote": "自宅への送迎も行っておりますが要予約となっております。",
+        "source": "https://spero-alo.com/page06.aspx"
+      },
+      "target": {
+        "value": "発達・知的障害、肢体不自由のある小学1年生〜高校3年生",
+        "quote": "発達・知的障害、肢体不自由の障害をお持ち小学校1年生から高校3年生が対象です。",
+        "source": "https://spero-alo.com/page06.aspx"
+      },
+      "program": {
+        "value": "身体を動かす活動、集団活動、表現活動、個別支援、感覚遊び",
+        "quote": "身体を動かす活動・集団活動・表現活動・個別支援・感覚遊びを取り入れ、豊かな情操を育みます。",
+        "source": "https://spero-alo.com"
+      },
+      "vacancy": {
+        "value": "空き状況は電話で確認",
+        "quote": "空き状況の確認はお電話でお願い致します。",
+        "source": "https://spero-alo.com"
+      },
+      "visit": {
+        "value": "希望により見学・体験が可能",
+        "quote": "ご希望により、ご見学や体験も承っております。",
+        "source": "https://spero-alo.com/page04.aspx"
+      },
+      "cost": {
+        "value": "給食450円以内/食（要予約）、おやつ100円以内/回、活動費は実費",
+        "quote": "給食450円以内/1食(要予約)、おやつ100円以内/1回、活動費は実費。",
+        "source": "https://spero-alo.com/page06.aspx"
+      }
+    }
+  },
+  "2257271417": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "2歳児から就学前までの、受給者証を持つ児童",
+        "quote": "2歳児から就学前までの受給者証をお持ちの児童が利用できる「児童発達支援事業所」です。",
+        "source": "https://hagumina.com/facility-info/hagumina-hibiki/"
+      },
+      "program": {
+        "value": "こころとこころの響きあいをテーマに、温かい雰囲気で活動",
+        "quote": "こころとこころの響きあいをテーマに温かい雰囲気で活動を行います。",
+        "source": "https://hagumina.com/facility-info/hagumina-hibiki/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学可（一度連絡のうえ来園）",
+        "quote": "一度ご連絡の上ご来園ください。",
+        "source": "https://hagumina.com/facility-info/hagumina-hibiki/"
+      },
+      "cost": null
+    }
+  },
+  "2257271482": {
+    "checked": "2026-12-26",
+    "status": "id_ng",
+    "fields": {},
+    "note": "市区町村名と事業所名/法人名がサイト本文で確認できない"
+  },
+  "2257271532": {
+    "checked": "2026-12-26",
+    "status": "empty",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": null,
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "2257271540": {
+    "checked": "2026-12-26",
+    "status": "empty",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": null,
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "2257271896": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（学校への送迎。帰りは保護者の迎え）",
+        "quote": "学校への送迎を行っています。帰りは保護者の迎えをお願いしています。",
+        "source": "https://wakoukai-net.com/asagirisou/hoday_asagiri_hosoe/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": {
+        "value": "帰りは保護者の迎えが必要",
+        "quote": "帰りは保護者の迎えをお願いしています。",
+        "source": "https://wakoukai-net.com/asagirisou/hoday_asagiri_hosoe/"
+      },
+      "target": {
+        "value": "小学生から高校生（6〜18歳）",
+        "quote": "小学校から高校生（６歳～１８歳）",
+        "source": "https://wakoukai-net.com/asagirisou/hoday_asagiri_hosoe/"
+      },
+      "program": {
+        "value": "人との関わりの中で対人関係やコミュニケーション力を育み、自律・自立を支援",
+        "quote": "事業所内において、子ども同士や大人と関わる中で、対人関係やコミュニケーションの力を育んだり、一人ひとりのできること＝「自律・自立」に向けた支援を行います。",
+        "source": "https://wakoukai-net.com/asagirisou/hoday_asagiri_hosoe/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学可。事前に電話かメールで連絡",
+        "quote": "見学希望の方は電話かメールで事前にご連絡ください。",
+        "source": "https://wakoukai-net.com/asagirisou/hoday_asagiri_hosoe/"
+      },
+      "cost": {
+        "value": "おやつ代、その他の活動費用は別途",
+        "quote": "おやつ代 その他、活動費用は別途",
+        "source": "https://wakoukai-net.com/asagirisou/hoday_asagiri_hosoe/"
+      }
+    }
+  },
+  "2257271953": {
+    "checked": "2026-12-26",
+    "status": "empty",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": null,
+      "program": null,
+      "vacancy": null,
+      "visit": null,
+      "cost": null
+    }
+  },
+  "2257272035": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（営業時間は送迎時間を除いた表記）",
+        "quote": "（送迎時間除く）",
+        "source": "https://www.mahoro.online/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "浜北特別支援学校に通う重症心身障害児",
+        "quote": "浜北特別支援学校に通う 重症心身障害児を対象とします。",
+        "source": "https://www.mahoro.online/"
+      },
+      "program": {
+        "value": "居場所を提供し、身体機能の維持・向上や集団生活への適応を支援",
+        "quote": "自分らしく過ごせる居場所を 提供し、身体機能の維持・向上や 集団生活への適応に向けた支援を 目標に取り組んでまいります。",
+        "source": "https://www.mahoro.online/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学・体験は随時受付（問い合わせる）",
+        "quote": "見学・体験 随時受け付けております お気軽にお問合せください。",
+        "source": "https://www.mahoro.online/"
+      },
+      "cost": null
+    }
+  },
+  "2257272332": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（園・学校・自宅まで送迎）",
+        "quote": "園や学校、ご自宅まで送迎いたします。",
+        "source": "https://www.with-ac.com/shisetu/kamijima/"
+      },
+      "sougeiArea": {
+        "value": "片道30分以内",
+        "quote": "片道30分以内",
+        "source": "https://www.with-ac.com/shisetu/kamijima/"
+      },
+      "sougeiTime": {
+        "value": "平日の流れでは17:00に就学児の送迎",
+        "quote": "17:00 就学児送迎",
+        "source": "https://www.with-ac.com/shisetu/kamijima/"
+      },
+      "target": null,
+      "program": {
+        "value": "宿題のほか、計算・読み書きのプリントなどにレベルに応じて取り組む",
+        "quote": "宿題はもちろん、計算・読み書きのプリント等、レベルに応じて取り組みます",
+        "source": "https://www.with-ac.com/shisetu/kamijima/"
+      },
+      "vacancy": {
+        "value": "空き情報は月〜土の各曜日が「△」",
+        "quote": "空き情報 月 火 水 木 金 土 △ △ △ △ △ △",
+        "source": "https://www.with-ac.com/shisetu/kamijima/"
+      },
+      "visit": {
+        "value": "見学・体験を受付（ウィズ・ユー教室の共通案内）",
+        "quote": "お近くのウィズ・ユー教室では、見学・体験を受け付けています。",
+        "source": "https://www.with-ac.com/guide-fee/"
+      },
+      "cost": {
+        "value": "おやつ代は教室ごとに異なるため、教室へ直接問い合わせ",
+        "quote": "※おやつ代は、教室ごとに異なるので教室まで直接お尋ねください。",
+        "source": "https://www.with-ac.com/guide-fee/"
+      }
+    }
+  },
+  "2350000119": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（送迎代は無料）",
+        "quote": "送迎代は完全無料です。",
+        "source": "https://oasisspace4649.wixsite.com/after-school-program/blank-ywjzh"
+      },
+      "sougeiArea": {
+        "value": "みよし市・豊田市・東郷町・日進市（それ以外は要相談）",
+        "quote": "周辺地域対応 みよし市・豊田市・東郷町・日進市 それ以外でのご利用はご相談ください",
+        "source": "https://oasisspace4649.wixsite.com/after-school-program"
+      },
+      "sougeiTime": {
+        "value": "時間の都合などにより、保護者にお迎えをお願いする場合あり",
+        "quote": "※時間の都合等により、保護者の方へお迎えをお願いする場合もございます",
+        "source": "https://oasisspace4649.wixsite.com/after-school-program/blank-yrb8e"
+      },
+      "target": {
+        "value": "未就学児から高校3年生まで",
+        "quote": "未就学児〜高校３年生まで",
+        "source": "https://oasisspace4649.wixsite.com/after-school-program"
+      },
+      "program": {
+        "value": "発語訓練や手先の訓練など",
+        "quote": "発語訓練や手先の訓練などを行なっています。",
+        "source": "https://oasisspace4649.wixsite.com/after-school-program"
+      },
+      "vacancy": {
+        "value": "問い合わせ多数のため、利用枠が埋まっている曜日あり",
+        "quote": "お問い合わせ多数のため利用の枠が埋まっている曜日がございます。",
+        "source": "https://oasisspace4649.wixsite.com/after-school-program"
+      },
+      "visit": {
+        "value": "無料の見学・参加を受付中",
+        "quote": "無料見学・参加を受付しております。",
+        "source": "https://oasisspace4649.wixsite.com/after-school-program"
+      },
+      "cost": {
+        "value": "イベントのおやつ代は給付対象外で別途負担（例：500円）",
+        "quote": "※例えば、イベントのおやつ代は通所給付費対象外サービスとなるため、この場合4600円＋おやつ代（500円）＝5100円となります。",
+        "source": "https://oasisspace4649.wixsite.com/after-school-program/blank-ywjzh"
+      }
+    }
+  },
+  "2350000143": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "あり（送迎車の紹介あり）",
+        "quote": "送迎車のご紹介です",
+        "source": "https://miyoshi-momo.com/about/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "6〜18歳の就学児で、手帳所持または発達特性の医師の診断書がある児童",
+        "quote": "6歳から18歳までの就学児童で、 障害者手帳、療育手帳、精神障害者保健福祉手帳などの手帳を所持する児童。",
+        "source": "https://miyoshi-momo.com/"
+      },
+      "program": {
+        "value": "色遊び、リトミック、運動遊び、感覚統合遊具、エアー遊具、巨大滑り台など",
+        "quote": "この部屋で色遊び、リトミック、運動遊び、感覚統合遊具、エアー遊具、巨大滑り台など沢山の遊びと保育と学びが展開されています。",
+        "source": "https://miyoshi-momo.com/introduction/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "新規利用者向けの見学会あり",
+        "quote": "新規利用者様に向けた見学会のご案内です",
+        "source": "https://miyoshi-momo.com/about/"
+      },
+      "cost": null
+    }
+  },
+  "2350000309": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": null,
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "対象学区は緑丘小学校区・北部小学校区・天王小学校区",
+        "quote": "対象学区 緑丘小学校区 北部小学校区 天王小学校区",
+        "source": "https://j-dreams7.com/"
+      },
+      "program": {
+        "value": "様々な活動で生活力の向上、集団の中で対人スキル獲得など非認知能力を育成",
+        "quote": "様々な活動を通して『生活力の向上』や、集団の関わりの中で『対人スキルの獲得』などのいわゆる『非認知能力』の育成に力を入れています。",
+        "source": "https://j-dreams7.com/"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "無料体験・見学を受付（まずは電話で相談）",
+        "quote": "三好丘校・緑ヶ丘校の2校にて 無料体験・見学を受け付けしております。",
+        "source": "https://j-dreams7.com/"
+      },
+      "cost": null
+    }
+  },
+  "2350000341": {
+    "checked": "2026-12-26",
+    "status": "ok",
+    "fields": {
+      "sougei": {
+        "value": "なし（車での送迎業務はなし）",
+        "quote": "車での送迎業務はなし。",
+        "source": "https://semuiwel.jp/"
+      },
+      "sougeiArea": null,
+      "sougeiTime": null,
+      "target": {
+        "value": "放課後等デイサービスは小学生～高校生が対象",
+        "quote": "小学生～高校生のお子さま向け",
+        "source": "https://semuiwel.jp/nicotamu"
+      },
+      "program": {
+        "value": "「にこビジョン」：大型スクリーンで見る力と動く力の連動を育む",
+        "quote": "「にこビジョン」は大型スクリーンで見る力と動く力の連動を育みます。",
+        "source": "https://semuiwel.jp/nicotamu"
+      },
+      "vacancy": null,
+      "visit": {
+        "value": "見学・体験ができる",
+        "quote": "まずはお気軽に、見学・体験へお越しください。",
+        "source": "https://semuiwel.jp/nicotamu"
+      },
+      "cost": null
+    }
   }
 }
