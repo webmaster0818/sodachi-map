@@ -160,6 +160,9 @@ export default function GuidePage() {
         <li>・<Link href="/guide/ryoiku-techo/" className="link">療育手帳の申請（必要書類・判定の流れ・受給者証との違い）</Link></li>
         <li>・<Link href="/guide/iryoteki-care/" className="link">医療的ケア児とは（人数・2027年4月の法改正・支援センター一覧）</Link></li>
         <li>・<Link href="/guide/jushin/" className="link">重心型の放課後等デイサービスとは（職員の基準と都道府県別の事業所数）</Link></li>
+        <li>・<Link href="/guide/nicchu-ichiji/" className="link">日中一時支援とは（放課後等デイサービスとの違いと5市の料金）</Link></li>
+        <li>・<Link href="/guide/gakudo/" className="link">放課後等デイサービスと学童の違い（対象・料金・終了時刻の比較）</Link></li>
+        <li>・<Link href="/guide/kahai/" className="link">加配とは（保育園・学校・学童での意味と申請の流れ）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">
