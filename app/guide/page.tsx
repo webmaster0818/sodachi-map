@@ -166,6 +166,9 @@ export default function GuidePage() {
         <li>・<Link href="/guide/ryoiku-center/" className="link">療育センターとは（対象・費用・相談の流れを4つの自治体で比較）</Link></li>
         <li>・<Link href="/guide/jukyushasho-saihakko/" className="link">受給者証の再発行（なくしたとき・破れたときの手続き）</Link></li>
         <li>・<Link href="/guide/techo-demerit/" className="link">療育手帳のデメリット（再判定・転居・就職と返還の方法）</Link></li>
+        <li>・<Link href="/guide/jukyushasho-shurui/" className="link">受給者証の種類（通所・障害福祉サービス・医療の違いと色）</Link></li>
+        <li>・<Link href="/guide/koukou-tsukyu/" className="link">高校の通級とは（対象・単位と都道府県別の学校の割合）</Link></li>
+        <li>・<Link href="/guide/sotsugyo-shinro/" className="link">特別支援学校の卒業後の進路（就職・福祉サービス・進学の割合）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">
