@@ -159,6 +159,8 @@ export default function Page() {
         {" ／ "}
         <Link href="/guide/shugaku-soudan/" className="link">→ 就学相談とは</Link>
         {" ／ "}
+        <Link href="/guide/gouriteki-hairyo/" className="link">→ 学校の合理的配慮とは</Link>
+        {" ／ "}
         <Link href="/guide/koukousei/" className="link">→ 放課後等デイサービスと高校生</Link>
       </p>
       <SourceNote />

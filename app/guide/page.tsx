@@ -169,6 +169,9 @@ export default function GuidePage() {
         <li>・<Link href="/guide/jukyushasho-shurui/" className="link">受給者証の種類（通所・障害福祉サービス・医療の違いと色）</Link></li>
         <li>・<Link href="/guide/koukou-tsukyu/" className="link">高校の通級とは（対象・単位と都道府県別の学校の割合）</Link></li>
         <li>・<Link href="/guide/sotsugyo-shinro/" className="link">特別支援学校の卒業後の進路（就職・福祉サービス・進学の割合）</Link></li>
+        <li>・<Link href="/guide/ikusei-iryo/" className="link">自立支援医療（育成医療）とは（対象・自己負担の上限額・申請の流れ）</Link></li>
+        <li>・<Link href="/guide/tanki-nyusho/" className="link">障害児の短期入所とは（日数・費用と都道府県別の事業所数）</Link></li>
+        <li>・<Link href="/guide/gouriteki-hairyo/" className="link">学校の合理的配慮とは（具体例・申し出の流れ・高校入試の件数）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">
