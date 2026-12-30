@@ -192,6 +192,8 @@ export default function Page() {
         <Link href="/guide/iryoteki-care/" className="link">→ 医療的ケア児とは</Link>
         {" ／ "}
         <Link href="/guide/ikusei-iryo/" className="link">→ 自立支援医療（育成医療）</Link>
+        {" ／ "}
+        <Link href="/guide/nyusho-shisetsu/" className="link">→ 障害児入所施設とは</Link>
       </p>
       <SourceNote />
     </main>

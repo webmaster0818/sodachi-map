@@ -139,6 +139,8 @@ export default function Page() {
         <Link href="/guide/nissuu/" className="link">→ 受給者証の日数</Link>
         {" ／ "}
         <Link href="/guide/teate/" className="link">→ 障害児の手当</Link>
+        {" ／ "}
+        <Link href="/guide/kougaku-tsusho/" className="link">→ 高額障害児通所給付費とは</Link>
       </p>
       <SourceNote />
     </main>

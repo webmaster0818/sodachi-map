@@ -172,6 +172,9 @@ export default function GuidePage() {
         <li>・<Link href="/guide/ikusei-iryo/" className="link">自立支援医療（育成医療）とは（対象・自己負担の上限額・申請の流れ）</Link></li>
         <li>・<Link href="/guide/tanki-nyusho/" className="link">障害児の短期入所とは（日数・費用と都道府県別の事業所数）</Link></li>
         <li>・<Link href="/guide/gouriteki-hairyo/" className="link">学校の合理的配慮とは（具体例・申し出の流れ・高校入試の件数）</Link></li>
+        <li>・<Link href="/guide/hoikuen-heiyo/" className="link">児童発達支援と保育園の併用（通い方の3パターン・費用・園との連携）</Link></li>
+        <li>・<Link href="/guide/nyusho-shisetsu/" className="link">障害児入所施設とは（福祉型と医療型の違い・費用・都道府県別の施設数）</Link></li>
+        <li>・<Link href="/guide/kougaku-tsusho/" className="link">高額障害児通所給付費とは（対象になる世帯・計算例・申請期限）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">

@@ -143,6 +143,8 @@ export default function Page() {
         <Link href="/service/jidou-hattatsu/" className="link">→ 児童発達支援とは</Link>
         {" ／ "}
         <Link href="/area/" className="link">→ エリアから事業所を探す</Link>
+        {" ／ "}
+        <Link href="/guide/hoikuen-heiyo/" className="link">→ 児童発達支援と保育園の併用</Link>
       </p>
       <SourceNote />
     </main>
