@@ -5,20 +5,25 @@
 1件ごと：公表データの公式URL → トップ＋関係しそうな同一ホストのページ（最大5）を取得（robots.txt 遵守・2秒間隔）
         → 同じ事業所か（市区町村名と、事業所名か法人名がサイトに出てくるか）を確かめる → claude -p で項目を抜き出す
         → 引用（quote）が出典ページの本文にそのまま有るものだけ残す（無ければその項目は null＝「公式サイトでは確認できませんでした」）。
-status：ok（1項目以上）／empty（項目0＝ページに出さない）／id_ng（同じ事業所か確かめられない）／url_ng（URLなし・取得失敗・robots拒否）
+status：ok（1項目以上）／empty（項目0＝ページに出さない）／id_ng（同じ事業所か確かめられない）／url_ng（URLなし・除外ホスト・404/410・HTMLでない）
+        ／unverified（未確認＝robots.txt が拒否・403/5xx/読めない/つながらない、本文が401/403/429/5xx、つながらない。閉鎖・リンク切れには数えない）
+取得の決まり（2026-12-30 tomomi-2 1587806059811053640）：ブラウザを名乗らない（既定の Python-urllib）。開く前に毎回 safe_fetch で robots.txt を確認。
+断られたらその回では開き直さない。規約で自動取得を禁止しているサイト（safe_fetch の DENY）は開かない。
 ok 以外は FacilityResearch が何も出さない。記録は残し、同じ事業所を毎日やり直さない。
 
 usage: research.py run N        N 件調べて data/research.json に書く（書いた id を $W/research-pending.json に）
 """
 import html, json, os, re, subprocess, sys, time, unicodedata
-import urllib.parse, urllib.request, urllib.robotparser
+import urllib.parse, urllib.request, urllib.robotparser, urllib.error
 from html.parser import HTMLParser
 from pathlib import Path
+sys.path.insert(0, str(Path.home() / ".openclaw/workspace/kw-expansion"))
+import safe_fetch  # noqa: E402
+safe_fetch.install()
 
 REPO = Path(__file__).resolve().parents[2]
 W = Path(os.environ.get("HOUDAY_ROUTINE_DIR", REPO.parent / "growth/mi26rock/houday-routine"))
 RES = REPO / "data/research.json"
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 KEYS = ["sougei", "sougeiArea", "sougeiTime", "target", "program", "vacancy", "visit", "cost"]
 LINK_WORDS = ["送迎", "料金", "利用", "見学", "体験", "概要", "案内", "施設", "教室", "事業所", "よくある", "faq", "一日", "1日", "スケジュール",
               "流れ", "about", "service", "guide", "flow", "price", "fee", "schedule", "access", "サービス", "空き", "募集", "放課後", "児童発達"]
@@ -49,25 +54,38 @@ class Text(HTMLParser):
         if t == "img" and self._a is not None: self._a[1] += dict(a).get("alt") or ""
 
 
-_robots = {}
+class Unverified(Exception):
+    """開かなかった・断られた（未確認）"""
+
+
 def allowed(url):
-    p = urllib.parse.urlsplit(url); base = f"{p.scheme}://{p.netloc}"
-    if base not in _robots:
-        rp = urllib.robotparser.RobotFileParser()
-        try:
-            req = urllib.request.Request(base + "/robots.txt", headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=15) as r:
-                rp.parse(r.read().decode("utf-8", "replace").splitlines())
-        except Exception:
-            rp.parse([])
-        _robots[base] = rp
-    return _robots[base].can_fetch(UA, url) and _robots[base].can_fetch("ClaudeBot", url)
+    """開いてよければ True。safe_fetch の決まり（DENY・robots.txt の 403/5xx/つながらない＝開かない、404/410＝制限なし）に加えて、
+    robots.txt が ClaudeBot を拒否しているサイトも開かない。"""
+    why = safe_fetch.check(url)
+    if why: raise Unverified(why)
+    rp = safe_fetch._robots.get((urllib.parse.urlsplit(url).hostname or "").lower())
+    if rp is not None and not isinstance(rp, str) and not rp.can_fetch("ClaudeBot", url):
+        raise Unverified("robots.txt で ClaudeBot を拒否")
+    return True
 
 
 def fetch(url):
     time.sleep(2)
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ja"})
-    with urllib.request.urlopen(req, timeout=25) as r:
+    req = urllib.request.Request(url, headers={"Accept-Language": "ja"})  # UA は付けない（既定の Python-urllib）
+    try:
+        r = urllib.request.urlopen(req, timeout=25)
+    except urllib.error.HTTPError as e:
+        if e.code in (404, 410): raise
+        safe_fetch._bad_host[(urllib.parse.urlsplit(url).hostname or "").lower()] = f"本文 {e.code}"  # この回では開き直さない
+        raise Unverified(f"本文 {e.code}")
+    except safe_fetch.BlockedError as e:
+        raise Unverified(str(e))
+    except (urllib.error.URLError, OSError) as e:
+        raise Unverified(f"つながらない（{type(e).__name__}）")
+    with r:
+        if urllib.parse.urlsplit(r.geturl()).hostname != urllib.parse.urlsplit(url).hostname:
+            why = safe_fetch.check(r.geturl())  # 別のホストへ転送されたら、転送先の robots.txt も確かめる
+            if why: raise Unverified(f"転送先 {why}")
         if "html" not in (r.headers.get("Content-Type") or "html"): return None, None
         raw = r.read(3_000_000); final = r.geturl()
         cs = r.headers.get_content_charset()
@@ -129,8 +147,10 @@ def research_one(it, ovr):
     if not url or bad_url(url, ovr): return {"checked": TODAY, "status": "url_ng", "fields": {}, "note": "公式URLなし／除外ホスト"}
     if not url.startswith("http"): url = "http://" + url
     try:
-        if not allowed(url): return {"checked": TODAY, "status": "url_ng", "fields": {}, "note": "robots.txt で拒否"}
+        allowed(url)
         final, got = fetch(url)
+    except Unverified as e:
+        return {"checked": TODAY, "status": "unverified", "fields": {}, "note": f"未確認：{e}"}
     except Exception as e:
         return {"checked": TODAY, "status": "url_ng", "fields": {}, "note": f"取得失敗 {type(e).__name__}"}
     if not got: return {"checked": TODAY, "status": "url_ng", "fields": {}, "note": "HTMLでない"}
@@ -150,7 +170,7 @@ def research_one(it, ovr):
         if any(w.lower() in s for w in LINK_WORDS): cand.append(u)
     for u in cand[:5]:
         try:
-            if not allowed(u): continue
+            allowed(u)
             f2, g2 = fetch(u)
             if g2 and f2 not in [p[0] for p in pages]: pages.append((f2, g2[0]))
         except Exception:

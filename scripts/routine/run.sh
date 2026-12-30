@@ -117,8 +117,8 @@ Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
   if [ "$(ready_count)" -lt 30 ]; then log "キュー残り $(ready_count) URL → 補充"; bash "$HERE/refill.sh"; status refill "code=$? ready=$(ready_count)"; fi
 }
 
-linkcheck() { python3 "$HERE/linkcheck.py"; status linkcheck "code=$?"; }
-wam() { python3 "$HERE/wam_check.py" "$@"; status wam "code=$?"; }
+linkcheck() { if [ -e "$HOME/.openclaw/STOP-houday-linkcheck" ]; then log "linkcheck skipped (STOP flag・取得の決まり確認中 12/30 tomomi-2)"; status linkcheck "STOP flag"; return 0; fi; python3 "$HERE/linkcheck.py"; status linkcheck "code=$?"; }
+wam() { if [ -e "$HOME/.openclaw/STOP-houday-wam" ]; then log "wam skipped (STOP flag・WAM の利用条件確認中 12/30 tomomi-2)"; status wam "STOP flag"; return 0; fi; python3 "$HERE/wam_check.py" "$@"; status wam "code=$?"; }
 weekly() { "$WS/gsc-api/venv/bin/python" -W ignore "$HERE/weekly_report.py"; status weekly "code=$?"; }
 
 CMD="${1:-auto}"; shift || true

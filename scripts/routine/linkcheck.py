@@ -4,13 +4,17 @@
 ・何も直さない・消さない（lib/data.ts・shots.json は読むだけ）。判断は施主。
 ・ASP の計測リンクは開かない。同じホストへは 1.5 秒あけて順に開く。
 ・前回の結果（linkcheck-state.json）と比べ、2週続けて同じ問題のものに印を付ける（一時的な障害と分けるため）。
+・取得の決まり（2026-12-30 tomomi-2 1587806059811053640）：ブラウザを名乗らない（既定の Python-urllib）。開く前に毎回 safe_fetch で robots.txt を確認
+  （403・5xx・読めない・つながらない・拒否＝開かない／404・410＝制限なし）。断られたらその回では開き直さない。
+  開かなかったもの・本文が 401/403/429/5xx のものは「未確認」とし、「開けない」「閉所」には数えない。規約で禁止のサイト（DENY）は開かない。
 """
 import os, re, ssl, json, time, socket, datetime, collections, unicodedata, urllib.request, urllib.error
 from urllib.parse import urlparse
 from concurrent.futures import ThreadPoolExecutor
+import sys; sys.path.insert(0, os.path.expanduser('~/.openclaw/workspace/kw-expansion'))
+import safe_fetch; safe_fetch.install()  # noqa: E402
 from common import W, REPORTS, AFF, PN, jload, jsave, load_items, shots, data_ts
 
-UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 STATE = os.path.join(W, 'linkcheck-state.json')
 ADULT = re.compile(r'カジノ|スロット|パチンコ|パチスロ|バカラ|ブックメーカー|casino|slot gacor|judi|togel|アダルト|出会い系|風俗|パパ活|porn|xxx', re.I)
 CARE = re.compile(r'放課後|児童|療育|発達|デイサービス|障害|障がい')
@@ -49,24 +53,33 @@ def decode(b, ctype):
 
 def fetch(u):
     r = {'url': u}
+    why = safe_fetch.check(u)
+    if why:
+        r['unverified'] = why; return r
     for verify in (True, False):
         ctx = ssl.create_default_context() if verify else ssl._create_unverified_context()
         try:
-            req = urllib.request.Request(u, headers={'User-Agent': UA, 'Accept-Language': 'ja-JP,ja;q=0.9'})
+            req = urllib.request.Request(u, headers={'Accept-Language': 'ja-JP,ja;q=0.9'})  # UA は付けない
             with urllib.request.urlopen(req, timeout=25, context=ctx) as resp:
                 r['status'] = resp.status; r['final'] = resp.geturl()
+                if (urlparse(r['final']).hostname or '') != (urlparse(u).hostname or ''):
+                    w2 = safe_fetch.check(r['final'])  # 別ホストへの転送は転送先の robots.txt も確かめる
+                    if w2:
+                        r['unverified'] = '転送先 ' + w2; return r
                 body = resp.read(600000); r['text'] = decode(body, resp.headers.get('Content-Type'))
             if not verify: r['tls_invalid'] = True
             return r
+        except safe_fetch.BlockedError as e:
+            r['unverified'] = str(e)[:120]; return r
         except urllib.error.HTTPError as e:
             r['status'] = e.code; r['final'] = e.geturl(); return r
         except (ssl.SSLError, urllib.error.URLError) as e:
             reason = getattr(e, 'reason', e)
             if verify and isinstance(reason, ssl.SSLError):
                 continue
-            r['err'] = str(reason)[:120]; return r
+            r['unverified'] = 'つながらない ' + str(reason)[:100]; return r
         except (socket.timeout, TimeoutError, ConnectionError, OSError) as e:
-            r['err'] = (type(e).__name__ + ' ' + str(e))[:120]; return r
+            r['unverified'] = 'つながらない ' + (type(e).__name__ + ' ' + str(e))[:100]; return r
         except Exception as e:
             r['err'] = (type(e).__name__ + ' ' + str(e))[:120]; return r
     return r
@@ -75,13 +88,15 @@ def fetch(u):
 def classify(t, r):
     if AFF.search(t['url']):
         return 'skip_aff', ''
+    if r.get('unverified'):
+        return 'blocked', '未確認：' + r['unverified']
     if r.get('err'):
-        return 'dead', r['err']
+        return 'blocked', '未確認：' + r['err']
     st = r.get('status') or 0
-    if st in (403, 429, 503):
-        return 'blocked', 'HTTP %d（ボット避けの可能性。ブラウザでの確認が要る）' % st
-    if st >= 400:
+    if st in (404, 410):
         return 'dead', 'HTTP %d' % st
+    if st >= 400:
+        return 'blocked', '未確認：HTTP %d（断られた・サーバーの不調。開き直していない）' % st
     txt = r.get('text', '')
     title = (re.search(r'<title[^>]*>(.*?)</title>', txt, re.I | re.S) or [None, ''])[1].strip()[:80]
     vis = re.sub(r'<script.*?</script>|<style.*?</style>', ' ', txt, flags=re.I | re.S)
@@ -122,8 +137,8 @@ def main():
     state = {u: v[0] for u, v in res.items() if v[0] not in ('ok', 'skip_aff')}
     jsave(STATE, state)
     c = collections.Counter(v[0] for v in res.values())
-    LAB = {'dead': '開けない（DNS・接続・HTTP 404/410/5xx 等）', 'hijacked': '乗っ取り・期限切れの疑い', 'closure': '閉所・休止・廃止の告知',
-           'blocked': '403/429/503（ボット避けの可能性）'}
+    LAB = {'dead': '開けない（HTTP 404/410）', 'hijacked': '乗っ取り・期限切れの疑い', 'closure': '閉所・休止・廃止の告知',
+           'blocked': '未確認（robots.txt・断られた・つながらない。開けない・閉所には数えない）'}
     L = ['# 公式URLの週次確認 %s（houday-sagashi.com・個別ページのある事業所）' % today, '',
          '確認した URL %d 件（事業所 %d 件）。何も直していない・消していない。リンクを外す・掲載をやめるかは施主判断。' % (len(T), sum(len(t['facs']) for t in T)), '',
          '| 結果 | 件数 |', '|---|---:|']

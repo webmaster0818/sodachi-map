@@ -7,19 +7,26 @@
 usage: wam_check.py [--force]
 """
 import os, sys, re, json, glob, shutil, hashlib, zipfile, datetime, subprocess, collections, urllib.request
+sys.path.insert(0, os.path.expanduser('~/.openclaw/workspace/kw-expansion'))
+import safe_fetch; safe_fetch.install()  # noqa: E402  2026-12-30 tomomi-2：ブラウザを名乗らない・開く前に robots.txt
 from common import REPO, W, REPORTS, PN, jload, jsave, load_items, page_ids
 
 BASE = 'https://www.wam.go.jp/content/files/pcpub/top/sfkopendata/{ym}/sfkopendata_{ym}_{n}.zip'
-UA = 'Mozilla/5.0'
 ST = os.path.join(W, 'wam', 'state.json')
 FIELDS = ['name', 'corp', 'city', 'addr', 'tel', 'url', 'wd', 'sat', 'sun', 'hol', 'off', 'cap']
 FL = {'name': '名称', 'corp': '法人', 'city': '市区町村', 'addr': '所在地', 'tel': '電話', 'url': '公式URL', 'wd': '平日の時間帯',
       'sat': '土曜', 'sun': '日曜', 'hol': '祝日', 'off': '定休日', 'cap': '定員'}
 
 
+class Unverified(Exception):
+    pass
+
+
 def exists(url):
+    why = safe_fetch.check(url)
+    if why: raise Unverified(why)  # 開かなかった＝「新しいデータなし」とは数えない
     try:
-        req = urllib.request.Request(url, method='HEAD', headers={'User-Agent': UA})
+        req = urllib.request.Request(url, method='HEAD')  # UA は付けない（既定の Python-urllib）
         with urllib.request.urlopen(req, timeout=30) as r:
             return r.status == 200 and 'zip' in (r.headers.get('Content-Type') or 'zip')
     except Exception:
@@ -52,7 +59,7 @@ def download(ym):
     sums = {}
     for n in ('65', '63'):
         p = os.path.join(d, 't%s.zip' % n)
-        req = urllib.request.Request(BASE.format(ym=ym, n=n), headers={'User-Agent': UA})
+        req = urllib.request.Request(BASE.format(ym=ym, n=n))
         with urllib.request.urlopen(req, timeout=300) as r, open(p, 'wb') as f:
             shutil.copyfileobj(r, f)
         sums[n] = hashlib.sha256(open(p, 'rb').read()).hexdigest()
@@ -137,7 +144,10 @@ def main():
     os.makedirs(os.path.join(W, 'wam'), exist_ok=True); os.makedirs(REPORTS, exist_ok=True)
     st = jload(ST, {'processed': {}})
     cur = current_ym()
-    new = [ym for ym in next_yms(cur) if exists(BASE.format(ym=ym, n='65'))]
+    try:
+        new = [ym for ym in next_yms(cur) if exists(BASE.format(ym=ym, n='65'))]
+    except Unverified as e:
+        print('未確認：WAM を開かなかった（%s）。新しいデータの有無は分からない' % e); sys.exit(4)
     todo = [ym for ym in new if ym not in st['processed']]
     if not todo and (force or datetime.date.today().day == 1):
         todo = [new[-1] if new else cur]          # 毎月1日：最新版を取り直し、中身が変わっていれば差分を出す
