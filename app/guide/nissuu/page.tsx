@@ -147,6 +147,8 @@ export default function Page() {
         <Link href="/guide/jukyushasho-koushin/" className="link">→ 受給者証の更新</Link>
         {" ／ "}
         <Link href="/guide/self-plan/" className="link">→ セルフプランとは</Link>
+        {" ／ "}
+        <Link href="/guide/heisa/" className="link">→ 事業所が閉鎖するときの手続き</Link>
       </p>
       <SourceNote />
     </main>

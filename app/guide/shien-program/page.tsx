@@ -130,6 +130,8 @@ export default function Page() {
         <Link href="/guide/center/" className="link">→ 児童発達支援センターとは</Link>
         {" ／ "}
         <Link href="/guide/itsukara/" className="link">→ 療育はいつから・何歳まで</Link>
+        {" ／ "}
+        <Link href="/guide/jikohyouka/" className="link">→ 放課後等デイサービスの自己評価</Link>
       </p>
       <SourceNote />
     </main>

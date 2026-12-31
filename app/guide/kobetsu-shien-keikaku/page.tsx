@@ -124,6 +124,8 @@ export default function Page() {
         <Link href="/guide/teiin/" className="link">→ 放課後等デイサービスの定員</Link>
         {" ／ "}
         <Link href="/guide/jukyushasho-koushin/" className="link">→ 受給者証の更新</Link>
+        {" ／ "}
+        <Link href="/guide/kujou/" className="link">→ 放課後等デイサービスの苦情の相談先</Link>
       </p>
       <SourceNote />
     </main>

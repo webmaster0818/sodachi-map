@@ -175,6 +175,9 @@ export default function GuidePage() {
         <li>・<Link href="/guide/hoikuen-heiyo/" className="link">児童発達支援と保育園の併用（通い方の3パターン・費用・園との連携）</Link></li>
         <li>・<Link href="/guide/nyusho-shisetsu/" className="link">障害児入所施設とは（福祉型と医療型の違い・費用・都道府県別の施設数）</Link></li>
         <li>・<Link href="/guide/kougaku-tsusho/" className="link">高額障害児通所給付費とは（対象になる世帯・計算例・申請期限）</Link></li>
+        <li>・<Link href="/guide/jikohyouka/" className="link">放課後等デイサービスの自己評価とは（保護者評価の項目と公表結果の見方）</Link></li>
+        <li>・<Link href="/guide/kujou/" className="link">放課後等デイサービスの苦情の相談先（4つの窓口と受付件数）</Link></li>
+        <li>・<Link href="/guide/heisa/" className="link">放課後等デイサービスが閉鎖するとき（事業所の義務と保護者の手続き）</Link></li>
       </ul>
 
       <p className="mt-8 text-sm">
