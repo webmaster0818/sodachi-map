@@ -84,15 +84,6 @@
    "checked": "2026-12-14"
   },
   {
-   "pref": "chiba",
-   "id": "1252801012",
-   "svc": "houday",
-   "name": "船橋青い空こどもクリニック併設「虹の教室」",
-   "url": "https://aoisora.care/",
-   "reason": "2026年9月版の新しい公式URLを確認できなかった（timed out）",
-   "checked": "2026-12-14"
-  },
-  {
    "pref": "tokyo",
    "id": "1351600356",
    "svc": "houday",
@@ -117,24 +108,6 @@
    "name": "ｓｍｉｌｅ　すみれ",
    "url": "",
    "reason": "2026年9月版で公式URLの欄が空欄になった（画面は旧URL https://smile-sumire.wixsite.com/mystyle を撮影したもの）",
-   "checked": "2026-12-14"
-  },
-  {
-   "pref": "aichi",
-   "id": "2356100053",
-   "svc": "jihatsu",
-   "name": "アフタースクールＰＦＳ",
-   "url": "https://aichi-pfs.org/",
-   "reason": "2026年9月版の新しい公式URLを確認できなかった（[Errno 51] Network is unreachable）",
-   "checked": "2026-12-14"
-  },
-  {
-   "pref": "aichi",
-   "id": "2353900208",
-   "svc": "jihatsu",
-   "name": "しぇりん家",
-   "url": "https://sherinchi.e-support-2019.com/",
-   "reason": "2026年9月版の新しい公式URLを確認できなかった（[Errno 51] Network is unreachable）",
    "checked": "2026-12-14"
   },
   {
